@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>第1種電気工事士ドリル</title>
-<meta name="description" content="第一種電気工事士（学科試験）向けのスマホ用ドリル。公表されている過去問8回分（令和5〜8年度）と独自の解説、予想問題、分類・選択・組立・計算の練習、時間つきの模試。間違えた問題は自動で出し直します。">
+<meta name="description" content="第一種電気工事士（学科試験）向けのスマホ用ドリル。公表されている過去問8回分（令和5〜8年度）と独自の解説、予想問題、選択・組立・計算の練習、時間つきの模試。間違えた問題は自動で出し直します。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -14,7 +14,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
 .wrap{max-width:640px;margin:0 auto;padding:8px 12px 40px}
-button,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+button,select,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
 button:focus-visible,select:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
 [hidden]{display:none!important}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-bottom:6px}
@@ -60,9 +60,18 @@ svg .nb{fill:var(--ok);stroke:none}svg .nt{fill:var(--bg);font-size:14px;font-we
 .exb{margin-top:8px;padding:6px 12px;min-height:38px;font-size:14px;border:1px dashed var(--line);border-radius:10px;background:transparent;color:var(--sub)}
 .exv{margin-top:6px;padding:8px 10px;border-radius:10px;background:var(--sel);font-size:14px}
 .cv{min-height:48px;padding:8px 12px;border:1px dashed var(--line);border-radius:10px;margin-bottom:8px;font-size:22px;font-weight:700;text-align:right}
+button.cv,.mm{display:block;width:100%;position:relative;background:transparent}
+.mm{min-height:64px;padding:20px 12px 8px;border:1px dashed var(--line);border-radius:10px;margin-bottom:8px;font-size:18px;line-height:1.5;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}
+.mm.idle{min-height:40px;padding:6px 12px;font-size:14px}.mm.idle .lab{display:none}
+.cv.on,.mm.on{border:2px solid var(--ok)}
+.lab{position:absolute;left:10px;top:3px;font-size:12px;font-weight:400;color:var(--sub)}
+.car{display:inline-block;width:2px;height:1.1em;background:var(--ok);vertical-align:-.15em;margin:0 1px}
+.mp{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:2px}.mp .chip{flex:none;min-width:44px}
+#mopen{margin-right:8px}#mw{margin-top:8px}.mmo{white-space:pre-wrap;overflow-wrap:anywhere}
 .kp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .kk{min-height:44px;font-size:18px;border:1px solid var(--line);border-radius:10px;background:transparent}
 .kk.kx{font-size:14px;color:var(--sub);border-style:dashed}.kk.w3{grid-column:span 3}
+.kp.k5{grid-template-columns:repeat(5,1fr)}.k5 .kk{padding:0}.k5 .kk.kx{font-size:13px}
 .hint{margin-top:6px;color:var(--ok);font-weight:700;font-size:14px}
 .ansline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;align-content:flex-start;min-height:88px;padding:6px;border:1px dashed var(--line);border-radius:10px;margin-bottom:8px}
 .tok{min-height:36px;padding:2px 10px;border:1px solid var(--ok);border-radius:8px;background:var(--sel);font-weight:700;font-size:15px}
@@ -106,7 +115,7 @@ svg .nb{fill:var(--ok);stroke:none}svg .nt{fill:var(--bg);font-size:14px;font-we
   <div class="mode"><button data-kind="prac">練習</button><button data-kind="exam">予想</button><button data-kind="past">過去問</button><button data-kind="mock">模試</button></div>
   <select id="range" aria-label="出題の範囲"></select>
 </div>
-<div class="mode sub" id="sub"><button data-mode="group">分類</button><button data-mode="pick">選択</button><button data-mode="build">組立</button><button data-mode="calc">計算</button></div>
+<div class="mode sub" id="sub"><button data-mode="pick">選択</button><button data-mode="build">組立</button><button data-mode="calc">計算</button></div>
 <div id="exp" class="exp" hidden aria-live="polite"></div>
 <div class="card" id="card"></div>
 <div class="tools">
@@ -499,37 +508,37 @@ const F={
 
 // ===== 分類（1つ見せて、グループを選ぶ）。o は毎回同じ並び =====
 const GS=[
-{key:"earth",t:"接地工事の種類",ask:"必要な接地工事は？",o:["A種","B種","C種","D種"],
+{key:"earth",t:"施工方法",ask:"必要な接地工事は？",o:["A種","B種","C種","D種"],
  m:["A種：高圧・特別高圧の機器の外箱など。10Ω以下、2.6mm以上。","B種：高圧と低圧の混触に備え、変圧器の低圧側に施す。抵抗は1線地絡電流で決まる。","C種：300Vを超える低圧の機器など。10Ω以下、1.6mm以上。","D種：300V以下の低圧の機器など。100Ω以下、1.6mm以上。"],
  k:[["高圧電動機の鉄台",0],["高圧変圧器の外箱（鉄箱）",0],["高圧の避雷器",0],["高圧ケーブルを収める金属管（人が触れるおそれあり）",0,"人が触れるおそれがないように施設（接触防護措置）すればD種でよい。"],["高圧屋内ケーブルの遮へい層（接触防護措置なし）",0,"接触防護措置を施せばD種でよい。"],["特別高圧用の計器用変成器の二次側",0,"高圧用の二次側はD種。特別高圧だけA種。"],["6,600/210V変圧器の低圧側の1端子",1],["6,600/105-210V変圧器の低圧側の中性点",1],["400V電動機の鉄台",2],["使用電圧400Vの金属管（接触防護措置なし）",2,"接触防護措置を施せばD種でよい。"],["使用電圧400Vの金属ダクト（接触防護措置なし）",2,"接触防護措置を施せばD種でよい。"],["200V電動機の鉄台",3],["高圧計器用変圧器（VT）の二次側",3,"高圧用の計器用変成器の二次側はD種。混触防止のB種と間違えやすい。"],["高圧用の変流器（CT）の二次側",3,"高圧用の計器用変成器の二次側はD種。"],["高圧架空ケーブルのちょう架用線",3],["使用電圧200Vの金属管",3],["使用電圧400Vの金属管（接触防護措置あり）",3,"本来はC種だが、接触防護措置を施せばD種に緩和される。"]]},
-{key:"role",t:"機器の役割",ask:"この機器はどの仲間？",o:["開閉・遮断","検出・変成","保護継電器","計器・切換","進相設備","過電圧保護"],
+{key:"role",t:"高圧受電設備",ask:"この機器はどの仲間？",o:["開閉・遮断","検出・変成","保護継電器","計器・切換","進相設備","過電圧保護"],
  m:["電路を開いたり閉じたりする機器。","電圧や電流を小さくしたり、零相分を取り出したりする機器。","異常を判断して、遮断器などに信号を出す機器。","測る計器と、測る相を切り換えるスイッチ。","力率を改善するコンデンサと、その付属機器。","雷などの異常電圧から機器を守る。"],
  k:[["DS",0,"断路器。無負荷で開閉する。"],["VCB",0,"真空遮断器。"],["LBS",0,"高圧交流負荷開閉器。"],["PAS",0,"高圧気中負荷開閉器。"],["PC",0,"高圧カットアウト。"],["VMC",0,"高圧真空電磁接触器。"],["VT",1,"計器用変圧器。"],["CT",1,"変流器。"],["ZCT",1,"零相変流器。地絡電流を取り出す。"],["ZPD",1,"零相基準入力装置。零相電圧を取り出す。"],["VCT",1,"電力需給用計器用変成器。"],["OCR",2,"過電流継電器。"],["GR",2,"地絡継電器。"],["DGR",2,"地絡方向継電器。"],["UVR",2,"不足電圧継電器。"],["OVR",2,"過電圧継電器。"],["OVGR",2,"地絡過電圧継電器。"],["Wh",3,"電力量計。"],["AS",3,"電流計切換スイッチ。"],["VS",3,"電圧計切換スイッチ。"],["SC",4,"高圧進相コンデンサ。"],["SR",4,"直列リアクトル。"],["LA",5,"避雷器。"],["SPD",5,"サージ防護デバイス。低圧側の避雷器の仲間。"]]},
-{key:"cut",t:"どこまで切れるか",ask:"切ることができる電流は？",o:["短絡電流まで切れる","負荷電流まで（短絡は切れない）","負荷電流も切れない"],
+{key:"cut",t:"高圧受電設備",ask:"切ることができる電流は？",o:["短絡電流まで切れる","負荷電流まで（短絡は切れない）","負荷電流も切れない"],
  m:["事故時の大電流を遮断できる。","ふだんの開閉はできるが、短絡はヒューズや遮断器に任せる。","無負荷にしてから操作する。"],
  k:[["真空遮断器（VCB）",0],["高圧限流ヒューズ（PF）",0],["配線用遮断器",0,"定格遮断容量の範囲で短絡電流も切れる。"],["ガス遮断器（GCB）",0],["高圧交流負荷開閉器（LBS）※ヒューズなし",1,"限流ヒューズと組み合わせて短絡を受け持たせる。"],["高圧気中負荷開閉器（PAS）",1,"短絡のときはロックして、停電後に開く。"],["高圧真空電磁接触器（VMC）",1,"ひんぱんな開閉に向く。"],["電磁接触器（MC）",1],["断路器（DS）",2]]},
-{key:"lic",t:"工事に必要な資格",ask:"この作業ができるのは？",o:["第一種電気工事士だけ","認定電気工事従事者でもよい","特種電気工事資格者だけ","第二種電気工事士でもよい","資格はいらない"],
+{key:"lic",t:"法令",ask:"この作業ができるのは？",o:["第一種電気工事士だけ","認定電気工事従事者でもよい","特種電気工事資格者だけ","第二種電気工事士でもよい","資格はいらない"],
  m:["自家用（500kW未満）の高圧部分などの電気工事。","自家用（500kW未満）の600V以下の簡易電気工事。第一種もできる。","ネオン工事と非常用予備発電装置工事は、専用の認定証が必要。","一般用電気工作物の工事。第一種もできる。","軽微な工事・作業に当たる。"],
  k:[["自家用（500kW未満）の高圧ケーブルの接続",0],["自家用（500kW未満）の高圧受電盤の取付け",0],["自家用（500kW未満）の200V屋内配線",1],["自家用（500kW未満）の400V電動機の配線",1],["自家用（500kW未満）のネオン管の配線",2],["自家用（500kW未満）の非常用予備発電装置の配線",2],["一般住宅の金属管に電線を収める",3],["一般住宅の接地極を地面に埋める",3],["一般住宅の埋込コンセントに電線をつなぐ",3],["600V以下の電力量計を取り付ける",4],["インターホン用小型変圧器（二次36V以下）の二次側の配線",4],["地中電線用の管を設置する",4],["電柱を設置する",4],["露出形コンセントを取り換える",4]]},
-{key:"place",t:"工事と施設場所（低圧）",ask:"施工できる場所は？",o:["どの場所でもできる","乾燥した見える・点検できる場所（300V超も可）","乾燥した見える・点検できる場所で、300V以下だけ","点検できない場所の床などで、300V以下だけ"],
+{key:"place",t:"施工方法",ask:"施工できる場所は？",o:["どの場所でもできる","乾燥した見える・点検できる場所（300V超も可）","乾燥した見える・点検できる場所で、300V以下だけ","点検できない場所の床などで、300V以下だけ"],
  m:["展開・隠ぺい・湿気に関係なくできる4つの工事の1つ。","大きな電流を流す幹線向け。点検できない隠ぺい場所はだめ。","点検できない場所や湿気の多い場所ではできない。","コンクリートの床に埋め込む工事。"],
  k:[["金属管工事",0],["合成樹脂管工事（CD管を除く）",0],["2種金属製可とう電線管工事",0],["ケーブル工事",0],["金属ダクト工事",1],["バスダクト工事",1,"300V以下なら、湿気の多い展開した場所でもできる（屋外用バスダクトなど）。"],["金属線ぴ工事",2],["ライティングダクト工事",2],["フロアダクト工事",3]]},
-{key:"pse",t:"電気用品の区分",ask:"電気用品安全法での区分は？",o:["特定電気用品","特定以外の電気用品","電気用品ではない"],
+{key:"pse",t:"法令",ask:"電気用品安全法での区分は？",o:["特定電気用品","特定以外の電気用品","電気用品ではない"],
  m:["危険の度合いが高いもの。ひし形のPSE。","丸形のPSE。","対象の大きさや電圧の範囲を外れている。"],
  k:[["600Vビニル絶縁電線（100mm²以下）",0],["600VのVVFケーブル（22mm²以下）",0],["定格100A以下の配線用遮断器",0],["定格100A以下の漏電遮断器",0],["定格30A以下のタンブラスイッチ",0],["定格50A以下の差込み接続器（コンセント）",0],["電流制限器（100A以下）",0],["蛍光灯用安定器（500W以下）",0],["600Vケーブル（38mm²）",1,"ケーブルは22mm²以下が特定、22mm²を超え100mm²以下が特定以外。"],["金属製の電線管",1],["ライティングダクト",1],["ケーブル配線用スイッチボックス",1],["換気扇",1],["単相電動機",1],["6,600V CVTケーブル",2,"対象は600V以下の電線・ケーブル。高圧用は対象外。"],["600Vビニル絶縁電線（150mm²）",2,"100mm²を超える絶縁電線は対象外。"]]},
-{key:"unit",t:"単位",ask:"この単位で表すものは？",o:["光束","照度","光度","輝度","静電容量","インダクタンス","磁束","磁束密度"],
+{key:"unit",t:"基礎理論",ask:"この単位で表すものは？",o:["光束","照度","光度","輝度","静電容量","インダクタンス","磁束","磁束密度"],
  m:["光源から出る光の量。","1m²あたりに届く光束。","ある方向への光の強さ。","見る方向から見た面の明るさ。","コンデンサの大きさ。","コイルの大きさ。","磁力線の総量。","1m²あたりの磁束。"],
  k:[["lm",0],["lx",1],["cd",2],["cd/m²",3],["F",4],["H",5],["Wb",6],["T",7]]},
-{key:"meter",t:"測定器の使いみち",ask:"これを調べる測定器は？",o:["絶縁抵抗計","接地抵抗計","検電器","検相器","クランプ形漏れ電流計","照度計"],
+{key:"meter",t:"検査・試験",ask:"これを調べる測定器は？",o:["絶縁抵抗計","接地抵抗計","検電器","検相器","クランプ形漏れ電流計","照度計"],
  m:["メガーとも呼ぶ。MΩの単位で測る。","補助極を2本使い、Ωの単位で測る。","充電しているかどうかを確かめる。","三相の相の順番を調べる。","電線をまとめて挟み、mAの単位で測る。","lxの単位で測る。"],
  k:[["電路と大地の間の絶縁",0],["電線どうしの間の絶縁",0],["D種接地工事の抵抗値",1],["電路が充電しているか",2],["停電作業の前の無電圧の確認",2],["三相回路の相順",3],["電動機の回転方向に関わる電源の順番",3],["停電できない電路の漏えい電流",4],["作業面の明るさ",5]]},
-{key:"tool",t:"工具の使いみち",ask:"おもに何の作業に使う？",o:["金属管の加工","合成樹脂管の加工","電線・ケーブルの加工","穴あけ"],
+{key:"tool",t:"材料・工具",ask:"おもに何の作業に使う？",o:["金属管の加工","合成樹脂管の加工","電線・ケーブルの加工","穴あけ"],
  m:["切る、ねじを切る、曲げる、バリを取る。","切る、面を取る、熱で曲げる。","切る、圧着・圧縮する。","鋼板やコンクリートに穴をあける。"],
  k:[["油圧式パイプベンダ",0],["リード形ねじ切り器",0],["パイプバイス",0],["クリックボールとリーマ",0,"クリックボールの先にリーマを付け、管の内側のバリを取る。"],["パイプカッタ",0],["ガストーチランプ",1],["面取り器",1],["合成樹脂管用カッタ",1],["ケーブルカッタ",2],["手動油圧式圧着器",2],["ワイヤストリッパ",2],["ノックアウトパンチャ",3],["ホルソ",3],["振動ドリル",3]]},
-{key:"sym",t:"図記号（単線図）",ask:"この図記号は？",o:["断路器","遮断器","負荷開閉器","避雷器","変圧器・計器用変圧器","コンデンサ"],
+{key:"sym",t:"配線図（高圧受電）",ask:"この図記号は？",o:["断路器","遮断器","負荷開閉器","避雷器","変圧器・計器用変圧器","コンデンサ"],
  m:["固定側に短い横棒。","固定側に×印。","横棒の下に○。","四角の中に矢印、下は接地。","円が2つ重なる。","平行な2本の線。"],
  k:[["ds",0],["cb",1],["lbs",2],["la",3],["tr",4],["sc",5]],fig:1},
-{key:"con",t:"図記号（接点）",ask:"この図記号は？",o:["メーク接点","ブレーク接点","押しボタン（メーク接点）","押しボタン（ブレーク接点）"],
+{key:"con",t:"配線図（制御回路）",ask:"この図記号は？",o:["メーク接点","ブレーク接点","押しボタン（メーク接点）","押しボタン（ブレーク接点）"],
  m:["ふだん開いていて、動作すると閉じる。","ふだん閉じていて、動作すると開く。","押すと閉じる。始動用。左の「コ」の形が押す部分。","押すと開く。停止用。左の「コ」の形が押す部分。"],
  k:[["mk",0],["bk",1],["pbm",2],["pbb",3]],fig:1},
 ];
@@ -1069,7 +1078,12 @@ for(const A of [Q,J,C,H]){const o=new Map(A.map((x,i)=>[x,i]));A.sort((a,b)=>CH[
 const YR={r8b:["令和8年度下期","令和8年度下期第一種電気工事士学科試験"],r8a:["令和8年度上期","令和8年度上期第一種電気工事士学科試験（出題例）"],r7b:["令和7年度下期","令和7年度下期第一種電気工事士学科試験"],r7a:["令和7年度上期","令和7年度上期第一種電気工事士学科試験（出題例）"],r6b:["令和6年度下期","令和6年度下期第一種電気工事士学科試験"],r6a:["令和6年度上期","令和6年度上期第一種電気工事士学科試験（出題例）"],r5a:["令和5年度午前","令和5年度第一種電気工事士学科試験（午前）"],r5p:["令和5年度午後","令和5年度第一種電気工事士学科試験（午後）"]};
 const KANA=["イ","ロ","ハ","ニ"];
 const ALL=[...Q,...J,...K,...C,...H,...P],BY=Object.fromEntries(ALL.map(q=>[q.id,q]));
-const SRC={group:K,pick:Q,build:J,calc:C,exam:H,past:P},MN={group:"分類",pick:"選択",build:"組立",calc:"計算",exam:"予想",past:"過去問"};
+// 選択＝四択（Q）と仲間分け（K）を、単元ごとに均等にまぜたもの。並びは毎回同じ
+const hs=t=>{let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))%99991;return h};
+const QK=[...new Set([...Q,...K].map(q=>q.t))].sort((a,b)=>CH[a]-CH[b]).flatMap(t=>{
+  const q=Q.filter(x=>x.t===t),k=K.filter(x=>x.t===t).sort((a,b)=>hs(a.id)-hs(b.id)),at=a=>a.map((x,i)=>[(i+.5)/a.length,x]);
+  return [...at(q),...at(k)].sort((a,b)=>a[0]-b[0]).map(x=>x[1])});
+const SRC={pick:QK,build:J,calc:C,exam:H,past:P},MN={pick:"選択",build:"組立",calc:"計算",exam:"予想",past:"過去問"};
 const MODE=new Map(Object.entries(SRC).flatMap(([m,a])=>a.map(q=>[q.id,m])));
 const CONF=["自信あり","たぶん","全然わからない"],IV=[2,4,9,20,45],KEY="denko1-drill-v1";
 // 模試：1問2点・60点で合格。50問のときの単元ごとの出題数（本番の並びに近づけた目安）
@@ -1079,12 +1093,13 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const fmt=n=>Number(n).toLocaleString("ja-JP",{maximumFractionDigits:6});
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const blank=()=>({turn:0,items:{},log:[],range:"all",mode:"group",prac:"group",mocks:[]});
+const blank=()=>({turn:0,items:{},log:[],range:"all",mode:"pick",prac:"pick",mocks:[]});
 const valid=v=>v&&typeof v==="object"&&v.items&&typeof v.items==="object"&&Array.isArray(v.log);
 let S=blank();
 try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(valid(v))S=Object.assign(S,v)}catch(e){}
 let saveOk=true;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));saveOk=true}catch(e){saveOk=false}};
+let memo={},mOn=false,mOpen="",mPos=0; // メモの中身（問題のid→文字）、入力先がメモか、開いている問題、カーソル
 let cur=null,order=[],pick=null,toks=[],cs="",peek=false,timer=null;
 
 const src=()=>SRC[S.mode]||[];
@@ -1117,14 +1132,14 @@ function fillBar(){
 $("#range").addEventListener("change",e=>{S.range=e.target.value;save();next()});
 function setMode(m){if(m===S.mode)return;S.mode=m;if(!["mock","exam","past"].includes(m))S.prac=m;S.range="all";$("#exp").hidden=true;save();fillBar();next()}
 for(const b of $$("[data-mode]"))b.addEventListener("click",()=>setMode(b.dataset.mode));
-for(const b of $$("[data-kind]"))b.addEventListener("click",()=>setMode(b.dataset.kind==="prac"?(S.prac||"group"):b.dataset.kind));
+for(const b of $$("[data-kind]"))b.addEventListener("click",()=>setMode(b.dataset.kind==="prac"?(SRC[S.prac]?S.prac:"pick"):b.dataset.kind));
 
 // 次の問題：時期が来た不正解 → まだ出していない問題 → 時期が来た復習 → いちばん近い問題
 function choose(){
   const it=S.items,p=src().filter(x=>inR(x,S.range)),no=cur&&cur.id;
   const seen=p.filter(x=>it[x.id]&&x.id!==no),byDue=(a,b)=>it[a.id].due-it[b.id].due,due=seen.filter(x=>it[x.id].due<=S.turn);
   const bad=due.filter(x=>it[x.id].box===0).sort(byDue);if(bad.length)return bad[0];
-  const fresh=p.filter(x=>!it[x.id]);if(fresh.length)return S.mode==="group"?fresh[Math.floor(Math.random()*fresh.length)]:fresh[0];
+  const fresh=p.filter(x=>!it[x.id]);if(fresh.length)return fresh[0];
   if(due.length)return due.sort((a,b)=>it[a.id].box-it[b.id].box||byDue(a,b))[0];
   return seen.sort(byDue)[0]||p[0]||null;
 }
@@ -1132,7 +1147,7 @@ const optsHTML=(q,ord,sel)=>'<div class="opts'+(q.ia?" four":ord.every(i=>q.o[i]
 const confHTML=()=>'<button class="exb" id="exb">解説を見る</button><div class="exv" id="exv" hidden></div><div class="conf" id="conf"><div class="lb">自信は？（押すと答え合わせ）</div><div class="row3">'+CONF.map((c,i)=>'<button data-c="'+i+'">'+c+'</button>').join("")+'</div></div>';
 const qHTML=q=>(q.y?"":'<p class="q">'+esc(q.q)+'</p>')+figHTML(q);
 function next(){
-  clearInterval(timer);pick=null;toks=[];cs="";peek=false;
+  clearInterval(timer);pick=null;toks=[];cs="";peek=false;memo={};mOn=false;mOpen="";mPos=0;
   if(S.mode==="mock"){cur=null;renderMock();return}
   let note="";const fp=S.forcePick;
   if(S.mode==="build"&&fp&&fp.n>0){
@@ -1148,15 +1163,50 @@ function next(){
     const pool=[...cur.L,...cur.R,...cur.x].sort((a,b)=>a<b?-1:a>b?1:0);
     h+='<div class="ansline" id="al"></div><div class="chips">'+pool.map(v=>'<button class="chip" data-v="'+esc(v)+'"'+(cur.x.includes(v)?' data-dummy="1"':'')+'>'+esc(v)+'</button>').join("")+(cur.ord?"":'<button class="chip sw" data-v="／">分数の線</button>')+'<button class="chip clr" id="clr">全消し</button><button class="chip clr" id="hint1">ヒント1</button><button class="chip clr" id="hint2">ヒント2</button></div><div class="hint" id="ht" hidden></div>';
   }else if(cur.ans!==undefined){
-    const lab={bs:"1字消す",c:"全消し"};
-    h+='<div class="cv" id="cv"></div><div class="kp">'+["7","8","9","4","5","6","1","2","3","0","00",".","bs","c"].map(k=>'<button class="kk'+(lab[k]?" kx":"")+'" data-kd="'+k+'">'+(lab[k]||k)+'</button>').join("")+'<button class="kk kx" id="chint">ヒント（式）</button></div><div class="hint" id="ht" hidden>'+esc(cur.f)+'</div>';
+    h+=mBox()+'<button type="button" class="cv" id="cv"></button><div id="pad"></div><div class="hint" id="ht" hidden>'+esc(cur.f)+'</div>';
   }else{order=cur.o.map((_,i)=>i);if(!cur.g&&!cur.y)shuffle(order);h+=optsHTML(cur,order,null)}
-  $("#card").innerHTML=h+confHTML();
-  if(cur.L)drawToks();if(cur.ans!==undefined)drawCalc();
+  $("#card").innerHTML=h+memoHTML(cur)+confHTML();
+  if(cur.L)drawToks();if(cur.ans!==undefined)drawPad();
 }
 function drawCalc(){
-  $("#cv").innerHTML=cs?esc(cs.replace(/^\d+/,m=>Number(m).toLocaleString("ja-JP"))+" "+cur.u):'<span class="ph">数字を押す（単位：'+esc(cur.u)+'）</span>';
+  $("#cv").innerHTML='<span class="lab">答え</span>'+(cs?esc(cs.replace(/^\d+/,m=>Number(m).toLocaleString("ja-JP"))+" "+cur.u):'<span class="ph">数字を押す（単位：'+esc(cur.u)+'）</span>');
   $("#conf").classList.toggle("on",cs!==""&&!isNaN(+cs));
+}
+// ===== 計算メモ（答えとは別の、採点しない欄。本番は電卓が使えないので、計算はしない） =====
+const CT=/理論|電動機・変圧器|電熱/,canMemo=q=>q.ans===undefined&&!q.L&&!q.g&&!q.r&&CT.test(q.t);
+const mBag=()=>S.mode==="mock"&&S.mock?S.mock.memo||(S.mock.memo={}):memo;
+const mQ=()=>S.mode==="mock"?S.mock&&BY[S.mock.ids[S.mock.i]]:cur;
+const mGet=q=>mBag()[q.id]||"";
+const MK=["7","8","9","÷","√","4","5","6","×","²","1","2","3","−","(","0",".","＝","＋",")","L","R","nl","bs","c"],ML={L:"◀",R:"▶",nl:"改行",bs:"1字消す",c:"全消し"},MA={L:"カーソルを左へ",R:"カーソルを右へ"};
+const parts=q=>[...new Set([...(q.y?[]:(q.q.match(/\d[\d,]*(?:\.\d+)?/g)||[]).map(v=>v.replace(/,/g,"")).filter(v=>v.length>1)),"√3","π","cosθ","sinθ","I","V","R","X","Z","P","Q","r","％"])];
+const mBox=()=>'<button type="button" class="mm" id="mm"></button>';
+const mPad=q=>'<div class="mp">'+parts(q).map(v=>'<button class="chip" data-mk="'+esc(v)+'">'+esc(v)+'</button>').join("")+'</div><div class="kp k5">'+MK.map(k=>'<button class="kk'+(ML[k]?" kx":"")+'" data-mk="'+k+'"'+(MA[k]?' aria-label="'+MA[k]+'"':"")+'>'+(ML[k]||k)+'</button>').join("")+'</div>';
+const memoHTML=q=>{if(!canMemo(q))return "";const o=mOpen===q.id;return '<button class="exb" id="mopen" aria-expanded="'+o+'">'+(o?"計算メモを閉じる":"計算メモを開く")+(!o&&mGet(q)?"（書きかけあり）":"")+'</button>'+(o?'<div id="mw">'+mBox()+mPad(q)+'</div>':"")};
+function drawMemo(){
+  const b=$("#mm"),q=mQ();if(!b||!q)return;const t=mGet(q),on=mOn||mOpen===q.id;mPos=Math.min(mPos,t.length);
+  b.classList.toggle("on",on);b.classList.toggle("idle",!on&&!t);
+  b.innerHTML='<span class="lab">メモ</span>'+(t||on?esc(t.slice(0,mPos))+(on?'<i class="car"></i>':"")+esc(t.slice(mPos)):'<span class="ph">メモ：押すと途中の計算を書けます（採点なし）</span>');
+}
+function memoKey(k){
+  const q=mQ();if(!q)return;let t=mGet(q);
+  if(k==="L")mPos=Math.max(0,mPos-1);else if(k==="R")mPos=Math.min(t.length,mPos+1);
+  else if(k==="c"){t="";mPos=0}
+  else if(k==="bs"){if(mPos){t=t.slice(0,mPos-1)+t.slice(mPos);mPos--}}
+  else{const v=k==="nl"?"\n":k;if(t.length+v.length<=400){t=t.slice(0,mPos)+v+t.slice(mPos);mPos+=v.length}}
+  mBag()[q.id]=t;if(S.mode==="mock")save();drawMemo();
+}
+// メモに関わる押し方なら処理して true を返す
+function memoClick(at){
+  const k=at("[data-mk]");if(k){memoKey(k.dataset.mk);return true}
+  if(at("#mopen")){const q=mQ(),w=at("#mopen");mOpen=mOpen===q.id?"":q.id;mPos=mGet(q).length;const old=$("#mw");if(old)old.remove();w.outerHTML=memoHTML(q);drawMemo();return true}
+  if(at("#mm")){if(cur&&cur.ans!==undefined&&S.mode!=="mock"&&!mOn){mOn=true;mPos=mGet(cur).length;drawPad()}return true}
+  if(at("#cv")){if(mOn){mOn=false;drawPad()}return true}
+  return false;
+}
+function drawPad(){
+  const lab={bs:"1字消す",c:"全消し"};
+  $("#pad").innerHTML=mOn?mPad(cur):'<div class="kp">'+["7","8","9","4","5","6","1","2","3","0","00",".","bs","c"].map(k=>'<button class="kk'+(lab[k]?" kx":"")+'" data-kd="'+k+'">'+(lab[k]||k)+'</button>').join("")+'<button class="kk kx" id="chint">ヒント（式）</button></div>';
+  $("#cv").classList.toggle("on",!mOn);drawMemo();drawCalc();
 }
 const split=()=>{const i=toks.indexOf("／");return i<0?[toks,[]]:[toks.slice(0,i),toks.slice(i+1)]};
 function drawToks(){
@@ -1166,6 +1216,7 @@ function drawToks(){
 }
 $("#card").addEventListener("click",e=>{
   const at=s=>e.target.closest(s);
+  if(memoClick(at))return;
   if(S.mode==="mock"){mockClick(at);return}
   if(!cur)return;
   if(at("#exb")){peek=true;const v=$("#exv");v.hidden=!v.hidden;v.innerHTML=(cur.ans!==undefined?'<div>式：'+esc(cur.f)+'</div>':'<div><b>答え：'+ansHTML(cur)+'</b></div>')+'<div>'+esc(cur.e)+'</div>';return}
@@ -1206,7 +1257,7 @@ function answer(c){
     if(q.L){S.tw=S.tw||{};if(!ok&&Q.some(x=>x.t===q.t)){S.tw[q.t]=(S.tw[q.t]||0)+1;if(S.tw[q.t]>=3){S.forcePick={t:q.t,n:2};S.tw[q.t]=0}}}
     else if(S.forcePick&&--S.forcePick.n<=0)S.forcePick=null;
   }
-  save();
+  save();const mt=mGet(q).trim();
   let step="";
   if(inSrc&&done(tk)&&(!was||S.range===tk)){
     const ts=topics().filter(t=>t.startsWith("y:")===tk.startsWith("y:")),i=ts.indexOf(tk),nx=ts.slice(i+1).concat(ts.slice(0,i)).find(t=>!done(t));
@@ -1214,7 +1265,7 @@ function answer(c){
     fillBar();
   }
   const ex=$("#exp");ex.hidden=false;ex.className="exp"+(ok?"":" ng");
-  ex.innerHTML='<div class="hd">前の問題：'+(ok?"正解":"不正解")+"（"+CONF[c]+(peek?"・解説を見た":"")+'）</div><div class="ans">'+(ok?"":"正解は ")+(q.g&&!q.fig?esc(q.q)+"：":"")+ansHTML(q)+'</div>'+(ok?"":'<p>あなたの答え：'+esc(mine)+'</p>')+(q.ans!==undefined?'<p>式：'+esc(q.f)+'</p>':"")+'<p>'+esc(q.e)+'</p>'+(ok?"":'<button class="exb" id="again">問題をもう一度見る</button><div id="agv" hidden>'+(q.y?"":'<p>'+esc(q.g&&!q.fig?q.q+"："+q.ask:q.g?q.ask:q.q)+'</p>')+figHTML(q)+'</div>')+step+(saveOk?"":'<p>この端末に記録を保存できませんでした。</p>');
+  ex.innerHTML='<div class="hd">前の問題：'+(ok?"正解":"不正解")+"（"+CONF[c]+(peek?"・解説を見た":"")+'）</div><div class="ans">'+(ok?"":"正解は ")+(q.g&&!q.fig?esc(q.q)+"：":"")+ansHTML(q)+'</div>'+(ok?"":'<p>あなたの答え：'+esc(mine)+'</p>')+(q.ans!==undefined?'<p>式：'+esc(q.f)+'</p>':"")+'<p>'+esc(q.e)+'</p>'+(mt?'<p class="mmo"><b>あなたのメモ</b><br>'+esc(mt)+'</p>':"")+(ok?"":'<button class="exb" id="again">問題をもう一度見る</button><div id="agv" hidden>'+(q.y?"":'<p>'+esc(q.g&&!q.fig?q.q+"："+q.ask:q.g?q.ask:q.q)+'</p>')+figHTML(q)+'</div>')+step+(saveOk?"":'<p>この端末に記録を保存できませんでした。</p>');
   stats();next();window.scrollTo(0,0);
 }
 $("#exp").addEventListener("click",e=>{
@@ -1249,15 +1300,15 @@ function renderMock(){
     return}
   if(left()<=0){grade(true);return}
   const q=BY[M.ids[M.i]],nA=M.ans.filter(a=>a!==null).length;
-  card.innerHTML='<div class="mh"><span>問 <b>'+(M.i+1)+'</b> / '+M.n+'（解答ずみ '+nA+'）</span><span>残り <b id="clk">'+clock(left())+'</b></span></div>'+qHTML(q)+optsHTML(q,M.ord[M.i],M.ans[M.i])+'<div class="row3" style="margin-top:10px"><button data-mv="-1"'+(M.i?"":" disabled")+'>前へ</button><button data-list="1">一覧</button><button data-mv="1"'+(M.i<M.n-1?"":" disabled")+'>次へ</button></div><div id="ml" hidden><div class="grid">'+M.ids.map((_,i)=>'<button data-to="'+i+'" aria-label="問'+(i+1)+'" class="'+(M.ans[i]!==null?"dn ":"")+(i===M.i?"cu":"")+'">'+(i+1)+'</button>').join("")+'</div></div><div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn'+(nA===M.n?" main":"")+'" id="mg">採点する</button><button class="btn" id="mq">やめる</button></div>';
-  clearInterval(timer);timer=setInterval(()=>{const c=$("#clk");if(!c||S.mode!=="mock"||!S.mock){clearInterval(timer);return}const s=left();c.textContent=clock(s);if(s<=0)grade(true)},1000);
+  card.innerHTML='<div class="mh"><span>問 <b>'+(M.i+1)+'</b> / '+M.n+'（解答ずみ '+nA+'）</span><span>残り <b id="clk">'+clock(left())+'</b></span></div>'+qHTML(q)+optsHTML(q,M.ord[M.i],M.ans[M.i])+memoHTML(q)+'<div class="row3" style="margin-top:10px"><button data-mv="-1"'+(M.i?"":" disabled")+'>前へ</button><button data-list="1">一覧</button><button data-mv="1"'+(M.i<M.n-1?"":" disabled")+'>次へ</button></div><div id="ml" hidden><div class="grid">'+M.ids.map((_,i)=>'<button data-to="'+i+'" aria-label="問'+(i+1)+'" class="'+(M.ans[i]!==null?"dn ":"")+(i===M.i?"cu":"")+'">'+(i+1)+'</button>').join("")+'</div></div><div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn'+(nA===M.n?" main":"")+'" id="mg">採点する</button><button class="btn" id="mq">やめる</button></div>';
+  drawMemo();clearInterval(timer);timer=setInterval(()=>{const c=$("#clk");if(!c||S.mode!=="mock"||!S.mock){clearInterval(timer);return}const s=left();c.textContent=clock(s);if(s<=0)grade(true)},1000);
 }
 function twice(b,txt,fn){if(b.classList.contains("arm")){fn();return}const o=b.textContent;b.classList.add("arm");b.textContent=txt;setTimeout(()=>{b.classList.remove("arm");b.textContent=o},4000)}
 function mockClick(at){
   const n=at("[data-new],[data-py]");if(n){S.mock=n.dataset.py?pastMock(n.dataset.py):makeMock(+n.dataset.new);save();$("#exp").hidden=true;renderMock();window.scrollTo(0,0);return}
   if(at("#mback")){renderMock();window.scrollTo(0,0);return}
   const M=S.mock;if(!M)return;
-  const go=i=>{M.i=i;save();renderMock();window.scrollTo(0,0)};
+  const go=i=>{M.i=i;mOpen="";save();renderMock();window.scrollTo(0,0)};
   const o=at(".opt");if(o){M.ans[M.i]=+o.dataset.i;save();renderMock();return}
   const mv=at("[data-mv]");if(mv){go(M.i+ +mv.dataset.mv);return}
   const to=at("[data-to]");if(to){go(+to.dataset.to);return}
@@ -1315,10 +1366,10 @@ $("#bkLoad").addEventListener("click",()=>{
   let v=null;try{v=JSON.parse($("#bkText").value)}catch(e){}
   // ほかの資格のドリルの記録を貼ったときに、上書きしてしまわないようにする
   if(!valid(v)||(v.log.length&&!v.log.some(x=>x&&BY[x.id]))){$("#bkMsg").textContent="読み込めませんでした。このドリルで保存した文字を、そのまま貼り付けてください";return}
-  S=Object.assign(blank(),v);if(!SRC[S.mode]&&S.mode!=="mock")S.mode="group";cur=null;save();fillBar();stats();next();$("#bkMsg").textContent="戻しました（"+S.log.length+"問分）";
+  S=Object.assign(blank(),v);if(!SRC[S.mode]&&S.mode!=="mock")S.mode="pick";cur=null;save();fillBar();stats();next();$("#bkMsg").textContent="戻しました（"+S.log.length+"問分）";
 });
 $("#danger").addEventListener("click",e=>twice(e.target,"もう一度押すと記録を消します",()=>{S=Object.assign(blank(),{mode:S.mode,prac:S.prac});cur=null;save();e.target.classList.remove("arm");e.target.textContent="記録を消す";for(const s of ["#exp","#sum","#wl","#bk","#btnCopy"])$(s).hidden=true;fillBar();stats();next()}));
-if(!SRC[S.mode]&&S.mode!=="mock")S.mode="group";
+if(!SRC[S.mode]&&S.mode!=="mock")S.mode="pick";
 fillBar();stats();next();
 }
 </script>
