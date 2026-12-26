@@ -51,6 +51,14 @@ section li .nt{margin:4px 0 0;font-size:14px}
 .ln{display:flex;flex-wrap:wrap;column-gap:16px}
 .ln a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
 .ln .drill{min-height:32px;margin:6px 0;padding:0 12px}
+.ex{background:none;border:0;border-radius:0;padding:0;margin:0;font-size:14px}
+.ex summary{font-weight:400;font-size:15px;color:var(--acc);padding:10px 0}
+.ex p{margin:0 0 12px}
+section li .ex small{display:inline;margin-left:12px}
+.rel{margin:0;font-size:14px;color:var(--sub);display:flex;flex-wrap:wrap;column-gap:14px;align-items:center}
+.rel a{display:inline-flex;align-items:center;min-height:44px}
+section li{scroll-margin-top:120px}
+section li:target{outline:2px solid var(--acc);outline-offset:-2px;border-radius:8px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
@@ -70,6 +78,7 @@ section li .nt{margin:4px 0 0;font-size:14px}
 <label class="ck"><input id="d" type="checkbox">ドリルがあるものだけ<span id="cnt" role="status"></span></label>
 </div>
 <p class="note">「過去問」は公式に公開された問題か解答のページ、「例題」は見本の問題です。公開の範囲や年度は試験ごとに違います。</p>
+<p class="note">電気、消防、施工管理、安全衛生などの資格には、関連資格と、確かめられた免除や受験資格の近道も載せています。条件は細かいので、公式の案内で確かめてください。</p>
 <p id="none" hidden>見つかりませんでした。別の言葉で探すか、分野を「すべての分野」に戻してください。</p>
 {{LIST}}
 <script src="../search.js"></script>
@@ -92,6 +101,12 @@ section li .nt{margin:4px 0 0;font-size:14px}
     $('cnt').textContent=n+'件';$('none').hidden=n>0;
   }
   q.addEventListener('input',run);f.addEventListener('change',run);d.addEventListener('change',run);run();
+  // 関連資格を押したとき、絞り込みで隠れていれば外してから移動する
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest&&ev.target.closest('.rel a');if(!a)return;
+    var t=$(a.getAttribute('href').slice(1));
+    if(t&&(t.hidden||t.closest('section').hidden)){q.value='';f.value='';d.checked=false;run()}
+  });
 })();
 </script>
 </body>

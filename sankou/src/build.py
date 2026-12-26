@@ -67,11 +67,55 @@ missing = [s for s in drills if s != 'chiri' and s not in {i[2] for i in items}]
 if missing:
     fail('リンクのないドリルがあります: ' + ' '.join(missing))
 
+# 免除と近道（extra.txt）。名前 -> [(文, URL, 確認した日)]
+names, extra = {i[1] for i in items}, {}
+for no, line in enumerate((HERE / 'extra.txt').read_text(encoding='utf-8').splitlines(), 1):
+    if not line.strip() or line.startswith('#'):
+        continue
+    if line[0] == '@':
+        src = line[1:].rsplit('|', 1)
+        continue
+    keys, text = line.split('|')
+    for key in keys.split(','):
+        name = drills[key][0] if key in drills else key
+        if name not in names:
+            sys.exit(f'extra.txt: {no}行目の資格がありません: {key}')
+        extra.setdefault(name, []).append((text, *src))
+
+# 関連資格。診断ページの「つながり」から、下の分野の資格に4つまで出す
+REL_FIELDS = FIELDS[:4]
+related = {}
+for line in (ROOT / 'osusume/src/links.txt').read_text(encoding='utf-8').splitlines():
+    if line.startswith('> '):
+        a, b = ([x.split('#')[0] for x in s.strip().split(',')] for s in line[2:].split('|')[0].split('>'))
+        for x in a:
+            related.setdefault(x, ([], []))[0].extend(b)
+        for x in b:
+            related.setdefault(x, ([], []))[1].extend(a)
+
+def rel(slug):
+    if slug not in related or drills[slug][1] not in REL_FIELDS:
+        return []
+    out = [s for s in dict.fromkeys(related[slug][0] + related[slug][1])
+           if s in drills and drills[s][0] in names and series(drills[s][0]) != series(drills[slug][0])]
+    return out[:4]
+
+def more(name, slug):
+    s = ''
+    if name in extra:
+        li = ''.join(f'<p>{e(t)}<br><a href="{e(u)}" target="_blank" rel="noopener">公式の案内</a><small>{int(k[:4])}年{int(k[5:7])}月{int(k[8:])}日に確認</small></p>' for t, u, k in extra[name])
+        s += f'<details class="ex"><summary>免除と近道<span class="vh">（{e(name)}）</span></summary>{li}</details>'
+    rs = rel(slug)
+    if rs:
+        s += '<p class="rel">関連資格 ' + ''.join(f'<a href="#r-{x}">{e(drills[x][0])}</a>' for x in rs) + '</p>'
+    return s
+
 def row(name, slug, org, ls, note):
     a = ''.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(k)}<span class="vh">（{e(name)}）</span></a>' for k, u in ls)
     d = f'<a class="drill" href="../{slug}/">ドリル<span class="vh">（{e(name)}）</span></a>' if slug else ''
     n = f'<p class="nt">{e(note)}</p>' if note else ''
-    return f'<li><b>{e(name)}</b><small>{e(org)}</small>{n}<div class="ln">{d}{a}</div></li>'
+    i = f' id="r-{slug}"' if slug else ''
+    return f'<li{i}><b>{e(name)}</b><small>{e(org)}</small>{n}<div class="ln">{d}{a}</div>{more(name, slug)}</li>'
 
 def series(name):
     """系列の名前。第2種電気工事士 も 第1種電気工事士 も 電気工事士 になる"""

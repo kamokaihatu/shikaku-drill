@@ -15,7 +15,7 @@
 
 - `src100/` 資格100本シリーズ（追加分を含めて218本）の元データ。`list.txt`（全ドリルの名前と分野。この並びが一覧ページの並びになります）、`data/`（問題）、`template.html`（画面）から、`python3 src100/build.py` で各フォルダの `index.html` と一覧ページの数字を作ります。各フォルダの `index.html` は直接直さず、`src100/data/` を直して作り直します。
 
-- `sankou/` 試験の参考資料（公式サイト、過去問、教材のリンク集）。`sankou/src/refs.txt`（リンク）と `top.html`（日程つきの4試験）を直し、`python3 sankou/src/build.py` で作り直します。ドリルを足したら `refs.txt` にも1行足します。
+- `sankou/` 試験の参考資料（公式サイト、過去問、教材のリンク集）。`sankou/src/refs.txt`（リンク）と `top.html`（日程つきの4試験）を直し、`python3 sankou/src/build.py` で作り直します。ドリルを足したら `refs.txt` にも1行足します。 免除と受験資格の近道は `sankou/src/extra.txt`（公式の案内で確かめたことだけ、確認した日つき）、関連資格は `osusume/src/links.txt` の「>」の行から作ります。
 
 - `nittei/` 今日申し込める試験の一覧。開いた日（日本時間）で自動的に並べ替え、締切を過ぎた試験は出しません。`nittei/src/dates.txt`（申込期間、試験日、公式URL、確認した日）を直し、`python3 nittei/src/build.py` で作り直します。書き方は `dates.txt` の先頭にあります。公式の案内で確かめた日程だけを載せます。
 - `osusume/` おすすめ資格の診断（一覧ページからのリンクは外してある。AIは使わず、決まった条件で選ぶ）。`osusume/src/data.txt`（分野、難しさ、受験資格）と `links.txt`（級の並び、資格のつながりと理由）を直し、`python3 osusume/src/build.py` で作り直します。資格の名前は `src100/list.txt`、公式リンクは `sankou/src/refs.txt` から取るので、そちらを直したときも作り直します。ドリルを足したら `data.txt` にも1行足します。
