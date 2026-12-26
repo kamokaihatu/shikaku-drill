@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第三種電気主任技術者（電験三種） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>第三種電気主任技術者（電験三種） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="denken3-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","理論（知識）","真空中の2つの点電荷の間に働く力は、距離を2倍にすると何倍になるか",["1/4倍","1/2倍","2倍","4倍"],"クーロンの法則。力は距離の2乗に反比例する。"],
+["q002","理論（知識）","平行平板コンデンサの極板間隔を2倍、面積を2倍にすると静電容量は",["変わらない","2倍になる","4倍になる","1/2倍になる"],"C=εS/d。面積2倍で2倍、間隔2倍で1/2倍なので差し引き同じ。"],
+["q003","理論（知識）","電源につないだままのコンデンサの極板間に比誘電率2の誘電体を満たすと、蓄えられる電荷は",["2倍になる","変わらない","1/2倍になる","4倍になる"],"電圧が一定でCが2倍になるので、Q=CVも2倍。電源を切り離した場合は電荷が一定で電圧が1/2になる。"],
+["q004","理論（知識）","磁界中の導体に電流を流したときに働く力の向きを示すのは",["フレミングの左手の法則","フレミングの右手の法則","アンペアの右ねじの法則","レンツの法則"],"左手は電動機（力）、右手は発電機（起電力）と覚える。"],
+["q005","理論（知識）","「誘導起電力は磁束の変化を妨げる向きに生じる」という法則は",["レンツの法則","クーロンの法則","ジュールの法則","ビオ・サバールの法則"],"大きさはファラデーの電磁誘導の法則、向きはレンツの法則で決まる。"],
+["q006","理論（知識）","RLC直列回路が共振したとき、正しいものは",["電流が最大になり、力率が1になる","電流が最小になり、力率が0になる","インピーダンスが最大になる","コイルの電圧が0になる"],"ωL=1/(ωC)でリアクタンスが打ち消し合い、Z=Rで最小になる。"],
+["q007","理論（知識）","RLC並列回路が共振したとき、電源から流れる電流は",["最小になる","最大になる","0になる","無限大になる"],"LとCの電流が打ち消し合い、Rに流れる電流だけが電源から流れる。"],
+["q008","理論（知識）","インダクタンスLに電流Iが流れているとき、蓄えられるエネルギーは",["LI²/2","LI²","LI/2","L²I/2"],"コンデンサはCV²/2、コイルはLI²/2。"],
+["q009","理論（知識）","RL直列回路の時定数は",["L/R","RL","R/L","1/(RL)"],"RC回路の時定数はRC、RL回路はL/R。"],
+["q010","理論（知識）","n形半導体に加える不純物として適切なものは",["りん","ほう素","ガリウム","インジウム"],"りん、ひ素、アンチモンなど5価の元素（ドナー）を加えるとn形。ほう素など3価はp形。"],
+["q011","理論（知識）","逆方向電圧を加え、電圧をほぼ一定に保つ用途に使うダイオードは",["定電圧（ツェナー）ダイオード","可変容量ダイオード","発光ダイオード","トンネルダイオード"],"降伏現象の領域では、電流が変わっても電圧がほぼ一定になる。"],
+["q012","理論（知識）","理想的な演算増幅器の性質として誤っているものは",["出力インピーダンスが無限大である","入力インピーダンスが無限大である","電圧増幅度が無限大である","周波数帯域が無限に広い"],"理想では出力インピーダンスは0。"],
+["q013","理論（知識）","二電力計法で三相電力を測るとき、三相電力は2台の指示値の",["代数和","差","積","平均"],"力率が0.5より小さいと一方が負に振れるので、符号を含めて足す。"],
+["q014","理論（知識）","永久磁石可動コイル形計器が指示する値は",["平均値","実効値","最大値","瞬時値"],"直流用。可動鉄片形は実効値を指示し、主に商用周波数の交流に使う。"],
+["q015","理論（知識）","分流器の役割として正しいものは",["電流計の測定範囲を広げる","電圧計の測定範囲を広げる","電力計の誤差をなくす","変流器の代わりに絶縁する"],"分流器は電流計に並列、倍率器は電圧計に直列に接続する。"],
+["q016","電力","水力発電所の出力は、流量Qと有効落差Hにどう関係するか",["QとHの積に比例する","Qに比例しHに反比例する","QとHの和に比例する","Qの2乗とHに比例する"],"P=9.8QHη[kW]。"],
+["q017","電力","高落差に適する衝動水車は",["ペルトン水車","フランシス水車","カプラン水車","プロペラ水車"],"ペルトンは衝動水車で高落差用。フランシスは中落差、カプランなどは低落差の反動水車。"],
+["q018","電力","水車のキャビテーションを防ぐ対策として適切なものは",["吸出し管の高さを低くする","比速度をできるだけ大きくする","吸出し管の高さを高くする","回転速度を上げる"],"吸出し高さを抑え、比速度を大きくしすぎないことで、圧力の低下を防ぐ。"],
+["q019","電力","汽力発電所で、タービンの途中から抜いた蒸気で給水を加熱するサイクルは",["再生サイクル","再熱サイクル","カルノーサイクル","ブレイトンサイクル"],"再熱は高圧タービンを出た蒸気をボイラーで再加熱する方式。"],
+["q020","電力","ボイラー設備で、煙道の排ガスの熱でボイラー給水を加熱する装置は",["節炭器","空気予熱器","過熱器","復水器"],"節炭器は給水、空気予熱器は燃焼用空気を排ガスで加熱する。"],
+["q021","電力","コンバインドサイクル発電の構成として正しいものは",["ガスタービンと蒸気タービン","水車と蒸気タービン","風車とガスタービン","ディーゼル機関と水車"],"ガスタービンの排熱で蒸気を作り、蒸気タービンも回すので熱効率が高い。"],
+["q022","電力","加圧水型（PWR）原子炉の特徴として正しいものは",["蒸気発生器で二次系の蒸気を作る","炉心で直接蒸気を作りタービンへ送る","減速材に黒鉛を使う","冷却材に液体ナトリウムを使う"],"炉心で直接蒸気を作るのは沸騰水型（BWR）。どちらも軽水が減速材と冷却材を兼ねる。"],
+["q023","電力","変圧器の並行運転で、循環電流を防ぐために等しくする必要があるものは",["変圧比（巻数比）","定格容量","鉄損","冷却方式"],"変圧比と極性が等しいことが必要。負荷を容量に比例して分担するには%インピーダンスも等しくする。"],
+["q024","電力","電路の短絡電流を遮断できる機器は",["遮断器","断路器","負荷開閉器","接地開閉器"],"断路器は原則として無負荷の電路を切り離す。負荷開閉器は負荷電流まで。"],
+["q025","電力","ガス絶縁開閉装置（GIS）で主に使われてきた絶縁ガスは",["六ふっ化硫黄（SF₆）","二酸化炭素","水素","アルゴン"],"絶縁耐力と消弧能力が高いが、温室効果が非常に大きいので回収が必要。"],
+["q026","電力","送電線の表皮効果が大きくなる条件は",["周波数が高く、導体が太い","周波数が低く、導体が太い","周波数が高く、導体が細い","周波数が低く、導体が細い"],"電流が導体の表面に集まり、実効抵抗が増える。"],
+["q027","電力","架空送電線のコロナ放電を抑える方法として適切なものは",["多導体を使う","導体を細くする","線間距離を縮める","周波数を上げる"],"多導体や太い電線にすると表面の電位の傾きが下がり、コロナが出にくい。"],
+["q028","電力","長距離送電線などで、軽負荷時に受電端電圧が送電端電圧より高くなる現象は",["フェランチ効果","表皮効果","コロナ現象","近接効果"],"進み電流が線路のリアクタンスを流れて起こる。分路リアクトルで抑える。"],
+["q029","電力","電力ケーブルの充電電流を大きくする要因は",["静電容量の増加","抵抗の増加","絶縁厚さの増加","電圧の低下"],"Ic=ωCEで、静電容量・電圧・周波数に比例する。"],
+["q030","電力","中性点の接地方式で、地絡電流が最も小さく、間欠アーク地絡による異常電圧に注意するものは",["非接地方式","直接接地方式","抵抗接地方式","直列抵抗接地方式"],"日本の6.6kV配電系統で採用。直接接地は187kV以上の超高圧で採用され、地絡電流が大きい。"],
+["q031","電力","配電線の電圧調整に使われる柱上の機器は",["自動電圧調整器（SVR）","避雷器","高圧カットアウト","区分開閉器"],"高圧配電線の途中に置いて、負荷の変動による電圧の変動を補償する。"],
+["q032","電力","スポットネットワーク受電方式の特徴は",["1回線が停止しても受電を続けられる","設備費が最も安い","1回線だけで受電する","低圧側に保護装置がいらない"],"複数回線の配電線から受電し、ネットワークプロテクタで保護する信頼度の高い方式。"],
+["q033","機械","直流電動機の回転速度を上げる方法として適切なものは",["界磁磁束を弱める","界磁磁束を強める","電機子電圧を下げる","電機子回路に抵抗を入れる"],"N=(V-IaRa)/(kΦ)。Φを減らすか電圧を上げると速くなる。"],
+["q034","機械","直流直巻電動機を無負荷で運転すると",["回転速度が危険なほど上がる","停止する","逆回転する","定格速度を保つ"],"負荷電流が減ると磁束も減り、速度が急上昇する。無負荷運転は避ける。"],
+["q035","機械","変圧器の鉄損を求める試験は",["無負荷試験","短絡試験","温度上昇試験","極性試験"],"無負荷試験で鉄損、短絡試験で銅損とインピーダンス電圧を求める。"],
+["q036","機械","変圧器の効率が最大になる条件は",["鉄損と銅損が等しい","鉄損が0になる","銅損が最大になる","定格負荷である"],"銅損は負荷率の2乗に比例し、鉄損は一定。両者が等しい負荷で効率が最大。"],
+["q037","機械","単巻変圧器の特徴として正しいものは",["一次と二次の巻線の一部が共通である","一次と二次が完全に絶縁される","二次側を開放してはならない","直流も変圧できる"],"小形で効率がよいが、一次と二次が絶縁されない。"],
+["q038","機械","運転中の変流器の二次側を開放してはならない理由は",["二次側に高電圧が発生し焼損の恐れがあるから","一次電流が0になるから","二次側に大電流が流れるから","一次側が短絡するから"],"一次電流がすべて励磁電流になり、磁気飽和して高電圧が生じる。"],
+["q039","機械","三相誘導電動機のトルクは、すべりが同じとき電源電圧の",["2乗に比例する","1乗に比例する","平方根に比例する","2乗に反比例する"],"電圧が10%下がると、トルクは約19%下がる。"],
+["q040","機械","巻線形誘導電動機の比例推移を利用して行うことは",["二次抵抗で始動トルクを大きくする","二次抵抗で最大トルクを大きくする","一次抵抗で力率を1にする","周波数を変える"],"最大トルクの大きさは変わらず、生じるすべりが二次抵抗に比例して移る。"],
+["q041","機械","かご形誘導電動機をスターデルタ始動すると、線電流は全電圧始動の",["1/3になる","1/√3になる","1/2になる","√3倍になる"],"始動電流も始動トルクも1/3になる。"],
+["q042","機械","同期電動機のV曲線は、何と何の関係を表すか",["界磁電流と電機子電流","負荷と回転速度","トルクとすべり","電圧と周波数"],"界磁電流を増やすと進み力率、減らすと遅れ力率になる。最小点が力率1。"],
+["q043","機械","同期発電機の並行運転の条件に含まれないものは",["定格容量が等しいこと","電圧の大きさが等しいこと","周波数が等しいこと","位相が一致していること"],"容量は違ってもよい。ほかに相順と波形も一致させる。"],
+["q044","機械","サイリスタの説明として正しいものは",["ゲート信号でオンにできるが、オフにはできない","ゲート信号でオンもオフもできる","常に双方向に電流を流す","光だけで動作する"],"オフにするには電流を保持電流以下にする。GTOやIGBTは自己消弧できる。"],
+["q045","機械","直流電圧を高い直流電圧に変える回路は",["昇圧チョッパ","降圧チョッパ","整流回路","インバータ"],"理想的には出力V=E/(1-D)。Dは通流率。"],
+["q046","機械","インバータの働きは",["直流を交流に変える","交流を直流に変える","直流電圧を下げる","交流の電圧だけを変える"],"交流を直流に変えるのは整流器（コンバータ）。"],
+["q047","機械","照度の単位は",["ルクス[lx]","ルーメン[lm]","カンデラ[cd]","カンデラ毎平方メートル[cd/m²]"],"光束がlm、光度がcd、輝度がcd/m²。"],
+["q048","機械","自動制御で、一次遅れ要素の伝達関数は",["K/(1+Ts)","Ks","K/s","K(1+Ts)"],"Ksは微分要素、K/sは積分要素。"],
+["q049","機械","2進数1011を10進数で表すと",["11","10","13","9"],"8+0+2+1=11。"],
+["q050","機械","鉛蓄電池が放電すると電解液の比重は",["下がる","上がる","変わらない","0になる"],"硫酸が使われて水ができるので比重が下がる。公称電圧は1セル2V。"],
+["q051","法規","電圧の種別で、交流の低圧は",["600V以下","750V以下","300V以下","1000V以下"],"交流は600V以下、直流は750V以下が低圧。高圧は7000V以下、それを超えると特別高圧。"],
+["q052","法規","電気工作物のうち、電力会社などの電気事業用と自家用を合わせて何というか",["事業用電気工作物","一般用電気工作物","小規模発電設備","特定電気用品"],"事業用電気工作物は、電気事業の用に供するものと自家用に分かれる。"],
+["q053","法規","事業用電気工作物の設置者が保安規程を届け出る時期は",["使用を開始する前","使用開始から30日以内","事故が起きた後","工事完了から1年以内"],"保安規程は組織ごとに定め、使用の開始前に届け出る。"],
+["q054","法規","第三種電気主任技術者免状で監督できる範囲は、原則として電圧が何V未満か",["50000V未満","7000V未満","170000V未満","100000V未満"],"出力5000kW以上の発電所は除く。第二種は170000V未満。"],
+["q055","法規","感電死傷事故が起きたときの電気事故報告で、速報の期限は",["事故の発生を知った時から24時間以内","事故の発生を知った時から48時間以内","事故の発生を知った日から7日以内","事故の発生を知った日から30日以内"],"速報は24時間以内、詳報は30日以内。"],
+["q056","法規","D種接地工事の接地抵抗値は、原則として",["100Ω以下","10Ω以下","500Ω以下","30Ω以下"],"地絡時に0.5秒以内に自動遮断する装置を付ければ500Ω以下でよい。"],
+["q057","法規","A種接地工事の接地抵抗値は",["10Ω以下","100Ω以下","30Ω以下","1Ω以下"],"A種は10Ω以下、接地線は直径2.6mm以上の軟銅線など。"],
+["q058","法規","B種接地工事を施す箇所は",["高圧と低圧を結合する変圧器の低圧側","高圧機器の金属製外箱","300V以下の機器の金属製外箱","避雷器"],"混触による低圧側の電位上昇を防ぐ。高圧機器の外箱と避雷器はA種。"],
+["q059","法規","300Vを超える低圧機器の金属製外箱に施す接地工事は",["C種接地工事","A種接地工事","B種接地工事","D種接地工事"],"300V以下はD種、300Vを超える低圧はC種（10Ω以下）。"],
+["q060","法規","使用電圧が300Vを超える低圧電路の絶縁抵抗値は",["0.4MΩ以上","0.1MΩ以上","0.2MΩ以上","1.0MΩ以上"],"300V以下で対地電圧150V以下は0.1、その他の300V以下は0.2、300V超は0.4MΩ以上。"],
+["q061","法規","最大使用電圧6900Vの交流電路の絶縁耐力試験で加える電圧は",["10350V","8625V","13800V","6900V"],"7000V以下は最大使用電圧の1.5倍を連続10分間加える。"],
+["q062","法規","高圧架空電線が道路を横断するときの路面上の高さは、原則として",["6m以上","5m以上","4m以上","5.5m以上"],"道路横断は低圧も高圧も6m以上。鉄道の横断はレール面上5.5m以上。"],
+["q063","法規","風圧荷重の計算で、甲種風圧荷重の基礎となる風速は",["40m/s","30m/s","50m/s","60m/s"],"電気設備の技術基準の解釈では、10分間平均で風速40m/s以上を想定する。"],
+["q064","法規","需要率の計算式は",["最大需要電力÷設備容量×100","平均需要電力÷最大需要電力×100","最大需要電力の和÷合成最大需要電力","平均需要電力÷設備容量×100"],"2番目は負荷率、3番目は不等率。"],
+["q065","理論（計算）","6Ωと3Ωの抵抗を並列にし、4Ωを直列につないだ。合成抵抗は",["6Ω","13Ω","2Ω","4.5Ω"],"並列部分は6×3÷(6+3)=2Ω。2+4=6Ω。"],
+["q066","理論（計算）","起電力12V、内部抵抗1Ωの電池に5Ωの抵抗をつないだ。流れる電流は",["2A","2.4A","12A","3A"],"12÷(1+5)=2A。"],
+["q067","理論（計算）","起電力10V、内部抵抗2Ωの電源から取り出せる最大電力は",["12.5W","25W","50W","10W"],"負荷も2Ωのとき最大。P=E²/(4r)=100÷8=12.5W。"],
+["q068","理論（計算）","20Ωの抵抗に3Aを10秒間流した。発生する熱量は",["1800J","600J","180J","900J"],"I²Rt=9×20×10=1800J。"],
+["q069","理論（計算）","2μFと3μFのコンデンサを直列につないだ合成静電容量は",["1.2μF","5μF","2.5μF","6μF"],"2×3÷(2+3)=1.2μF。直列は抵抗の並列と同じ形。"],
+["q070","理論（計算）","2μFと3μFを直列にし、両端に100Vを加えた。2μFにかかる電圧は",["60V","40V","50V","33.3V"],"電荷が等しいので電圧は容量に反比例。100×3÷5=60V。"],
+["q071","理論（計算）","10μFのコンデンサを100Vで充電した。蓄えられるエネルギーは",["0.05J","0.1J","0.5J","1J"],"CV²/2=10×10⁻⁶×100²÷2=0.05J。"],
+["q072","理論（計算）","真空中で1μCの点電荷2個を0.3m離した。働く力は（9×10⁹を使う）",["0.1N","0.03N","0.3N","1N"],"9×10⁹×10⁻¹²÷0.09=0.1N。"],
+["q073","理論（計算）","磁束密度0.5Tの磁界と直角に置いた長さ0.4mの導体に10Aを流した。働く力は",["2N","0.2N","20N","1.25N"],"F=BIL=0.5×10×0.4=2N。"],
+["q074","理論（計算）","磁束密度0.8Tの中を長さ0.5mの導体が磁界と直角に10m/sで動く。起電力は",["4V","8V","0.4V","16V"],"e=BLv=0.8×0.5×10=4V。"],
+["q075","理論（計算）","インダクタンス0.2Hのコイルの電流が0.1秒間に3A変化した。起電力の大きさは",["6V","0.6V","0.06V","1.5V"],"e=LΔI/Δt=0.2×3÷0.1=6V。"],
+["q076","理論（計算）","自己インダクタンス4Hと9H、結合係数0.5のとき、相互インダクタンスは",["3H","6H","18H","6.5H"],"M=k√(L1L2)=0.5×√36=3H。"],
+["q077","理論（計算）","R=3Ω、XL=8Ω、XC=4Ωの直列回路のインピーダンスは",["5Ω","15Ω","7Ω","12.4Ω"],"√(3²+(8-4)²)=5Ω。"],
+["q078","理論（計算）","R=6Ω、XL=8Ωの直列回路に100Vを加えた。消費電力は",["600W","1000W","800W","360W"],"Z=10Ω、I=10A。P=I²R=100×6=600W。"],
+["q079","理論（計算）","R=6Ω、XL=8Ωの直列回路の力率は",["0.6","0.8","0.75","1.33"],"cosφ=R/Z=6÷10=0.6。"],
+["q080","理論（計算）","0.1Hのコイルの50Hzにおける誘導性リアクタンスは",["31.4Ω","5Ω","15.7Ω","62.8Ω"],"2πfL=2×3.14×50×0.1=31.4Ω。"],
+["q081","理論（計算）","100μFのコンデンサの50Hzにおける容量性リアクタンスは",["31.8Ω","15.9Ω","200Ω","3.18Ω"],"1/(2πfC)=1÷(314×100×10⁻⁶)=31.8Ω。"],
+["q082","理論（計算）","線間電圧200Vの三相電源に、1相が3+j4Ωの平衡負荷をY結線した。線電流は",["23.1A","40A","69.3A","28.6A"],"相電圧200÷√3=115.5V。115.5÷5=23.1A。"],
+["q083","理論（計算）","線間電圧200Vの三相電源に、1相が3+j4Ωの平衡負荷をΔ結線した。線電流は",["69.3A","40A","23.1A","120A"],"相電流200÷5=40A。線電流は√3倍で69.3A。"],
+["q084","理論（計算）","線間電圧200V、線電流10A、力率0.8の平衡三相負荷の電力は",["2.77kW","1.6kW","3.46kW","4.8kW"],"√3×200×10×0.8=2771W=2.77kW。"],
+["q085","理論（計算）","最大目盛10mA、内部抵抗9Ωの電流計で100mAまで測るための分流器の抵抗は",["1Ω","0.9Ω","81Ω","90Ω"],"分流器に90mA流す。9×10÷90=1Ω。"],
+["q086","理論（計算）","R=100kΩ、C=10μFの直列回路の時定数は",["1秒","10秒","0.1秒","100秒"],"RC=100×10³×10×10⁻⁶=1秒。"],
+["q087","理論（計算）","反転増幅回路で入力抵抗10kΩ、帰還抵抗50kΩのとき、電圧増幅度の大きさは",["5倍","6倍","0.2倍","4倍"],"反転増幅はRf/R=5倍。非反転なら1+5=6倍。"],
+["q088","電力（計算）","有効落差100m、流量20m³/s、総合効率85%の水力発電所の出力は",["16.7MW","19.6MW","1.7MW","23.1MW"],"9.8×20×100×0.85=16660kW=16.7MW。"],
+["q089","電力（計算）","毎秒5m³の水を全揚程80m（損失込み）でくみ上げる。ポンプと電動機の総合効率80%のとき電動機入力は",["4.9MW","3.92MW","3.14MW","0.5MW"],"9.8×5×80÷0.8=4900kW。揚水は効率で割る。"],
+["q090","電力（計算）","熱効率40%の火力発電所の熱消費率は（1kW·h=3600kJ）",["9000kJ/(kW·h)","1440kJ/(kW·h)","3600kJ/(kW·h)","14400kJ/(kW·h)"],"3600÷0.4=9000kJ/(kW·h)。"],
+["q091","電力（計算）","出力100MWの火力発電所が、発熱量40MJ/kgの燃料を毎時24t使う。発電端熱効率は",["37.5%","26.7%","41.7%","60%"],"360000MJ÷(24000×40)MJ=0.375。"],
+["q092","電力（計算）","三相3線式配電線の1線がR=0.5Ω、X=0.4Ω。線電流100A、遅れ力率0.8のとき電圧降下（簡略式）は",["111V","64V","128V","86.6V"],"√3×I(Rcosφ+Xsinφ)=√3×100×(0.5×0.8+0.4×0.6)=111V。"],
+["q093","電力（計算）","三相3線式で1線の抵抗0.2Ω、線電流100Aのとき、線路の全電力損失は",["6kW","2kW","4kW","3.46kW"],"3I²R=3×100²×0.2=6000W。"],
+["q094","電力（計算）","800kW、遅れ力率0.8の負荷を力率1に改善するのに必要なコンデンサ容量は",["600kvar","800kvar","1000kvar","480kvar"],"無効電力=800×0.6÷0.8=600kvar。"],
+["q095","電力（計算）","600kW、遅れ力率0.6の負荷を力率0.8にするのに必要なコンデンサ容量は",["350kvar","800kvar","450kvar","250kvar"],"600×(0.8/0.6)-600×(0.6/0.8)=800-450=350kvar。"],
+["q096","電力（計算）","基準容量10MV·A、線間電圧6.6kV、短絡点までの%Zが5%のとき、三相短絡電流は",["17.5kA","30.3kA","8.75kA","10.1kA"],"定格電流10000÷(√3×6.6)=875A。875÷0.05=17500A。"],
+["q097","電力（計算）","径間100m、電線1mの荷重20N、水平張力10000Nのとき、電線のたるみは",["2.5m","5m","1.25m","10m"],"D=WS²/(8T)=20×10000÷80000=2.5m。"],
+["q098","電力（計算）","力率を0.8から1に改善した。負荷の電力と電圧が同じとき、線路損失は元の何%になるか",["64%","80%","36%","125%"],"電流は0.8倍になり、損失は電流の2乗なので0.64倍。"],
+["q099","機械（計算）","4極の同期機の50Hzにおける同期速度は",["1500min⁻¹","3000min⁻¹","750min⁻¹","1800min⁻¹"],"120f/p=120×50÷4=1500。"],
+["q100","機械（計算）","4極60Hzの誘導電動機が1746min⁻¹で運転している。すべりは",["3%","5.4%","5.8%","97%"],"同期速度1800。(1800-1746)÷1800=0.03。"],
+["q101","機械（計算）","6極50Hzの誘導電動機がすべり4%で運転している。回転速度は",["960min⁻¹","1000min⁻¹","1440min⁻¹","940min⁻¹"],"同期速度1000。1000×(1-0.04)=960。"],
+["q102","機械（計算）","誘導電動機の二次入力が10kW、すべり5%のとき、二次銅損は",["500W","950W","50W","9500W"],"二次銅損=sP2=0.05×10000=500W。機械的出力は9500W。"],
+["q103","機械（計算）","出力7.5kW、回転速度1500min⁻¹の電動機のトルクは",["47.7N·m","5N·m","95.5N·m","300N·m"],"T=P/ω=7500÷(2π×1500÷60)=47.7N·m。"],
+["q104","機械（計算）","一次電圧6600V、二次電圧210Vの変圧器の巻数比は",["31.4","3.14","18.1","54.4"],"6600÷210=31.4。"],
+["q105","機械（計算）","鉄損200W、全負荷銅損800Wの変圧器の効率が最大になる負荷は、定格の何%か",["50%","25%","40%","75%"],"√(200÷800)=0.5。"],
+["q106","機械（計算）","定格10kV·A、鉄損100W、全負荷銅損300Wの変圧器の、力率1での全負荷効率は",["96.2%","97.1%","96%","99%"],"10000÷(10000+100+300)=0.9615。"],
+["q107","機械（計算）","端子電圧200V、電機子電流50A、電機子抵抗0.2Ωの直流電動機の逆起電力は",["190V","210V","200V","180V"],"E=V-IaRa=200-50×0.2=190V。発電機なら足して210V。"],
+["q108","機械（計算）","逆起電力190V、電機子電流50Aの直流電動機の機械的出力（損失を含む発生動力）は",["9.5kW","10kW","10.5kW","3.8kW"],"EIa=190×50=9500W。"],
+["q109","機械（計算）","降圧チョッパの入力が200V、通流率0.4のとき、出力の平均電圧は",["80V","120V","333V","500V"],"V=DE=0.4×200=80V。"],
+["q110","機械（計算）","昇圧チョッパの入力が100V、通流率0.5のとき、出力の平均電圧は",["200V","50V","150V","100V"],"V=E/(1-D)=100÷0.5=200V。"],
+["q111","機械（計算）","光度200cdの点光源の真下2mの水平面照度は",["50lx","100lx","400lx","25lx"],"E=I/r²=200÷4=50lx。"],
+["q112","機械（計算）","面積50m²の部屋に光束4000lmの灯具を10台付ける。照明率0.5、保守率0.8のとき平均照度は",["320lx","400lx","640lx","200lx"],"4000×10×0.5×0.8÷50=320lx。"],
+["q113","機械（計算）","20℃の水100Lを60℃にする。効率80%の電熱器で必要な電力量は（水の比熱4.19kJ/(kg·K)）",["5.82kW·h","4.66kW·h","3.72kW·h","8.73kW·h"],"100×4.19×40=16760kJ。÷3600÷0.8=5.82kW·h。"],
+["q114","機械（計算）","同期発電機の短絡比が1.25のとき、百分率同期インピーダンスは",["80%","125%","64%","25%"],"%Z=100÷短絡比=80%。"],
+["q115","法規（計算）","設備容量500kW、需要率60%の需要家の最大需要電力は",["300kW","833kW","200kW","500kW"],"500×0.6=300kW。"],
+["q116","法規（計算）","最大需要電力300kW、負荷率50%の需要家の1日の使用電力量は",["3600kW·h","7200kW·h","150kW·h","1800kW·h"],"平均電力150kW×24h=3600kW·h。"],
+["q117","法規（計算）","最大需要電力が200kWと300kWの2需要家があり、不等率が1.25のとき、合成最大需要電力は",["400kW","625kW","500kW","250kW"],"500÷1.25=400kW。"],
+["q118","法規（計算）","高圧側電路の1線地絡電流が5Aのとき、B種接地抵抗の上限は（自動遮断装置なし）",["30Ω","60Ω","120Ω","150Ω"],"150÷Ig=150÷5=30Ω。1秒を超え2秒以内に遮断なら300、1秒以内なら600を使う。"],
+["q119","法規（計算）","最大供給電流50A、使用電圧200Vの低圧電線路の、電線と大地の間の漏えい電流の上限は",["25mA","50mA","10mA","100mA"],"最大供給電流の1/2000以下。50÷2000=0.025A。"],
+["q120","法規（計算）","水平張力10kNの電線を、支線と電柱の角度30度で支える。支線の張力は（取付け高さは同じ）",["20kN","11.5kN","5kN","17.3kN"],"T=P/sin30°=10÷0.5=20kN。安全率はこれに掛ける。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【第三種電気主任技術者（電験三種）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>
