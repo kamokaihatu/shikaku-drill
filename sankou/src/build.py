@@ -8,28 +8,12 @@ ROOT = HERE.parent.parent
 CHECKED = '2026年12月27日'
 FIELDS = ['電気・通信', '設備・エネルギー・環境', '建設・測量', '安全衛生', '不動産', '法律・労務', '会計・金融・経営',
           'IT・データ', '医療・福祉', '食・飲みもの', '美容・暮らし', '運輸・乗りもの', '観光・旅行', '語学', '教養', '公務員', '技能検定', 'レア検定']
-# 一覧ページの分野を、このページではさらに細かく分ける
-MOVE = {s: f for f, names in {
-    '食・飲みもの': 'chori seika shokuseikatsu3',
-    '美容・暮らし': 'biyoshi shikisai2 shikisai3',
-    '語学': 'eiken2 eiken3', '教養': 'kanken2 kanken3',
-    '会計・金融・経営': 'hisho2',
-}.items() for s in names.split()}
-MOVE_FIELD = {'医療・福祉・食': '医療・福祉', '運輸・語学・教養': '運輸・乗りもの'}
-MAIN = {
-    'denko1': ('第1種電気工事士', '電気・通信'), 'denkiseko1': ('1級電気工事施工管理技士', '電気・通信'),
-    'shobo': ('消防設備士（甲種・乙種の全類と特類）', '設備・エネルギー・環境'), 'kisho': ('気象予報士', '教養'),
-    'ryoko': ('旅行業務取扱管理者（総合・国内）', '観光・旅行'), 'cruise': ('クルーズ・コンサルタント', '観光・旅行'),
-    'sekaken': ('世界遺産検定2級', '観光・旅行'), 'keiri1': ('建設業経理士1級', '会計・金融・経営'),
-    'shiwake': ('建設業経理士2級', '会計・金融・経営'),
-}
-# 通称でも検索に当たるようにする
-ALIAS = {
-    '宅地建物取引士': '宅建 たっけん', '電気主任技術者': '電験 でんけん', '電気工事士': '電工', '乙種第4類': '乙四 乙4',
-    'マンション管理士': 'マン管', '管理業務主任者': '管業', '簿記': 'ぼき', '社会保険労務士': '社労士', '建築物環境衛生管理技術者': 'ビル管',
-    '玉掛け': 'たまかけ', '実用英語技能検定': '英検', '日本漢字能力検定': '漢検', '介護支援専門員': 'ケアマネ',
-    '賃貸不動産経営管理士': '賃管', '施工管理': 'セコカン', 'フォークリフト': 'リフト', '世界遺産検定': '世界遺産 せかけん',
-}
+# 同じ系列とみなす試験。書いていないものは、名前から級や種を除いた部分が同じなら同じ系列になる
+SERIES = ['高圧ガス製造保安責任者', '小型船舶操縦士', '海上特殊無線技士', '陸上特殊無線技士', '労働安全コンサルタント', '労働衛生コンサルタント',
+          'ボイラー溶接士', '公害防止', '環境計量士', '電気通信主任技術者', '原価計算', '自動車免許', '二輪免許', '自動車整備士',
+          '秘書検定', '車両系建設機械', '個人情報保護', '漢検', '英検', '世界遺産検定', '旅行業務取扱管理者', '建設業経理', '統計検定', '技術士第1次試験']
+SAME = {'労働衛生コンサルタント': '労働安全コンサルタント', '二輪免許': '自動車免許'}
+
 e = html.escape
 
 def fail(msg):
@@ -44,11 +28,11 @@ def links(parts, no):
         out.append(m.groups())
     return out
 
-drills = dict(MAIN)
+drills = {}
 for line in (ROOT / 'src100/list.txt').read_text(encoding='utf-8').splitlines():
     if line.strip() and not line.startswith('#'):
         slug, name, field = line.split('|')[:3]
-        drills[slug] = (name, MOVE.get(slug) or MOVE_FIELD.get(field, field))
+        drills[slug] = (name, field)
 
 items, org, shared, field, seen = [], None, [], None, set()
 for no, line in enumerate((HERE / 'refs.txt').read_text(encoding='utf-8').splitlines(), 1):
@@ -79,23 +63,54 @@ for no, line in enumerate((HERE / 'refs.txt').read_text(encoding='utf-8').splitl
             fail(f'{no}行目にリンクがありません: {name}')
         items.append((f, name, slug, org, merged, note))
 
-missing = [s for s in drills if s not in {i[2] for i in items}]
+missing = [s for s in drills if s != 'chiri' and s not in {i[2] for i in items}]
 if missing:
     fail('リンクのないドリルがあります: ' + ' '.join(missing))
 
 def row(name, slug, org, ls, note):
     a = ''.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(k)}<span class="vh">（{e(name)}）</span></a>' for k, u in ls)
     d = f'<a class="drill" href="../{slug}/">ドリル<span class="vh">（{e(name)}）</span></a>' if slug else ''
-    al = ' '.join(v for k, v in ALIAS.items() if k in name)
-    k = f' data-k="{e(al)}"' if al else ''
     n = f'<p class="nt">{e(note)}</p>' if note else ''
-    return f'<li{k}><b>{e(name)}</b><small>{e(org)}</small>{n}<div class="ln">{d}{a}</div></li>'
+    return f'<li><b>{e(name)}</b><small>{e(org)}</small>{n}<div class="ln">{d}{a}</div></li>'
+
+def series(name):
+    """系列の名前。第2種電気工事士 も 第1種電気工事士 も 電気工事士 になる"""
+    for s in SERIES:
+        if s in name and not name.startswith('国連'):
+            return SAME.get(s, s)
+    s = re.sub(r'（[^）]*）', '', name)
+    s = re.sub(r'第?準?\d+[級種類等次]|[甲乙丙]種|[特初]級|認定講習|\s', '', s)
+    return s or name
+
+def level(name):
+    """やさしい順の並び。小さいほどやさしい"""
+    if re.search(r'初級|特殊小型|レーダー級|国内電信級|^普通ボイラー|事務士', name):
+        return -20
+    if '（' in name and re.search(r'\d級.*・.*\d級', name):
+        return 99  # いくつかの級をまとめた行は系列の最後
+    if re.search(r'特級|特別ボイラー', name):
+        return 0
+    m = re.search(r'(準?)(\d+)[級種等]', name)
+    if m:
+        return -int(m[2]) - (0.5 if m[1] else 0)
+    m = re.search(r'([甲乙丙])種(?:第(\d)類)?', name)
+    if m:
+        return {'丙': -3, '乙': -2, '甲': -1}[m[1]] + int(m[2] or 0) / 100
+    return 0
+
+order = {s: n for n, s in enumerate(drills)}
+home = {series(drills[s][0]): drills[s][1] for s in drills}
+items = [(home.get(series(i[1]), i[0]),) + i[1:] for i in items]
 
 body, opts = [], []
 for f in FIELDS:
     group = [i for i in items if i[0] == f]
-    # ドリルがあるものを先に出す
-    group.sort(key=lambda i: i[2] is None)
+    # ドリルのある系列を一覧ページと同じ順で先に出し、系列の中はやさしい順にする
+    first = {}
+    for n, i in enumerate(group):
+        k = series(i[1])
+        first[k] = min(first.get(k, 10**6), order[i[2]] if i[2] else 10**4 + n)
+    group.sort(key=lambda i: (first[series(i[1])], level(i[1])))
     opts.append(f'<option value="{e(f)}">{e(f)}（{len(group)}）</option>')
     body.append(f'<section data-f="{e(f)}"><h3>{e(f)}</h3><ul>\n' + '\n'.join(row(*i[1:]) for i in group) + '\n</ul></section>')
 

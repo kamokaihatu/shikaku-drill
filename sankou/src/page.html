@@ -72,16 +72,15 @@ section li .nt{margin:4px 0 0;font-size:14px}
 <p class="note">「過去問」は公式に公開された問題か解答のページ、「例題」は見本の問題です。公開の範囲や年度は試験ごとに違います。</p>
 <p id="none" hidden>見つかりませんでした。別の言葉で探すか、分野を「すべての分野」に戻してください。</p>
 {{LIST}}
+<script src="../search.js"></script>
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)},q=$('q'),f=$('f'),d=$('d');
-  // 全角と半角、大文字と小文字、ひらがなとカタカナの違いを無視する
-  function norm(s){return s.normalize('NFKC').toLowerCase().replace(/[\u3041-\u3096]/g,function(c){return String.fromCharCode(c.charCodeAt(0)+96)})}
   var secs=[].map.call(document.querySelectorAll('section'),function(s){
     return {el:s,f:s.dataset.f,rows:[].map.call(s.querySelectorAll('li'),function(li){
-      return {el:li,t:norm(li.querySelector('b').textContent+' '+li.querySelector('small').textContent+' '+(li.dataset.k||'')),d:!!li.querySelector('.drill')}})}});
+      return {el:li,t:searchText(li.querySelector('b').textContent+' '+li.querySelector('small').textContent,true),d:!!li.querySelector('.drill')}})}});
   function run(){
-    var w=norm(q.value).split(/\s+/).filter(Boolean),n=0;
+    var w=searchText(q.value).split(/\s+/).filter(Boolean),n=0;
     secs.forEach(function(s){
       var m=0;
       s.rows.forEach(function(r){

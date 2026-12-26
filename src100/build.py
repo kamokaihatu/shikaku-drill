@@ -41,15 +41,21 @@ for slug,(name,field) in names.items():
     h=T.replace('{{FOOT}}',FOOT.format(extra=notes.get(slug,''))).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{DATA}}',js.replace('<','\\u003c'))
     os.makedirs(f'{R}/{slug}',exist_ok=True);open(f'{R}/{slug}/index.html','w',encoding='utf-8').write(h);count[slug]=len(data)
 if bad:print('\n'.join(bad));sys.exit(1)
+p=R+'/index.html';s=open(p,encoding='utf-8').read()
+# src100 にデータのないドリルは、問題数と説明を今の一覧ページから引き継ぐ
+hand=dict((m[0],m[1:]) for m in re.findall(r'<li><a href="([a-z0-9]+)/"><b>[^<]*</b><em>([\d,]+問)</em>(<span>[^<]*</span>)?</a></li>',s) if m[0] not in count)
+lost=[x for x in names if x not in count and x not in hand]+[x for x in hand if x not in names]
+if lost:print('list.txt と一覧ページが合いません:',*lost);sys.exit(1)
 sec='<!-- src100:start -->\n'
 for f in fields:
-    it=[s for s in names if names[s][1]==f and s in count]
-    if it:sec+=f'<h2>{f}</h2>\n<ul>\n'+''.join(f'<li><a href="{s}/"><b>{names[s][0]}</b><em>{count[s]}問</em></a></li>\n' for s in it)+'</ul>\n'
+    sec+=f'<section><h2>{f}</h2>\n<ul>\n'
+    for x in names:
+        if names[x][1]==f:
+            n,d=hand.get(x) or (f'{count[x]}問','')
+            sec+=f'<li><a href="{x}/"><b>{names[x][0]}</b><em>{n}</em>{d}</a></li>\n'
+    sec+='</ul></section>\n'
 sec+='<!-- src100:end -->'
-p=R+'/index.html';s=open(p,encoding='utf-8').read()
-if 'src100:start' in s:s=re.sub(r'<!-- src100:start -->.*<!-- src100:end -->',lambda _:sec,s,flags=re.S)
-else:
-    s=s.replace('</ul>\n<p>','</ul>\n'+sec+'\n<p>',1).replace('ul{list','h2{font-size:16px;margin:24px 0 8px}\nul{list',1);assert sec in s
+s,k=re.subn(r'<!-- src100:start -->.*<!-- src100:end -->',lambda _:sec,s,flags=re.S);assert k==1
 tot=sum(int(x.replace(',','')) for x in re.findall(r'<em>([\d,]+)問</em>',s))
 d=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
 s,k=re.subn(r'<strong>[\d,]+問</strong>（[^）]*現在）',f'<strong>{tot:,}問</strong>（{d.year}年{d.month}月{d.day}日現在）',s);assert k==1

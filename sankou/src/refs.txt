@@ -8,7 +8,7 @@ denko2|過去問 https://www.shiken.or.jp/construction/second/qa/
 denken3|過去問 https://www.shiken.or.jp/chief/third/qa/
 denken2|過去問 https://www.shiken.or.jp/chief/second/qa/
 >電気・通信
-第一種電気主任技術者（電験一種）|過去問 https://www.shiken.or.jp/chief/first/qa/
+第1種電気主任技術者（電験1種）|過去問 https://www.shiken.or.jp/chief/first/qa/
 @建設業振興基金（施工管理）|公式 https://www.fcip-shiken.jp/|過去問 https://www.fcip-shiken.jp/about/kako.html
 denkiseko1
 denkiseko2
@@ -28,7 +28,7 @@ koutan|過去問 https://www.dekyo.or.jp/shiken/charge/exam
 koutan2|過去問 https://www.dekyo.or.jp/shiken/charge/exam
 dentsu|過去問 https://www.dekyo.or.jp/shiken/chief/exam
 dentsusen|過去問 https://www.dekyo.or.jp/shiken/chief/exam
-工事担任者（第一級アナログ通信）;工事担任者（第一級デジタル通信）;工事担任者（第二級アナログ通信）|過去問 https://www.dekyo.or.jp/shiken/charge/exam
+工事担任者（第1級アナログ通信）;工事担任者（第1級デジタル通信）;工事担任者（第2級アナログ通信）|過去問 https://www.dekyo.or.jp/shiken/charge/exam
 @日本無線協会|公式 https://www.nichimu.or.jp/|過去問 https://www.nichimu.or.jp/kshiken/siken/index.html|例題 https://www.nichimu.or.jp/kshiken/siken/vcmsFolder_856/vcms_856.html
 rikutoku1
 rikutoku2
@@ -40,7 +40,7 @@ ama1
 ama2
 ama3
 ama4
-第二級陸上無線技術士;第一級総合無線通信士;第二級総合無線通信士;第三級総合無線通信士;第一級海上無線通信士;第二級海上無線通信士;第三級海上無線通信士;第四級海上無線通信士;航空無線通信士;第一級海上特殊無線技士;第三級海上特殊無線技士;レーダー級海上特殊無線技士;国内電信級陸上特殊無線技士
+第2級陸上無線技術士;第1級総合無線通信士;第2級総合無線通信士;第3級総合無線通信士;第1級海上無線通信士;第2級海上無線通信士;第3級海上無線通信士;第4級海上無線通信士;航空無線通信士;第1級海上特殊無線技士;第3級海上特殊無線技士;レーダー級海上特殊無線技士;国内電信級陸上特殊無線技士
 @日本プラントメンテナンス協会|公式 https://www.kikaihozenshi.jp/|過去問 https://www.kikaihozenshi.jp/questions/|教材 https://www.kikaihozenshi.jp/book/
 hozen
 機械保全技能士（機械系）;機械保全技能士（設備診断）
@@ -94,7 +94,7 @@ roudouanzen
 労働衛生コンサルタント
 @安全衛生技術試験協会（作業環境測定士）|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/emkohyo/
 sagyokankyo2
-第一種作業環境測定士
+第1種作業環境測定士
 @高圧ガス保安協会|公式 https://www.khk.or.jp/|過去問 https://shiken.khk.or.jp/shiken.html|教材 https://www.khk.or.jp/public_information/public_introduction/publications/text.html
 reito1
 reito2
@@ -110,7 +110,7 @@ kouatsuhan2
 特定高圧ガス取扱主任者;液化石油ガス 業務主任者;液化石油ガス 保安業務員;高圧ガス移動監視者
 @日本ガス機器検査協会|公式 https://www.jia-page.or.jp/exam/|過去問 https://www.jia-page.or.jp/exam/examination/answer/
 gasotsu
-ガス主任技術者（甲種）;ガス主任技術者（丙種）
+ガス主任技術者 甲種;ガス主任技術者 丙種
 @省エネルギーセンター|公式 https://www.eccj.or.jp/mgr1/|過去問 https://www.eccj.or.jp/mgr1/test_past/index.html|教材 https://www.eccj.or.jp/book/guide1.html
 enekan
 enekannetsu
@@ -187,7 +187,7 @@ sokuryoho
 sokuryoshi
 @日本技術士会|過去問 https://www.engineer.or.jp/c_categories/index02021.html
 gijutsudenki
-技術士第一次試験（電気電子部門以外）
+技術士第1次試験（電気電子部門以外）
 @インテリア産業協会|公式 https://www.interior.or.jp/examination/ic/overview/
 interior
 @インテリア産業協会（キッチン）|公式 https://www.interior.or.jp/examination-ks/|過去問 https://www.interior.or.jp/document/KSgakka_kakomon_20251110.pdf
@@ -241,7 +241,7 @@ sanketsu|教材 https://shop.jisha.or.jp/products/23423
 yuki|教材 https://shop.jisha.or.jp/products/23442
 tokka|教材 https://shop.jisha.or.jp/products/23441
 >安全衛生
-木材加工用機械作業主任者;プレス機械作業主任者;乾燥設備作業主任者;コンクリート破砕器作業主任者;地山の掘削及び土止め支保工作業主任者;ずい道等の掘削等作業主任者;ずい道等の覆工作業主任者;採石のための掘削作業主任者;はい作業主任者;船内荷役作業主任者;型わく支保工の組立て等作業主任者;建築物等の鉄骨の組立て等作業主任者;鋼橋架設等作業主任者;木造建築物の組立て等作業主任者;コンクリート造の工作物の解体等作業主任者;コンクリート橋架設等作業主任者;化学設備関係第一種圧力容器取扱作業主任者;普通第一種圧力容器取扱作業主任者;鉛作業主任者;金属アーク溶接等作業主任者;ガス溶接技能講習;ショベルローダー等運転技能講習;車両系建設機械（基礎工事用）運転技能講習;車両系建設機械（解体用）運転技能講習;不整地運搬車運転技能講習;ボイラー取扱技能講習
+木材加工用機械作業主任者;プレス機械作業主任者;乾燥設備作業主任者;コンクリート破砕器作業主任者;地山の掘削及び土止め支保工作業主任者;ずい道等の掘削等作業主任者;ずい道等の覆工作業主任者;採石のための掘削作業主任者;はい作業主任者;船内荷役作業主任者;型わく支保工の組立て等作業主任者;建築物等の鉄骨の組立て等作業主任者;鋼橋架設等作業主任者;木造建築物の組立て等作業主任者;コンクリート造の工作物の解体等作業主任者;コンクリート橋架設等作業主任者;化学設備関係第1種圧力容器取扱作業主任者;普通第1種圧力容器取扱作業主任者;鉛作業主任者;金属アーク溶接等作業主任者;ガス溶接技能講習;ショベルローダー等運転技能講習;車両系建設機械（基礎工事用）運転技能講習;車両系建設機械（解体用）運転技能講習;不整地運搬車運転技能講習;ボイラー取扱技能講習
 @東京都の例（試験は都道府県ごと）|過去問 https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken
 dokugeki
 @不動産適正取引推進機構|公式 https://www.retio.or.jp/|過去問 https://www.retio.or.jp/exam/past_ques_ans/other/
@@ -317,7 +317,7 @@ boki3|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
 hanbai2
 hanbai3|教材 https://www.kentei.ne.jp/retailsales/class3/books
 >会計・金融・経営
-日商簿記 初級;販売士1級;DCプランナー;電子会計実務検定
+日商簿記 初級;販売士（リテールマーケティング）1級;DCプランナー;電子会計実務検定
 原価計算初級|例題 https://www.kentei.ne.jp/bookkeeping/ca/sample
 >語学
 日商ビジネス英語検定
@@ -512,7 +512,7 @@ eiyo|公式 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000089299.html|過
 @大阪商工会議所（メンタルヘルス）|公式 https://www.mental-health.ne.jp/guide/|教材 https://www.mental-health.ne.jp/text/
 mental2
 mental3
-メンタルヘルス・マネジメント検定I種
+メンタルヘルス・マネジメント検定1種
 >食・飲みもの
 @調理技術技能センター|公式 https://chouri-ggc.or.jp/chourishishiken/all_delegation/|過去問（栃木県） https://www.pref.tochigi.lg.jp/e07/kakomon.html
 chori
@@ -733,7 +733,7 @@ whisky|公式 https://whiskykentei.com/|案内 https://whiskykentei.com/gaiyo/|�
 日本ラーメン検定|公式 https://www.nippon-ramen-fc.org/ramen-kentei|例題 https://www.nippon-ramen-fc.org/areamaster-practice|案内 https://cbt-s.com/examinee/examination/ramen.html|※初級は無料で、いつでもネットで受けられます。
 料理検定・菓子検定|公式 https://ryouri-kentei.jp/|案内 https://cbt-s.com/examinee/examination/tsuji.html|※今の受験期間は2027年1月31日までです。
 焼肉協会の検定|公式 https://www.yakiniku.or.jp/seikaiin-top/yakinikukentei|案内 https://cbt-s.com/examinee/examination/yakiniku.html|※2026年は11月に実施済みです。次回の日程は分かりません。
-チーズプロフェッショナル|公式 https://www.cheese-professional.com/|案内 https://cbt-s.com/examinee/examination/cpa.html|※2026年の一次試験は7月から8月でした。次回の日程は分かりません。
+チーズプロフェッショナル|公式 https://www.cheese-professional.com/|案内 https://cbt-s.com/examinee/examination/cpa.html|※2026年の1次試験は7月から8月でした。次回の日程は分かりません。
 きのこマイスター|公式 https://kinokomeister.com/?page_id=174|※講座を受けてから、100問の試験を受けます。
 和ハーブ検定|公式 https://wa-herb.com/certifications/wa-herb-kentei/|※日本の植物を使う知恵。第50回は2027年3月13日です。
 官能評価士|公式 https://www.jsse.net/|案内 https://cbt-s.com/examinee/examination/jsse.html|※味や香りを、人の感覚で正しく測る専門家です。2026年は8月に実施済みです。
