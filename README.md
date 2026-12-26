@@ -17,6 +17,8 @@
 
 - `sankou/` 試験の参考資料（公式サイト、過去問、教材のリンク集）。`sankou/src/refs.txt`（リンク）と `top.html`（日程つきの4試験）を直し、`python3 sankou/src/build.py` で作り直します。ドリルを足したら `refs.txt` にも1行足します。
 
+- `osusume/` おすすめ資格の診断（AIは使わず、決まった条件で選ぶ）。`osusume/src/data.txt`（分野、難しさ、受験資格）と `links.txt`（級の並び、資格のつながりと理由）を直し、`python3 osusume/src/build.py` で作り直します。資格の名前は `src100/list.txt`、公式リンクは `sankou/src/refs.txt` から取るので、そちらを直したときも作り直します。ドリルを足したら `data.txt` にも1行足します。
+
 仕訳ドリルの元は https://github.com/kamokaihatu/shiwake-drill です。直すときは元を先に直し、`shiwake/index.html` に写します。
 
 学習記録は、使っている端末のブラウザの中（localStorage）に残ります。記録のキーと問題の id は、変えると記録が読めなくなるので変えません。

@@ -1,0 +1,144 @@
+# 級の並び（やさしい順）。上の級を持っている人には、下の級を出さない。
+^ denko2 denko1
+^ denken3 denken2
+^ denkiseko2 denkiseko1
+^ tsushinseko2 tsushinseko1
+^ kankoji2 kankoji1
+^ kenseko2 kenseko1
+^ doboku2 doboku1
+^ zoen2 zoen1
+^ kenki2 kenki1
+^ koutan2 koutan
+^ rikutoku3 rikutoku2 rikutoku1 rikumu1
+^ ama4 ama3 ama2 ama1
+^ kikenhei kiken4 kikenko
+^ boiler2 boiler1 boilertoku
+^ reito3 reito2 reito1
+^ kouatsuhan2 kouatsuhan1
+^ mokuzo kenchikushi2 kenchikushi1
+^ concrete concshunin
+^ sokuryoho sokuryoshi
+^ eisei2 eisei1
+^ bijihou3 bijihou2
+^ chizai3 chizai2
+^ boki3 boki2 boki1
+^ shiwake keiri1
+^ fp3 fp2 fp1
+^ gaimu2 gaimu1
+^ hanbai3 hanbai2
+^ kaikei3 kaikei2
+^ qc3 qc2
+^ itpass secmane kihon systemsy shienshi
+^ toukei3 toukei2
+^ mental3 mental2
+^ gentsuki menkyo nishu
+^ kogata2 kogata1
+^ drone2 drone1
+^ kanken3 kanken2
+^ eiken3 eiken2
+^ shikisai3 shikisai2
+^ kogatakenki sharyokei
+^ kogataidou idocrane
+^ yukajo crane
+^ ryoko#kokunai ryoko#sogo
+^ shobo#otsu4 shobo#kou4 shobo#toku
+^ shobo#otsu1 shobo#kou1
+^ shobo#otsu2 shobo#kou2
+^ shobo#otsu3 shobo#kou3
+^ shobo#otsu5 shobo#kou5
+# 上の並びのほかに、持っていれば出さないもの
+x kikenko kiken1 kiken2 kiken3 kiken5 kiken6
+# 同じ仲間。上位に並びすぎないようにする
+= kiken4 kiken1 kiken2 kiken3 kiken5 kiken6
+= shobo#otsu4 shobo#otsu6 shobo#otsu7 shobo#otsu1 shobo#otsu2 shobo#otsu3 shobo#otsu5
+= kougaisui kougaitai kougaisouon kougaidx
+= dentsu dentsusen
+= yuki tokka sanketsu
+= ishiwata ishiwatatoku
+= enekan enekannetsu
+= unkoka unkoryo
+= keiryokan keiryoippan
+# つながり: 持っている資格 > すすめる資格 | 理由
+> denko1,denko2 > denken3 | 電気工事士の知識を、設備の保安や管理の仕事に広げられます。
+> denko1,denko2 > shobo#kou4 | 電気工事士は甲種の受験資格になり、試験の一部も免除されます。
+> denko1,denko2 > shobo#otsu7 | 電気工事士は試験の一部が免除され、短い準備で受けられます。
+> denko1,denko2 > denkiseko2,denkiseko1 | 電気工事の知識が、施工管理の試験にもそのまま使えます。
+> denko1,denko2 > tenken | 電気工事士は、講習の受講資格になります。
+> denko1,denko2 > koutan2,koutan | 電気の配線に、通信の配線を足せます。
+> denkiseko1,denkiseko2 > denken3 | 施工に加えて、保安の監督まで仕事を広げられます。
+> denkiseko1 > setsubishi | 1級電気工事施工管理技士は、建築設備の実務が2年以上あれば受験資格になります。
+> denkiseko1 > tsushinseko1,kankoji1,kenseko1 | 法規や施工管理の範囲が重なるので、別の工種に広げやすいです。
+> kankoji1 > setsubishi | 1級管工事施工管理技士は、建築設備の実務が2年以上あれば受験資格になります。
+> kankoji1 > denkiseko1,kenseko1 | 法規や施工管理の範囲が重なるので、別の工種に広げやすいです。
+> kankoji1,kankoji2 > jokasosetsubi | 管工事施工管理技士は、この試験の受験資格になります。
+> kankoji1,kankoji2 > shobo#kou1 | 管工事施工管理技士は甲種の受験資格になり、水の設備の知識も重なります。
+> doboku1 > kenseko1,kenki1,zoen1 | 法規や施工管理の範囲が重なるので、別の工種に広げやすいです。
+> kenseko1 > doboku1,denkiseko1,kankoji1 | 法規や施工管理の範囲が重なるので、別の工種に広げやすいです。
+> doboku1,kenseko1 > roudouanzen,concshindan | 1級の土木か建築の施工管理技士は、受験資格の1つに挙げられています。
+> doboku1,kenseko1,denkiseko1,kankoji1 > keiri1,shiwake | 工事の現場に、原価とお金の見方を足せます。会社の経営事項審査でも評価の対象です。
+> denken3 > enekan,denken2 | 理論や電力、機械の知識が重なります。
+> denken3 > biru,setsubishi | ビルの設備管理の仕事で、一緒に評価されやすい組み合わせです。
+> enekan > denken3 | 電気の理論や機械の知識が重なります。
+> boiler2 > kiken4,reito3 | ビルの設備管理でよく求められる組み合わせです。
+> kiken4 > boiler2,reito3 | ビルや工場の設備管理でよく求められる組み合わせです。
+> reito3 > boiler2,denko2 | ビルの設備管理でよく求められる組み合わせです。
+> reito1,reito2,reito3 > freon | 冷凍機械責任者は、講習の受講資格の1つに挙げられています。
+> kiken4 > kiken6,kiken1,kiken3,kiken5 | 乙種を1つ持っていると、ほかの類は試験の一部が免除されます。
+> kiken4 > shobo#otsu6 | 消火や燃焼の知識が重なります。
+> shobo#kou4,shobo#otsu4 > shobo#otsu7 | 電気の分野の仲間で、知識が重なります。
+> shobo#kou4 > shobo#kou1 | 法令の共通部分が免除され、点検できる設備が増えます。
+> shobo#kou4 > shobo#otsu6 | 法令の共通部分が免除され、消火器まで扱えます。
+> shobo#otsu6 > shobo#otsu4,shobo#otsu7 | 法令の共通部分が免除されます。
+> shobo#kou4 > tenken,bouka | 消防設備の知識を、点検や防火管理に広げられます。
+> tamakake > kogataidou,yukajo | 吊り荷の作業で一緒に使う資格です。
+> kogataidou,yukajo > tamakake | クレーンの作業では、荷を掛ける資格も一緒に求められます。
+> kogataidou,tamakake > kousyo | 現場で一緒に求められることが多い資格です。
+> kousyo > fork | 現場や倉庫で一緒に求められることが多い資格です。
+> harness > ashiba | 高い所の作業から、足場の組立ての指揮に広げられます。
+> shokucho > sanketsu,ashiba,eisei1 | 現場の安全を受け持つ範囲を広げられます。
+> teiatsu > denko2 | 電気工事そのものができる国家資格に進めます。
+> ishiwatatoku > ishiwata | 作業する人から、作業を指揮する主任者に進めます。
+> ishiwata > sekimen | 石綿作業主任者は、調査者の講習の受講資格になります。
+> eisei1,eisei2 > mental2,roudouanzen,sagyokankyo2 | 職場の健康と安全の知識を、さらに広げられます。
+> yuki,tokka > dokugeki,eisei1 | 化学物質と健康の知識が重なります。
+> dokugeki > kikenko,kiken4 | 化学の知識が重なります。
+> concrete > concshindan | コンクリート技士は、診断士の受験資格の1つです（診断士の講習も必要）。
+> sokuryoho > chosashi,doboku2 | 測量の知識が使えます。測量士補は、土地家屋調査士の午前の試験の免除にもつながります。
+> kenchikushi2 > setsubishi,interior | 建築の知識を、設備や内装に広げられます。
+> interior > fukuju2,shikisai2 | 住まいづくりの提案の幅が広がります。
+> takken > kangyo,chintai,fp2 | 民法や不動産の法律の範囲が重なります。
+> takken > gyosei,mankan | 民法の知識を使って、1つ上の法律系の資格に進めます。
+> kangyo > mankan | 範囲がほぼ重なり、合格すると一部免除もあります。
+> mankan > kangyo | 範囲がほぼ重なり、合格すると一部免除もあります。
+> gyosei > sharoshi | 行政書士試験の合格は、社会保険労務士の受験資格になります。
+> gyosei > shoshi,takken | 民法の知識が重なります。
+> fp2,fp3 > nenkin3,takken,gaimu2 | お金と暮らしの知識が重なります。
+> boki2 > shiwake,kaikei2,shindan | 仕訳や財務の知識がそのまま使えます。
+> boki3 > shiwake,kaikei3,fp3 | 仕訳やお金の知識が使えます。
+> sharoshi > nenkin3,kyuyo2 | 労務と年金の知識が重なります。
+> kyuyo2 > nenkin3,sharoshi | 社会保険の知識が重なります。
+> itpass > genai,gken,awsclf | ITの基礎の上に、AIやクラウドを足せます。
+> kihon > ccna,javasilver,ossdb | 基礎の上に、専門の分野を足せます。
+> genai > gken | 生成AIから、AI全体の知識に広げられます。
+> gken > dskentei,toukei2,python | AIの知識に、データを扱う力を足せます。
+> toukei2 > dskentei,qc2 | 統計の知識が重なります。
+> qc2 > toukei2 | 統計の知識が重なります。
+> awsclf > az900,ccna | クラウドやネットワークの知識を広げられます。
+> kaigo > caremane | 介護福祉士は、実務5年以上で受験資格になります。
+> kaigo > fukuju2 | 住まいの改修や福祉用具の提案に役立ちます。
+> touhan > dokugeki | 薬や化学物質の知識が重なります。
+> chori > shokuseikatsu3 | 食の知識を、栄養や暮らしに広げられます。
+> menkyo > fork,kogata2 | 運転できるものを増やせます。フォークリフトは、普通免許があると講習が短くなります。
+> unkoka > unkoryo | 範囲の多くが重なります。
+> unkoryo > unkoka | 範囲の多くが重なります。
+> ama4,ama3 > rikutoku2,rikutoku3 | 無線の知識を、仕事で使う免許に広げられます。
+> rikutoku1 > ccna,koutan | 無線に、ネットワークや通信配線の知識を足せます。
+> drone2 > rikutoku3 | ドローンの種類によっては、仕事で使うのに無線の資格が必要です。
+> hisho2 > mosexcel,boki3,bijihou3 | 事務の仕事で一緒に使える資格です。
+> mosexcel > boki3,itpass | 事務の仕事で一緒に使える資格です。
+> sekaken > ryoko#kokunai,jinja | 地理や文化の知識が使えます。
+> ryoko#sogo > cruise | 総合旅行業務取扱管理者は、受験資格の1つです。
+> ryoko#kokunai,ryoko#sogo > sekaken | 観光地の知識が重なります。
+> bousaishi,bosai > bouka | 防災の知識を、建物の管理に広げられます。
+> kocha,choco,pan > shokuseikatsu3 | 食の知識を広げられます。
+> nihonshu > shochu,whisky | お酒の知識を広げられます。

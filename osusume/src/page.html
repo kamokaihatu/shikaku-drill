@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>おすすめ資格の診断</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--ctl:#7d8b88;--acc:#0f766e;--on:#fff;--tint:#e3f1ee;--warn:#8a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--ctl:#768784;--acc:#4fd1c0;--on:#10201d;--tint:#1f3a36;--warn:#f0b866}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.6;padding:24px 16px 40px;overflow-wrap:anywhere}
+a{color:var(--acc)}
+h1{font-size:22px;margin:8px 0}
+h2{font-size:18px;margin:32px 0 8px}
+h3{font-size:14px;margin:16px 0 4px;color:var(--sub)}
+.back{display:inline-flex;align-items:center;min-height:44px}
+.note{font-size:14px;color:var(--sub);margin:8px 0}
+fieldset{border:0;margin:16px 0 0;padding:0;min-width:0}
+legend{padding:0;font-size:14px;font-weight:700;color:var(--sub);margin:0 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;background:var(--card);border:1px solid var(--ctl);border-radius:8px;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips label:has(:checked){background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+.chips label:has(:focus-visible){outline:2px solid var(--acc);outline-offset:2px}
+input[type=search],select,textarea{width:100%;min-width:0;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--ctl);border-radius:8px;padding:6px 10px}
+textarea{line-height:1.6;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.two>label,.f{display:block;font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:700;padding:9px 0;min-height:44px}
+details[open]{padding-bottom:12px}
+.pick{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.pick input{flex:none;width:20px;height:20px;accent-color:var(--acc)}
+#hits{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 16px;margin:8px 0}
+.xr{display:grid;grid-template-columns:1fr auto auto;gap:8px;margin:8px 0}
+button{font:inherit;min-height:44px;padding:4px 16px;border-radius:8px;border:1px solid var(--ctl);background:var(--card);color:var(--ink);cursor:pointer}
+button.go{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+#run{width:100%;min-height:52px;font-size:18px;margin-top:32px}
+.err{color:var(--warn);font-weight:700}
+#res h2:focus{outline:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0}
+.card h3{font-size:18px;color:var(--ink);margin:0 0 4px}
+.meta{font-size:14px;color:var(--sub);margin:0}
+.card ul{margin:10px 0;padding-left:1.2em}
+.card li{margin:2px 0}
+.el{margin:10px 0 4px;font-size:15px}
+.el b{color:var(--acc)}
+.el.ck b{color:var(--warn)}
+.ln{display:flex;flex-wrap:wrap;column-gap:16px;align-items:center}
+.ln a{display:inline-flex;align-items:center;min-height:44px}
+.ln .drill{background:var(--acc);color:var(--on);text-decoration:none;border-radius:8px;padding:0 14px;font-weight:700}
+.rows{list-style:none;margin:8px 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.rows>li{padding:12px 16px 4px}
+.rows>li+li{border-top:1px solid var(--line)}
+.rows p{margin:2px 0;font-size:14px}
+.ai{background:var(--tint);border-radius:10px;padding:16px;margin:32px 0 0}
+.ai h2{margin:0 0 8px}
+.ai button{margin:10px 8px 0 0}
+.ai details{background:none;border:0;padding:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+<a class="back" href="../">ドリルの一覧へ戻る</a>
+<h1>おすすめ資格の診断</h1>
+<p>興味のある分野や持っている資格を選ぶと、ドリルのある{{N}}の資格と講習から合いそうなものを選び、理由と一緒に出します。</p>
+<p class="note">答えは、この端末のブラウザにだけ残ります。どこにも送りません。</p>
+<noscript><p class="err">このページは、JavaScriptを使える設定にすると動きます。</p></noscript>
+<form id="fm">
+<h2>1. 興味のある分野</h2>
+<p class="note">いくつでも選べます。持っている資格だけで探すなら、空のままで大丈夫です。</p>
+<div id="topics"></div>
+<h2>2. 持っている資格</h2>
+<label class="f">名前で探す<input id="q" type="search" autocomplete="off" placeholder="例：電工、危険物、簿記"></label>
+<div id="hits" hidden></div>
+<details><summary>分野の一覧から選ぶ</summary><div id="all"></div></details>
+<div class="chips" id="own" aria-label="選んだ資格"></div>
+<p class="note">このサイトにドリルのある資格だけが選べます。</p>
+<h2>3. 受験資格を調べるための答え</h2>
+<p class="note">答えなくても診断できます。答えると、受験できそうかどうかまで分かります。</p>
+<div class="two">
+<label>年齢<select id="age"></select></label>
+<label>最後に卒業した学校<select id="edu"></select></label>
+</div>
+<fieldset><legend>学んだ学科（高校から上）</legend><div class="chips" id="deps"></div></fieldset>
+<fieldset><legend>仕事の経験</legend><div id="exps"></div>
+<button type="button" id="addx">経験を足す</button>
+<label class="pick"><input type="checkbox" id="nox">ここにあるような仕事の経験はない</label></fieldset>
+<h2>4. 進み方と時間</h2>
+<div class="two">
+<label>進み方<select id="mode"><option value="">おまかせ</option><option value="up">持っている資格を生かして上へ</option><option value="new">新しい分野に広げる</option></select></label>
+<label>取り方<select id="kind"><option value="">試験と講習の両方</option><option value="s">試験だけ</option><option value="k">講習で取れるものだけ</option></select></label>
+<label>いつまでに取りたいか<select id="wk"><option value="">決めていない</option><option value="4">1か月くらい</option><option value="13">3か月くらい</option><option value="26">半年くらい</option><option value="52">1年くらい</option><option value="104">2年くらい</option></select></label>
+<label>1週間に使える勉強時間<select id="hr"><option value="">決めていない</option><option value="2">2時間くらい</option><option value="5">5時間くらい</option><option value="10">10時間くらい</option><option value="15">15時間くらい</option><option value="25">25時間以上</option></select></label>
+</div>
+<button class="go" id="run">おすすめを見る</button>
+<p class="err" id="err" role="alert" hidden></p>
+</form>
+<div id="res" hidden></div>
+<section class="ai" id="ai" hidden>
+<h2>自分のAIに相談する</h2>
+<p>ここまでの答えと候補を、ChatGPTやClaudeなどに貼れる文にまとめます。</p>
+<label class="f">相談したいこと（書かなくても大丈夫です）<textarea id="ask" rows="3" placeholder="例：安全の仕事に進みたい。どの順番で取るとよい？"></textarea></label>
+<button type="button" class="go" id="copy">相談文をコピー</button><span id="cp" role="status"></span>
+<details><summary>相談文を見る</summary><textarea id="txt" rows="12" readonly aria-label="相談文"></textarea></details>
+<p class="note">年齢や学歴、仕事の経験も入ります。AIに渡したくない答えは、上で消してから診断し直してください。</p>
+</section>
+<p><button type="button" id="clr">答えを全部消す</button></p>
+<p class="note">このページは、決まった条件で候補を選んでいます。資格の分け方や条件はAIが整理したもので、専門家の確認は受けていません。難しさと勉強時間はおおよその目安です。受験資格は{{DATE}}に調べた内容を短くまとめたもので、細かい例外は入っていません。申し込む前に、公式サイトで確かめてください。</p>
+<script src="../search.js"></script>
+<script>
+var D={{DATA}};
+{{APP}}
+</script>
+</body>
+</html>
