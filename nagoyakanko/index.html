@@ -67,6 +67,11 @@ h1{font-size:16px;margin:2px 0 0;font-weight:700}
 .ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
 .hint{font-size:12px;color:var(--sub);margin-top:4px}
 .miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five .opt{text-align:center;padding:10px 2px}
 .word{font-size:17px;font-weight:700;margin:2px 0 10px}
 </style>
 <div class="card" id="card"></div>
@@ -139,8 +144,11 @@ var QR=[
 
 /* ===== 問題リストの組み立て ===== */
 var ALL=[];
-QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7]});});
 var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
 var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
 
 /* ===== 記録 ===== */
@@ -155,7 +163,7 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
 function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
 function pool(){
-  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+  return ALL.filter(function(x){return inRange(x,S.range);});
 }
 function pick(){
   if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
@@ -185,19 +193,19 @@ function renderHead(){
 function renderSwitch(){
   var M=[["choose","練習"],["test","模試"]];
   $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
-  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
     var has=ALL.some(function(x){return x.t===u;});
     return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
   $("range").innerHTML=opts;
-  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
   $("range").value=S.range;
 }
-/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
 var exam=null;
-function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
 function showResult(){
   var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
-  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
   $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
   cur=null;window.scrollTo(0,0);
 }
@@ -209,6 +217,7 @@ function nextQ(){
   renderCard();
   window.scrollTo(0,0);
 }
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
 function confHTML(canAnswer){
   return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
 }
@@ -218,8 +227,10 @@ function renderCard(){
   var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
   if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
   if(cur.kind==="choose"){
-    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
-    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';}
+    h+='<div class="opts'+(cur.img?" five":"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
     cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
     h+='</div>'+confHTML(sel!==null);
   }
@@ -228,7 +239,7 @@ function renderCard(){
 function grade(c){
   var ok=false,ans="",pickedTxt="";
   if(cur.kind==="choose"){
-    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
   }
   var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
   var box=r.box;
@@ -245,7 +256,7 @@ function grade(c){
   var ex=cur.e;
   var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
   $("fb").className="fb "+(ok?"ok":"ng");
-  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
   noteTxt="";
   if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
   S.last=cur.id;

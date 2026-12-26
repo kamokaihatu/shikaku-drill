@@ -6,6 +6,27 @@ import re,json,os,sys,datetime
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));D=R+'/src100/data/'
 T=open(R+'/src100/template.html',encoding='utf-8').read()
 FOOT='問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。{extra}法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。'
+# 過去問のある資格: src100/<slug>_past/ に answers.txt（id|公式の正解番号）と、回ごとの解説 <回>.txt（id|解説）、画像は <slug>/img/<id>.webp
+PAST={'denken3':dict(
+    foot='過去問は、一般財団法人電気技術者試験センターが公表した第三種電気主任技術者試験（令和5年度下期から令和8年度上期まで）の問題と解答です。問題は、問ごとに画像に切り出して載せています（出典は各問に表示）。解説と、過去問以外の問題は自作で、Claude（AI）が作成し、専門家の確認は受けていません。{extra}法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。',
+    src='{term}第三種電気主任技術者試験',
+    terms=[('r8a','令和8年度上期'),('r7b','令和7年度下期'),('r7a','令和7年度上期'),('r6b','令和6年度下期'),('r6a','令和6年度上期'),('r5b','令和5年度下期')],
+    subj=[('t','理論'),('p','電力'),('m','機械'),('h','法規')])}
+def past(slug):
+    c=PAST[slug];d=f'{R}/src100/{slug}_past/'
+    rd=lambda f:[l.rstrip('\n').split('|') for l in open(d+f,encoding='utf-8') if l.strip()]
+    ans=dict(rd('answers.txt'));ex={}
+    for t,_ in c['terms']:
+        for i,e in rd(t+'.txt'):assert i not in ex and e,i;ex[i]=e
+    assert set(ans)==set(ex),set(ans)^set(ex)
+    out=[]
+    for k,sn in c['subj']:
+        for t,tn in c['terms']:
+            for i in [x for x in ans if x.startswith(t+k)]:
+                no=int(i[4:6]);ab=f'({i[6]})' if i[6:] else ''
+                assert os.path.exists(f'{R}/{slug}/img/{i[:6]}.webp'),i
+                out.append([i,f'過去問 {sn} {tn}',f'{tn} {sn} 問{no}{ab}',['(1)','(2)','(3)','(4)','(5)'],ex[i],int(ans[i])-1,f'img/{i[:6]}.webp',c['src'].format(term=tn)+f' {sn} 問{no}'])
+    return out
 names={};fields=[];bad=[]
 for l in open(R+'/src100/list.txt',encoding='utf-8'):
     if l.startswith('#') or not l.strip():continue
@@ -37,8 +58,9 @@ for slug,(name,field) in names.items():
         out.append(f'q{i:03d}~{b}');data.append([f'q{i:03d}',unit,f[0],f[1:5],f[5]])
     open(p,'w',encoding='utf-8').write('\n'.join(out)+'\n')
     if longest>len(data)*.5:print(f'注意 {slug}: 正解が最長の問題 {longest}/{len(data)}')
+    if slug in PAST:data+=past(slug)
     js='[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in data)+'\n]'
-    h=T.replace('{{FOOT}}',FOOT.format(extra=notes.get(slug,''))).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{DATA}}',js.replace('<','\\u003c'))
+    h=T.replace('{{FOOT}}',(PAST[slug]['foot'] if slug in PAST else FOOT).format(extra=notes.get(slug,''))).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{DATA}}',js.replace('<','\\u003c'))
     os.makedirs(f'{R}/{slug}',exist_ok=True);open(f'{R}/{slug}/index.html','w',encoding='utf-8').write(h);count[slug]=len(data)
 if bad:print('\n'.join(bad));sys.exit(1)
 p=R+'/index.html';s=open(p,encoding='utf-8').read()
