@@ -7,7 +7,8 @@
 - `ryoko/` 旅行業務取扱管理者（国内・総合）
 - `chiri/` 観光地理ワーク
 - `sekaken/` 世界遺産検定2級
+- `shiwake/` 建設業経理士（仕訳ドリル）の写し
 
-建設業経理の「仕訳ドリル」は https://github.com/kamokaihatu/shiwake-drill にあります。
+仕訳ドリルの元は https://github.com/kamokaihatu/shiwake-drill です。直すときは元を先に直し、`shiwake/index.html` に写します。
 
 学習記録は、使っている端末のブラウザの中（localStorage）に残ります。記録のキーと問題の id は、変えると記録が読めなくなるので変えません。
