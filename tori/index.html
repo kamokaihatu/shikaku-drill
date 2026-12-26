@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>鳥検定 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>鳥検定 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。広く知られた内容から作ったもので、検定の公式テキストとは照合していません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="tori-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","鳥の体","今いる動物の中で、鳥だけが持つ体の特徴は",["羽毛","くちばし","卵を産むこと","肺"],"くちばしはカモノハシなどにもあり、卵は魚や虫も産みます。"],
+["q002","鳥の体","鳥の骨が軽い主な理由は",["中が空洞になっている","骨の数がとても多い","軟骨だけでできている","水分でできている"],"細い柱で補強され、軽くても丈夫です。"],
+["q003","鳥の体","飛ぶための大きな筋肉が付く、胸の骨の突起は",["竜骨突起","鎖骨","肩甲骨","尾端骨"],"ダチョウのように飛ばない鳥では発達していません。"],
+["q004","鳥の体","鳥が食べたものをすりつぶす消化器官は",["砂肝（筋胃）","そ嚢","盲腸","総排出腔"],"小石や砂をのみ込み、歯の代わりに使う鳥もいます。"],
+["q005","鳥の体","肺につながり、効率のよい呼吸を助ける袋は",["気嚢","そ嚢","鳴嚢","浮き袋"],"空気が肺を一方向に流れるため、高い空でも呼吸ができます。"],
+["q006","鳥の体","鳥が声を出す器官は",["鳴管","声帯","気嚢","舌骨"],"気管が左右に分かれるあたりにあります。"],
+["q007","鳥の体","尾の付け根から出る脂を羽に塗る主な目的は",["羽の手入れと水をはじくこと","飛ぶ方向を決めること","体温を下げること","敵に毒を付けること"],"脂を出す部分を尾脂腺といいます。"],
+["q008","鳥の体","古い羽が抜けて、新しい羽に生え替わることは",["換羽","羽化","脱皮","羽づくろい"],"多くの鳥は、繁殖が終わったころに行います。"],
+["q009","鳥の体","鳥の祖先は、どの仲間とされるか",["恐竜","魚竜","翼竜","哺乳類"],"小型の獣脚類から進化したと考えられています。"],
+["q010","身近な鳥","スズメのほおにある模様の色は",["黒","赤","黄","青"],"よく似たニュウナイスズメには、ほおの黒い点がありません。"],
+["q011","身近な鳥","くちばしが太く、おでこが出っ張ったカラスは",["ハシブトガラス","ハシボソガラス","ミヤマガラス","コクマルガラス"],"澄んだ声で鳴きます。ハシボソガラスは、にごった声で鳴きます。"],
+["q012","身近な鳥","のどが赤く、尾が長い、家の軒先に巣を作る夏鳥は",["ツバメ","ムクドリ","ヒヨドリ","ハクセキレイ"],"泥と枯れ草で、おわん形の巣を作ります。"],
+["q013","身近な鳥","目のまわりが白い、黄緑色の小鳥は",["メジロ","ウグイス","シジュウカラ","カワラヒワ"],"花の蜜が好きで、梅や桜によく来ます。ウグイスは地味な茶色っぽい色です。"],
+["q014","身近な鳥","胸から腹に、ネクタイのような黒い線がある鳥は",["シジュウカラ","ヤマガラ","エナガ","コゲラ"],"オスのほうが線が太い傾向があります。"],
+["q015","身近な鳥","尾を上下によく振って歩く、白と黒の鳥は",["ハクセキレイ","ムクドリ","ツグミ","モズ"],"駐車場や川辺など、開けた場所で見られます。"],
+["q016","身近な鳥","「ホーホケキョ」とさえずる鳥は",["ウグイス","メジロ","ホトトギス","ヒバリ"],"やぶの中にいることが多く、姿は見つけにくい鳥です。"],
+["q017","身近な鳥","ドバトの元になった野生の鳥は",["カワラバト","キジバト","アオバト","シラコバト"],"キジバトは、羽にうろこのような模様があります。"],
+["q018","身近な鳥","市街地で見られる、日本で最も小さいキツツキは",["コゲラ","アカゲラ","アオゲラ","クマゲラ"],"スズメくらいの大きさで、「ギィー」と鳴きます。"],
+["q019","生態","春に日本へ来て繁殖し、秋に南へ渡る鳥を何と呼ぶか",["夏鳥","冬鳥","留鳥","旅鳥"],"ツバメやオオルリなどです。ハクチョウやツグミは冬鳥です。"],
+["q020","生態","渡りの途中の春と秋に、日本へ立ち寄る鳥は",["旅鳥","留鳥","漂鳥","迷鳥"],"シギやチドリの仲間に多く見られます。"],
+["q021","生態","ほかの鳥の巣に卵を産み、育てさせる習性は",["托卵","抱卵","営巣","早成"],"カッコウやホトトギスが知られています。"],
+["q022","生態","捕まえた獲物を枝などに刺しておく鳥は",["モズ","トビ","カワセミ","ヒバリ"],"「モズのはやにえ」と呼ばれます。"],
+["q023","生態","カルガモのひなのように、ふ化してすぐ歩ける性質は",["早成性","晩成性","留鳥性","夜行性"],"スズメやツバメのひなは、羽がなく目も閉じて生まれる晩成性です。"],
+["q024","生態","フクロウが、暗い中で獲物の位置を正確に知る手がかりは",["左右でずれた耳の位置","ひげのような羽","長い舌","強いにおい"],"音が届くわずかな違いで、上下の位置もわかる種類がいます。"],
+["q025","生態","カワセミの主な食べ物は",["小魚","木の実","花の蜜","草の種"],"水に飛び込んで捕まえます。水辺の土のがけに巣穴を掘ります。"],
+["q026","生態","鳥が寒いときに羽をふくらませる理由は",["空気の層で保温する","敵を驚かせる","体を軽くする","水を集める"],"冬の「ふくら雀」は、この姿が元になっています。"],
+["q027","日本と世界の鳥","日本の国鳥は",["キジ","トキ","タンチョウ","ウグイス"],"1947年に日本鳥学会が選びました。"],
+["q028","日本と世界の鳥","学名が「ニッポニア・ニッポン」の鳥は",["トキ","コウノトリ","ライチョウ","ヤマドリ"],"日本では一度野生から姿を消し、佐渡で2008年から放鳥されています。"],
+["q029","日本と世界の鳥","沖縄島北部にだけすむ、ほとんど飛べない鳥は",["ヤンバルクイナ","ノグチゲラ","アカヒゲ","ルリカケス"],"1981年に新種として発表されました。"],
+["q030","日本と世界の鳥","高山にすみ、冬に羽が白くなる特別天然記念物は",["ライチョウ","イヌワシ","ホシガラス","イワヒバリ"],"本州中部の高い山で暮らしています。"],
+["q031","日本と世界の鳥","世界で最も大きい鳥は",["ダチョウ","エミュー","ヒクイドリ","オオハクチョウ"],"飛べませんが、時速70kmほどで走ります。"],
+["q032","日本と世界の鳥","世界で最も小さい鳥は",["マメハチドリ","キクイタダキ","ミソサザイ","エナガ"],"キューバにすみ、体重は約2グラムです。"],
+["q033","日本と世界の鳥","急降下の速さが時速300kmを超えるとされる鳥は",["ハヤブサ","トビ","オオタカ","ツバメ"],"動物の中で最も速いといわれます。DNAの研究で、タカよりインコに近いことがわかりました。"],
+["q034","日本と世界の鳥","野生のペンギンの多くがすむのは",["南半球","北半球","北極","赤道より北の温帯"],"赤道近くのガラパゴス諸島にすむ種類もいます。"],
+["q035","日本と世界の鳥","巣から落ちたように見えるひなを見つけたとき、まずどうするのがよいか",["触らずに離れて見守る","すぐに家へ連れて帰る","水と米を与える","木の高い所へ投げる"],"巣立ちの直後で、親が近くにいることが多いためです。野鳥の飼育は法律で原則禁止です。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【鳥検定ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

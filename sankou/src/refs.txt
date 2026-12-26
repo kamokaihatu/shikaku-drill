@@ -1,6 +1,7 @@
 # @団体名|種類 URL|…（その団体の試験すべてに付くリンク）
 # >分野   ドリルのない試験の分野
 # 試験の行: フォルダ名（ドリルあり）か試験名|種類 URL|… 同じリンクの試験名は ; で並べる
+# ※で始まる欄は、試験の名前の下に出す短い説明
 @電気技術者試験センター|公式 https://www.shiken.or.jp/
 denko1|過去問 https://www.shiken.or.jp/construction/first/qa/
 denko2|過去問 https://www.shiken.or.jp/construction/second/qa/
@@ -694,3 +695,98 @@ kanken3
 @中央職業能力開発協会（技能検定）|公式 https://www.javada.or.jp/jigyou/gino/giken.html|過去問 https://www.kentei.javada.or.jp/
 haisen
 園芸装飾;造園;さく井;金属溶解;鋳造;鍛造;金属熱処理;機械加工;非接触除去加工;金型製作;金属プレス加工;鉄工;建築板金;工場板金;めっき;アルミニウム陽極酸化処理;金属ばね製造;ロープ加工;仕上げ;切削工具研削;機械検査;ダイカスト;電子回路接続;電子機器組立て;電気機器組立て;シーケンス制御;半導体製品製造;プリント配線板製造;自動販売機調整;産業車両整備;鉄道車両製造・整備;時計修理;光学機器製造;内燃機関組立て;空気圧装置組立て;油圧装置調整;縫製機械整備;建設機械整備;農業機械整備;冷凍空気調和機器施工;染色;婦人子供服製造;紳士服製造;和裁;寝具製作;家具製作;建具製作;プリプレス;印刷;製本;プラスチック成形;強化プラスチック成形;石材施工;パン製造;菓子製造;ハム・ソーセージ・ベーコン製造;みそ製造;酒造;建築大工;かわらぶき;とび;左官;築炉;ブロック建築;タイル張り;畳製作;配管;厨房設備施工;型枠施工;鉄筋施工;コンクリート圧送施工;防水施工;樹脂接着剤注入施工;内装仕上げ施工;熱絶縁施工;カーテンウォール施工;サッシ施工;自動ドア施工;バルコニー施工;ガラス施工;ウェルポイント施工;テクニカルイラストレーション;機械・プラント製図;電気製図;化学分析;金属材料試験;貴金属装身具製作;印章彫刻;表装;塗装;路面標示施工;塗料調色;広告美術仕上げ;舞台機構調整;写真;産業洗浄;商品装飾展示;フラワー装飾;溶射
+>レア検定
+@名古屋市・名古屋観光おもてなし協議会
+nagoyakanko|案内 https://www.city.nagoya.jp/kankou/kankouinfo/1013741/1054661.html|申込 https://lovewalker.jp/nagoya_kanko_kentei/|公式テキスト（無料） https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/054/661/officialtext.pdf|※初級は無料で、2027年1月12日までネットで受けられます。上級の申込は終了しました。
+@日本文化興隆財団
+jinja|公式 https://www.jinjakentei.jp/|過去の解答 https://www.jinjakentei.jp/kaitou.html|ミニ検定 https://www.jinjakentei.jp/puchishiken.html|申込 https://www.kentei-uketsuke.com/sys/jinja/entry|※第15回は2027年6月27日です。
+@日本文化財保護協会
+kouko|公式 http://www.n-bunkazaihogo.jp/koukokentei/|案内 https://cbt-s.com/examinee/examination/kouko_ibt.html|※2026年度は11月に実施済みです。次回の日程は分かりません。
+@きもの文化検定
+kimono|公式 https://www.kimono-kentei.com/|案内 https://cbt-s.com/examinee/examination/kimono-kentei.html|※5・4級と3級は、年末年始を除いていつでも受けられます。
+@宝石検定
+hoseki|公式 https://www.kentei-uketsuke.com/gemstones/|※第5回は2027年3月7日にオンラインで実施、申込は2月12日までです。
+@ねこ検定実行委員会
+neko|公式 https://www.kentei-uketsuke.com/neko/|例題 https://www.kentei-uketsuke.com/sys/neko/practice_guide|※次回は2027年3月22日、申込は2月24日までです。
+@鳥検定
+tori|公式・例題 https://www.kentei-uketsuke.com/toriken/|※第1回が2027年2月14日にあります。申込は1月15日までです。
+@防災教育推進協会
+bosai|公式 https://jbk-jp.net/|案内 https://jbk-jp.net/drr-test/|※団体なら一年中いつでも受けられます。子ども向けのジュニア防災検定もあります。
+@紅茶検定
+kocha|公式 https://www.kentei-uketsuke.com/tea/|例題 https://www.kentei-uketsuke.com/sys/tea/practice_guide|※第13回は2027年2月21日にオンラインで実施、申込は1月21日までです。
+@明治（チョコレート検定委員会）
+choco|公式 https://www.kentei-uketsuke.com/chocolate/|例題 https://www.kentei-uketsuke.com/sys/chocolate/practice_guide|※2026年は終了しました。2027年の日程は分かりません。
+@パンシェルジュ検定
+pan|公式 https://www.kentei-uketsuke.com/pancierge/|※第34回は2027年3月7日の予定です。過去問題集が販売されています。
+@全国食肉検定委員会
+oniku|公式 http://www.nikuken.com/|案内 https://cbt-s.com/examinee/examination/nikuken.html|※2027年2月15日まで受けられます。申込は2月12日までです。
+@日本酒サービス研究会
+nihonshu|公式 https://ssi-sake.jp/nihonsyu-kentei/|案内 https://cbt-s.com/examinee/examination/fbo.html|※3級と2級は、年末年始を除いていつでも受けられます。
+shochu|公式 https://ssi-sake.jp/shochu-kentei/|案内 https://cbt-s.com/examinee/examination/fbo_shochu.html|※3級は、年末年始を除いていつでも受けられます。
+@ウイスキー検定
+whisky|公式 https://whiskykentei.com/|案内 https://whiskykentei.com/gaiyo/|例題 https://whiskykentei.com/exercises/|※第24回は2027年2月19日から3月1日まで。申込は1月28日まで（カード払い）です。
+@公式サイト・受付ページ
+薬膳・漢方検定|公式 https://www.kentei-uketsuke.com/yakuzen-kampo/|例題 https://www.kentei-uketsuke.com/sys/yakuzen-kampo/practice|※体を整える食材の知識。第25回は2027年3月22日です。
+お好み焼き検定|案内 https://www.kentei-uketsuke.com/sys/okonomi/entry|※上級には記述問題もあります。2026年は11月に実施済みで、次回の日程は分かりません。
+ソイオイルマイスター検定|公式 https://ussoybean.jp/soyoilmaster/about.html|※大豆油の知識。公式ガイドブックが無料です。2026年は終了し、次回の日程は分かりません。
+豆乳アンバサダー検定|公式 https://www.kentei-uketsuke.com/soymilk_amb/|※キッコーマンの検定。申込は2027年1月5日まで、受けられるのは1月31日までです。
+日本ラーメン検定|公式 https://www.nippon-ramen-fc.org/ramen-kentei|例題 https://www.nippon-ramen-fc.org/areamaster-practice|案内 https://cbt-s.com/examinee/examination/ramen.html|※初級は無料で、いつでもネットで受けられます。
+料理検定・菓子検定|公式 https://ryouri-kentei.jp/|案内 https://cbt-s.com/examinee/examination/tsuji.html|※今の受験期間は2027年1月31日までです。
+焼肉協会の検定|公式 https://www.yakiniku.or.jp/seikaiin-top/yakinikukentei|案内 https://cbt-s.com/examinee/examination/yakiniku.html|※2026年は11月に実施済みです。次回の日程は分かりません。
+チーズプロフェッショナル|公式 https://www.cheese-professional.com/|案内 https://cbt-s.com/examinee/examination/cpa.html|※2026年の一次試験は7月から8月でした。次回の日程は分かりません。
+きのこマイスター|公式 https://kinokomeister.com/?page_id=174|※講座を受けてから、100問の試験を受けます。
+和ハーブ検定|公式 https://wa-herb.com/certifications/wa-herb-kentei/|※日本の植物を使う知恵。第50回は2027年3月13日です。
+官能評価士|公式 https://www.jsse.net/|案内 https://cbt-s.com/examinee/examination/jsse.html|※味や香りを、人の感覚で正しく測る専門家です。2026年は8月に実施済みです。
+昆虫検定|案内 https://www.kentei-uketsuke.com/sys/insects/entry|※第1回が2026年11月にありました。次回の日程は分かりません。
+ざんねんないきもの検定|公式 https://www.u-can.co.jp/kentei/zannenna-ikimono/|※第1回が2026年の夏にありました。次回の日程は分かりません。
+生物分類技能検定|公式 http://www.jwrc.or.jp/service/approval/index.htm|案内 https://cbt-s.com/examinee/examination/jwrc|※生き物を見分ける力を試します。2026年は終了しました。
+グリーンセイバー（ネイチャー検定・カルチャー検定）|公式 https://www.shu.or.jp/learned/|案内 https://cbt-s.com/examinee/examination/greensaver.html|※木と自然の知識。2026年は8月に実施済みです。
+土壌医検定|公式 https://doiken.or.jp/|教材 https://doiken.or.jp/textbook/|※土づくりの知識。2027年2月14日の試験の申込は終了しました。
+ペット救命士|公式 https://www.kentei-uketsuke.com/petrescue/|※オンラインで、いつでも受けられます。
+小動物飼養販売管理士|公式 https://www.kentei-uketsuke.com/psg/|※動物取扱責任者の要件の一つになる資格です。日程は分かりません。
+ペットフード販売士|公式 https://petfood.or.jp/sales/|案内 https://cbt-s.com/examinee/examination/petfood1.html|※2026年は終了しました。次回の日程は分かりません。
+境港妖怪検定|公式 https://youkai-kentei.com/about/|※水木しげるの妖怪の知識。2026年は10月に実施で、次回の日程は分かりません。
+甲賀流忍者検定|公式 https://koka-kanko.org/introduce/kokaryu-ninjyakentei/|※初級から上級まであります。2026年は終了し、2027年の日程は未定です。
+バック・トゥ・ザ・フューチャー検定|公式 https://www.kentei-uketsuke.com/backtothefuture/|※次回は2027年5月30日、申込は5月10日までです。
+リラックマ検定|公式 https://www.kentei-uketsuke.com/rilakkuma/|例題 https://www.kentei-uketsuke.com/webroot/rilakkuma/practice.html|※次回は2027年3月14日ですが、申込は終了しました。
+スニーカー検定|公式 https://www.kentei-uketsuke.com/sneaker/|例題 https://www.kentei-uketsuke.com/sys/sneaker/practice_guide|※3級と2級があり、ネット教材付きです。
+けん玉の級・段位|公式 https://kendama.or.jp/|級の技 https://kendama.or.jp/tricks/basic_tricks/|※筆記ではなく、技を成功させて認定を受けます。
+折紙講師・おりがみ級|公式 https://www.origami-noa.jp/qualification-system/|※折った作品を送って審査を受けます。
+似顔絵検定|公式 http://www.nigaoe-kentei.com/nigaoe-nittei.php|※第55回は2027年3月14日、申込は2月12日までです。
+手芸検定|公式 https://www.voguegakuen.com/lp/kentei_top/|※編みもの、刺しゅう、ソーイングの知識。次回の日程は分かりません。
+焚き火検定|公式 https://www.takibi-japan.jp/pages/2075351/page_201807091706|※薪割りや火おこしの実技です。2026年12月には名古屋でも開かれました。
+銭湯検定|公式 https://sento.or.jp/|4級 https://sento.or.jp/kentei/grade4/|※4級から1級まであります。2026年の3級から1級は、12月に実施済みです。
+温泉ソムリエ|公式 https://onsen-s.com/|※講座に出ると認定されます。名古屋では2027年3月14日にあります。
+夜景観光士検定|公式 https://yakeikentei.jp/|案内 https://yakeikentei.jp/examination/|※2026年は12月に実施済みです。次回の日程は分かりません。
+国旗検定|公式 https://kokki2.aikd.net/|例題 https://kokki2.aikd.net/sample/sample.pdf|※5級から1級まで、地域ごとに出題されます。2026年11月に第56回がありました。
+地図地理検定|公式 https://www.jmc.or.jp/keihatsu-kyouiku/chizuken/|過去問 https://www.jmc.or.jp/keihatsu-kyouiku/chizuken/kentei-kakomon/|※2026年は11月に実施済みです。次回の日程は分かりません。
+知識検定|公式 https://www.kentei-uketsuke.com/knowledge/|※10ジャンルから500問。第9回は2027年2月7日、申込は1月14日までです。
+日本伝統文化検定|公式 https://denken-test.jp/|案内 https://cbt-s.com/examinee/examination/dnkn.html|※2級と3級は2027年1月31日まで受けられます。申込は1月28日までです。
+お墓ディレクター|公式 https://ohaka-director.jp/|過去問 https://ohaka-director.jp/examination|※お墓の歴史、石材、法律の知識。2026年は11月に終了しました。
+タオルソムリエ|公式 https://itia.or.jp/qualifying.html|※第22回は2027年9月9日、申込は7月1日から31日までです。
+レザーソムリエ|公式 https://www.leather-sommelier.jp/|案内 https://cbt-s.com/examinee/examination/leather-sommelier.html|※革の知識。2026年は11月に終了しました。
+くるまマイスター検定|公式 https://www.meister-kentei.jp/car/|例題 https://www.meister-kentei.jp/car/kentei/exercises/|※延期されていた第15回が、2026年12月に始まりました。
+掃除能力検定|公式 http://www.soujikentei.or.jp/jyuken/shikengaiyo|※5級から2級まで、全国の会場で受けられます。今の日程は確かめられませんでした。
+ムスリムフレンドリーアドバイザー|公式 https://lpe-jp.com/mfa/|案内 https://cbt-s.com/examinee/examination/fast.html|※イスラム教徒のお客さんを迎える知識。いつでも受けられます。
+フォトマスター検定|公式 https://www.pm-kentei.com/guide/index.html|※カメラと写真の知識。2026年は11月に実施済みです。
+JIDAデザイン検定|公式 https://design-kentei.jida.or.jp/|案内 https://cbt-s.com/examinee/examination/jida_ibt.html|※製品デザインの知識。いつでも受けられます。
+日本の宿 おもてなし検定|公式 https://omotenashi-jpn.com/inquiry/|案内 https://cbt-s.com/examinee/examination/omte.html|※旅館やホテルの接客。2026年は9月に実施済みです。
+マナー・プロトコール検定|公式 https://e-manner.info/|教材 https://mp-kentei.info/textbook|※国際的なマナーの知識。2027年第1回の受付が始まっています。
+名古屋城検定|公式 https://www.nagoyajo.city.nagoya.jp/learn/kentei/|案内 https://www.city.nagoya.jp/houdou/3003942/3003946/3004809.html|※初級、中級、上級があります。2026年は12月に実施済みです。
+愛知マイスター検定|公式 https://www.joho-gakushu.or.jp/aichi/|※次回の日程は未定です。
+岐阜マイスター検定|公式 https://www.joho-gakushu.or.jp/gifu/|※次回の日程は未定です。
+静岡マイスター検定|公式 https://www.joho-gakushu.or.jp/shizuoka/|※次回の日程は未定です。
+京都マイスター検定|公式 https://www.joho-gakushu.or.jp/kyoto/|※次回は2027年7月18日の予定です。
+千葉マイスター検定|公式 https://www.joho-gakushu.or.jp/chiba/|※次回は2027年3月14日、申込は2月12日までです。
+神奈川マイスター検定|公式 https://www.joho-gakushu.or.jp/kanagawa/|※次回は2027年5月23日、申込は4月15日までです。
+埼玉マイスター検定|公式 https://www.joho-gakushu.or.jp/saitama/|※次回は2027年5月23日、申込は4月15日までです。
+東京グランドマイスター検定|公式 https://www.joho-gakushu.or.jp/tokyo/|※次回は2027年5月23日、申込は4月15日までです。
+東京シティガイド検定|公式 https://tokyokentei.jp/|例題 https://tokyokentei.jp/quiz/|※第24回は2027年1月12日から2月18日までです。
+浅草検定|受験ページ https://nihonkentei.or.jp/kentei/asakusa/kentei.cgi|※初級は無料で、ネットで受けられます。
+上野検定|受験ページ https://nihonkentei.or.jp/kentei/ueno/kentei.cgi|※初級は無料で、ネットで受けられます。
+中央区観光検定|公式 https://www.chuoku-kentei.jp/|※東京都中央区の検定。第19回の申込は、定員に達して終了しました。
+目黒観光検定|公式 https://meguro-kanko.com/test/|※次回は2027年1月17日、申込は2026年12月31日までです。
+大田区学検定|公式 https://www.o-2.jp/otakugaku/kentei/|※次回は2027年1月24日、申込は1月5日までです。
+奈良まほろばソムリエ検定|公式 https://www.nara-cci.or.jp/narakentei/|過去問 https://www.nara-cci.or.jp/narakentei/exam/|※申込は1月31日までと案内されています。試験日は公式サイトで確かめてください。
+福岡検定|公式 https://fukuokakentei.com/|案内 https://cbt-s.com/examinee/examination/fukuokakentei.html|※2027年1月18日から24日まで。一般の申込は1月6日までです。
+かごしま検定|公式 https://www.kagoshima-cci.or.jp/?p=34927|過去問 https://www.kagoshima-cci.or.jp/?p=19168|※次回は2027年1月31日ですが、申込は終了しました。

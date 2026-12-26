@@ -7,7 +7,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 CHECKED = '2026年12月27日'
 FIELDS = ['電気・通信', '設備・エネルギー・環境', '建設・測量', '安全衛生', '不動産', '法律・労務', '会計・金融・経営',
-          'IT・データ', '医療・福祉', '食・飲みもの', '美容・暮らし', '運輸・乗りもの', '観光・旅行', '語学', '教養', '公務員', '技能検定']
+          'IT・データ', '医療・福祉', '食・飲みもの', '美容・暮らし', '運輸・乗りもの', '観光・旅行', '語学', '教養', '公務員', '技能検定', 'レア検定']
 # 一覧ページの分野を、このページではさらに細かく分ける
 MOVE = {s: f for f, names in {
     '食・飲みもの': 'chori seika shokuseikatsu3',
@@ -55,6 +55,8 @@ for no, line in enumerate((HERE / 'refs.txt').read_text(encoding='utf-8').splitl
     if not line.strip() or line.startswith('#'):
         continue
     head, *rest = line.split('|')
+    note = ''.join(p.strip()[1:] for p in rest if p.strip().startswith('※'))
+    rest = [p for p in rest if not p.strip().startswith('※')]
     ls = links(rest, no)
     if head[0] == '@':
         org, shared = head[1:], ls
@@ -75,18 +77,19 @@ for no, line in enumerate((HERE / 'refs.txt').read_text(encoding='utf-8').splitl
         merged = [x for i, x in enumerate(shared + ls) if x[1] not in {y[1] for y in (shared + ls)[:i]}]
         if not merged:
             fail(f'{no}行目にリンクがありません: {name}')
-        items.append((f, name, slug, org, merged))
+        items.append((f, name, slug, org, merged, note))
 
 missing = [s for s in drills if s not in {i[2] for i in items}]
 if missing:
     fail('リンクのないドリルがあります: ' + ' '.join(missing))
 
-def row(name, slug, org, ls):
+def row(name, slug, org, ls, note):
     a = ''.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(k)}<span class="vh">（{e(name)}）</span></a>' for k, u in ls)
     d = f'<a class="drill" href="../{slug}/">ドリル<span class="vh">（{e(name)}）</span></a>' if slug else ''
     al = ' '.join(v for k, v in ALIAS.items() if k in name)
     k = f' data-k="{e(al)}"' if al else ''
-    return f'<li{k}><b>{e(name)}</b><small>{e(org)}</small><div class="ln">{d}{a}</div></li>'
+    n = f'<p class="nt">{e(note)}</p>' if note else ''
+    return f'<li{k}><b>{e(name)}</b><small>{e(org)}</small>{n}<div class="ln">{d}{a}</div></li>'
 
 body, opts = [], []
 for f in FIELDS:
