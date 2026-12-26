@@ -245,7 +245,7 @@ tokka|教材 https://shop.jisha.or.jp/products/23441
 dokugeki
 @不動産適正取引推進機構|公式 https://www.retio.or.jp/|過去問 https://www.retio.or.jp/exam/past_ques_ans/other/
 takken
-@マンション管理センター|公式 https://www.mankan.org/|過去問 https://www.mankan.or.jp/about/download.html
+@マンション管理センター|公式 https://www.mankan.org/|過去問 https://www.mankan.org/kakomondai.html
 mankan
 @マンション管理業協会|公式 https://www.kanrikyo.or.jp/kanri/siken.html|過去問 https://www.kanrikyo.or.jp/kanri/mondaiseikai/index.html
 kangyo
@@ -347,7 +347,7 @@ qc3
 QC検定1級
 @公認会計士・監査審査会|過去問 https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantou_mondai_r08a.html
 公認会計士
-@国税庁|公式 https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/zeirishi.htm
+@国税庁|公式 https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/zeirishi.htm|過去問 https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/shikenkekka/76/touanyoushi.htm
 税理士
 @全国経理教育協会|公式 https://zenkei.or.jp/exam/bookkeeping|教材 https://zenkei.or.jp/other_book/
 全経 簿記能力検定
@@ -413,7 +413,7 @@ javasilver
 mosexcel|公式 https://mos.odyssey-com.co.jp/outline/excel365.html|出題範囲 https://mos.odyssey-com.co.jp/outline/excel365.pdf
 VBAエキスパート|公式 https://vbae.odyssey-com.co.jp/|例題 https://vbae.odyssey-com.co.jp/study/sample_es.html
 IC3|例題 https://ic3.odyssey-com.co.jp/about/reference.html
-@Rubyアソシエーション|公式 https://www.ruby.or.jp/ja/certification/examination/|例題 https://www.ruby.or.jp/ja/certification/examination/prep
+@Rubyアソシエーション|公式 https://www.ruby.or.jp/ja/certification/examination/|模擬問題 https://www.ruby.or.jp/ja/certification/examination/prep
 Ruby技術者認定試験
 @CompTIA
 CompTIA Security+|公式 https://www.comptia.jp/certif/core/comptia_security_701/|出題範囲 https://www.comptia.jp/pdf/CompTIA%20Security+%20SY0-701%20Exam%20Objectives%20(5.0)_JA-JP.pdf
@@ -421,7 +421,7 @@ CompTIA Network+|公式 https://www.comptia.jp/certif/core/comptia_network_009/
 @Google Cloud|公式 https://cloud.google.com/learn/certification/cloud-digital-leader|出題範囲 https://cloud.google.com/learn/certification/guides/cloud-digital-leader
 Google Cloud Digital Leader
 @Salesforce|公式 https://trailhead.salesforce.com/ja/credentials/administrator
-Salesforce 認定アドミニストレーター
+Salesforce 認定 Platform アドミニストレーター
 @PMI|公式 https://www.pmi-japan.org/pmp_license/pmp/|出題範囲 https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf?rev=653bcbd044dc4b9fb130501efaba1872&la=ja-jp
 PMP
 @CG-ARTS|公式 https://www.cgarts.or.jp/kentei/|過去問 https://www.cgarts.or.jp/kentei/past_download/
