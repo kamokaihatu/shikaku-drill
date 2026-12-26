@@ -1,0 +1,30 @@
+クルーズ・コンサルタント 公開資料との照合の記録（2026年12月26〜27日）
+
+対象は418問の正解。解説に添えた細かい一言（名所の紹介など）は、すべてを個別には確かめていない。
+クルーズ教本は受験者だけに配られるため、照合していない。
+
+■ 公開資料では正解を確かめられない問題
+c058〜c064（お客様の質問への答え方）、d055（取消料の説明のしかた）
+  材料になる事実（揺れを抑える装置、荷ほどきは一度、代金に含むものなど）は確認済み。どれを正解とするかは教本しだい。
+
+■ 直した問題（16問）
+b033 b038 b057 b059 c005 c026 c042 c068 d054 d056 e012 e025 e055 w008 w009 w019
+
+■ 主な資料
+全般（a）
+  国土交通省「2025年の我が国のクルーズ等の動向」 https://www.mlit.go.jp/maritime/content/001993419.pdf
+  観光立国推進基本計画、CLIAの2026年の報告、JOPA（制度・会員・表彰） https://jopa.or.jp/
+  寄港地: ロイヤル・カリビアンの港の一覧 https://www.royalcaribbean.com/cruise-ports 、観光庁の港の案内 https://www.mlit.go.jp/kankocho/cruise/jp/ 、Wikipedia英語版の各都市・運河・川
+運航・構造（b）と用語（w）
+  JOPA「クルーズ航辞苑」 https://jopa.or.jp/?page_id=381 、CLIAの用語集 https://trade.cruising.org/sites/default/files/CRUISE%20GLOSSARY%20-%20FINAL.pdf
+  郵船トラベル用語集 https://www.ytk.jp/cruise/other/glossary/ 、横浜市 港湾業務用語集 https://www.city.yokohama.lg.jp/business/bunyabetsu/kowan/yogoshu/
+  信号旗: https://www.anbg.gov.au/flags/signal-meaning.html 、UW旗: 北海道運輸局 https://wwwtb.mlit.go.jp/hokkaido/kushiro/club/topics/uw.html
+船内サービス（c）
+  上の用語集、三井オーシャンクルーズ・プリンセス・飛鳥の案内とFAQ、阪急交通社とJTBのQ&A
+旅行業法・約款（d）
+  標準旅行業約款 https://www.mlit.go.jp/kankocho/content/810001369.pdf 、旅行業法概要 https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/ryokogyohogaiyo.html 、総合・国内の過去問、税関と国税庁の案内
+船会社（e）
+  各社とWikipedia英語版、国内フェリー: 日本長距離フェリー協会の資料 https://www.mlit.go.jp/maritime/content/001892916.pdf 、国際フェリー: 上の国土交通省の動向
+
+■ 年に一度見直すもの
+人口・寄港回数（3月）、CLIAの統計（4〜5月）、日本の客船の隻数、総代理店、旅客税
