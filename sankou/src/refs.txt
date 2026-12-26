@@ -303,7 +303,7 @@ DXオフィサー|例題 https://www.joho-gakushu.or.jp/dx/dxo/sample.php
 AI活用アドバイザー|例題 https://www.joho-gakushu.or.jp/ai-advisor/sample.php
 生成AIアドバイザー|例題 https://www.joho-gakushu.or.jp/seisei-ai-advisor/questions.php
 >観光・旅行
-インバウンド実務主任者|例題 https://www.in-bound.or.jp/questions.php
+インバウンド実務主任者|例題 https://www.joho-gakushu.or.jp/ibd/questions.php
 観光ビジネス実務主任者|例題 https://www.joho-gakushu.or.jp/kanko/questions.php
 @銀行業務検定協会|公式 https://www.kenteishiken.gr.jp/|案内 https://www.kenteishiken.gr.jp/upfiles/pdf/7361.pdf
 nenkin3
@@ -478,10 +478,10 @@ kango|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/kangoshi/|�
 eiyo|公式 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000089299.html|過去問 https://www.mhlw.go.jp/stf/newpage_17056.html
 保健師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/hokenshi/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-03_04_05.html
 助産師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/josanpu/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-03_04_05.html
-医師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/ishi/|過去問（第117回） https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230502-01.html
+医師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/ishi/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-01.html
 歯科医師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaishi/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-02.html
 薬剤師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/yakuzaishi/|過去問（第110回） https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000198928.html
-診療放射線技師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinryouhoushasengishi/|過去問（第77回） https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-06.html
+診療放射線技師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinryouhoushasengishi/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-06.html
 臨床検査技師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rinshoukensagishi/
 理学療法士|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rigakuryouhoushi/
 作業療法士|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/sagyouryouhoushi/
@@ -502,8 +502,6 @@ eiyo|公式 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000089299.html|過
 獣医師
 @動物看護師統一認定機構|過去問 https://www.ccrvn.jp/aigan.shiken.mondai.kakoshiken.html
 愛玩動物看護師
-@日本医療保険事務協会|公式 https://www.iryojimu.or.jp/
-診療報酬請求事務能力認定試験
 @健康・体力づくり事業財団|案内 https://www.health-net.or.jp/shikaku/shidoushi/pdf_r8/shiken_annai.pdf
 健康運動指導士
 @聴力障害者情報文化センター|公式 https://www.jyoubun-center.or.jp/slit/exam/|過去問 https://www.jyoubun-center.or.jp/slit/exam/past-exam/
@@ -528,8 +526,11 @@ shokuseikatsu3
 フードコーディネーター
 @日本野菜ソムリエ協会|公式 https://www.vege-fru.com/programs/
 野菜ソムリエ
-@日本ソムリエ協会|公式 https://www.sommelier.jp/certifications
-ソムリエ;ワインエキスパート;SAKE DIPLOMA
+@日本ソムリエ協会
+ソムリエ|公式 https://www.sommelier.jp/exam/sommelier
+ワインエキスパート|公式 https://www.sommelier.jp/exam/wine-expert
+SAKE DIPLOMA|公式 https://www.sommelier.jp/exam/sake-diploma
+ワイン検定;SAKE検定|公式 https://www.sommelier.jp/certifications
 @日本酒サービス研究会・酒匠研究会連合会|例題 https://ssi-w.com/sales/exam-example/
 唎酒師
 @日本ビール検定|公式 https://beerken.jp/|例題 https://beerken.jp/exercise/|教材 https://beerken.jp/books/
@@ -634,7 +635,7 @@ IELTS
 HSK（漢語水平考試）
 @ハングル能力検定協会|過去問 https://hangul.or.jp/siken-top/pastexam/
 ハングル能力検定
-@韓国教育財団|過去問 https://www.kref.or.jp/examination/kakomon
+@韓国教育財団|公式 https://www.kref.or.jp/topik/about/overview/|過去問 https://www.topik.go.kr
 韓国語能力試験（TOPIK）
 @フランス語教育振興協会|例題 https://apefdapf.org/dapf/presentation/exemples
 フランス語検定（仏検）
