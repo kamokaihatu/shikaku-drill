@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>資格試験の参考資料</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--on:#10201d}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.6;padding:24px 16px 40px;overflow-wrap:anywhere}
+a{color:var(--acc)}
+h1{font-size:22px;margin:8px 0}
+h2{font-size:18px;margin:32px 0 8px}
+h3{font-size:16px;margin:24px 0 8px}
+h4{font-size:14px;margin:16px 0 0;color:var(--sub)}
+.back{display:inline-flex;align-items:center;min-height:44px}
+.note{font-size:14px;color:var(--sub);margin:8px 0}
+details,section>ul{background:var(--card);border:1px solid var(--line);border-radius:10px}
+details{padding:0 16px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px}
+details p{margin:8px 0}
+details[open]{padding-bottom:12px}
+.now{font-weight:700}
+dl{margin:12px 0;font-size:15px}
+dt{color:var(--sub);font-size:14px}
+dd{margin:0 0 8px}
+ul{list-style:none;margin:0;padding:0}
+details li a{display:inline-block;padding:10px 0}
+details li i{display:block;font-style:normal;font-size:14px;color:var(--sub);margin-top:-8px;padding-bottom:8px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}
+tbody th{white-space:nowrap}
+.go,.drill{background:var(--acc);color:var(--on)!important;text-decoration:none;border-radius:8px}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:4px 8px 4px 0;font-weight:700}
+.find{position:sticky;top:0;z-index:1;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.find input,.find select{width:100%;min-width:0;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:0 10px}
+.find label{min-width:0}
+.find .ck{grid-column:1/-1;display:flex;align-items:center;gap:8px;min-height:44px}
+.ck input{width:20px;height:20px;min-height:0;accent-color:var(--acc)}
+#cnt{margin-left:auto;font-size:14px;color:var(--sub)}
+section li{padding:12px 16px 6px}
+section li+li{border-top:1px solid var(--line)}
+section li b{display:block}
+section li small{display:block;font-size:13px;color:var(--sub)}
+.ln{display:flex;flex-wrap:wrap;column-gap:16px}
+.ln a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+.ln .drill{min-height:32px;margin:6px 0;padding:0 12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+<a class="back" href="../">ドリルの一覧へ戻る</a>
+<h1>資格試験の参考資料</h1>
+<p>公式サイト、過去問、教材へのリンク集です。全部で{{N}}の試験と講習があります。</p>
+<p class="note">{{DATE}}に調べた内容です。日程や受験料は変わるので、申し込む前に公式サイトで確かめてください。</p>
+<h2>日程と教材のまとめ</h2>
+{{TOP}}
+<h2 id="all">試験を探す</h2>
+<div class="find" role="search">
+<label><span class="vh">試験の名前</span><input id="q" type="search" placeholder="名前で探す" autocomplete="off"></label>
+<label><span class="vh">分野</span><select id="f"><option value="">すべての分野</option>{{OPTS}}</select></label>
+<label class="ck"><input id="d" type="checkbox">ドリルがあるものだけ<span id="cnt" role="status"></span></label>
+</div>
+<p class="note">「過去問」は公式に公開された問題か解答のページ、「例題」は見本の問題です。公開の範囲や年度は試験ごとに違います。</p>
+<p id="none" hidden>見つかりませんでした。別の言葉で探すか、分野を「すべての分野」に戻してください。</p>
+{{LIST}}
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},q=$('q'),f=$('f'),d=$('d');
+  // 全角と半角、大文字と小文字、ひらがなとカタカナの違いを無視する
+  function norm(s){return s.normalize('NFKC').toLowerCase().replace(/[\u3041-\u3096]/g,function(c){return String.fromCharCode(c.charCodeAt(0)+96)})}
+  var secs=[].map.call(document.querySelectorAll('section'),function(s){
+    return {el:s,f:s.dataset.f,rows:[].map.call(s.querySelectorAll('li'),function(li){
+      return {el:li,t:norm(li.querySelector('b').textContent+' '+li.querySelector('small').textContent+' '+(li.dataset.k||'')),d:!!li.querySelector('.drill')}})}});
+  function run(){
+    var w=norm(q.value).split(/\s+/).filter(Boolean),n=0;
+    secs.forEach(function(s){
+      var m=0;
+      s.rows.forEach(function(r){
+        var ok=(!f.value||f.value===s.f)&&(!d.checked||r.d)&&w.every(function(x){return r.t.indexOf(x)>=0});
+        r.el.hidden=!ok;if(ok)m++;
+      });
+      s.el.hidden=!m;n+=m;
+    });
+    $('cnt').textContent=n+'件';$('none').hidden=n>0;
+  }
+  q.addEventListener('input',run);f.addEventListener('change',run);d.addEventListener('change',run);run();
+})();
+</script>
+</body>
+</html>
