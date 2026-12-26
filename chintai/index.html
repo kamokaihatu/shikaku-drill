@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>賃貸不動産経営管理士 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>賃貸不動産経営管理士 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="chintai-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","賃貸住宅管理業法","賃貸住宅管理業の登録が義務となる管理戸数は",["200戸以上","50戸以上","100戸以上","500戸以上"],"国土交通大臣の登録を受ける。200戸未満でも任意で登録できる。"],
+["q002","賃貸住宅管理業法","賃貸住宅管理業の登録の有効期間は",["5年","3年","10年","期限なし"],"満了の日の90日前から30日前までに更新を申請する。"],
+["q003","賃貸住宅管理業法","管理業務に当たるものは",["住宅の維持保全を、貸主から委託を受けて行う","貸主から委託を受けて、家賃の受取りだけを行う","貸主から依頼を受けて、入居者の募集だけを行う","貸主の代理として、建物の売却だけを行う"],"維持保全と併せて行う家賃などの金銭の管理も含む。金銭の管理だけでは当たらない。"],
+["q004","賃貸住宅管理業法","業務管理者の配置は",["営業所または事務所ごとに1人以上","会社に1人だけ","管理戸数200戸ごとに1人","入居者100人ごとに1人"],"他の営業所の業務管理者を兼ねることはできない。"],
+["q005","賃貸住宅管理業法","管理受託契約の締結前に、貸主へ重要事項の説明をする者は",["業務管理者に限られないが、知識と経験のある者が望ましい","業務管理者に限られ、ほかの従業員は行えない","宅地建物取引士に限られ、証の提示も必要","会社の代表者に限られ、従業員は行えない"],"書面を交付して説明する。説明から契約まで1週間程度おくのが望ましい。"],
+["q006","賃貸住宅管理業法","管理業者が受け取った家賃と自分の財産は",["口座を分けるなどして分別して管理する","同じ口座でまとめてよい","貸主に預ける必要はない","現金で保管する"],"帳簿などで、契約ごとの金銭も区別できるようにする。"],
+["q007","賃貸住宅管理業法","管理業者の貸主への定期報告は",["1年を超えない期間ごとと、契約の満了後","毎月末と、家賃を受け取った都度","5年を超えない期間ごと","貸主から求められたときだけ"],"管理業務報告書を作り、交付して説明する。"],
+["q008","賃貸住宅管理業法","帳簿の保存期間は、事業年度の末日で閉じた後",["5年間","1年間","3年間","10年間"],"営業所または事務所ごとに備える。"],
+["q009","賃貸住宅管理業法","管理業務の再委託について正しいものは",["全部を他人に再委託してはならない","一部も再委託できない","全部を再委託してよい","警察の許可が必要"],"契約に再委託の定めがあれば、一部は再委託できる。"],
+["q010","特定賃貸借（サブリース）","特定賃貸借契約（マスターリース契約）とは",["転貸の事業を営むことを目的に、貸主と業者が結ぶ賃貸借","自ら住むことを目的に、入居者が貸主と結ぶ賃貸借","維持保全だけを目的に、貸主と業者が結ぶ委託契約","家賃の支払いを保証するため、保証会社と結ぶ契約"],"業者が入居者と結ぶのは転貸借（サブリース）契約。"],
+["q011","特定賃貸借（サブリース）","サブリース業者の規制の対象は",["管理戸数にかかわらずすべての業者","200戸以上の業者だけ","登録業者だけ","法人だけ"],"誇大広告や不当な勧誘の禁止、重要事項の説明などは、登録の有無を問わない。"],
+["q012","特定賃貸借（サブリース）","サブリースの広告で「家賃保証」とうたうときに必要なことは",["近くに、家賃が減額されることがある旨を示す","契約した後に、減額の可能性を口頭で伝える","保証の期間だけを、大きな文字で示す","過去に減額した例の件数を示す"],"誇大広告等の禁止に当たる表示を避ける。"],
+["q013","特定賃貸借（サブリース）","マスターリース契約で、借地借家法32条の賃料減額請求は",["契約の定めにかかわらず、サブリース業者から請求できる","契約に減額しない定めがあれば、請求できない","貸主から増額を求める場合だけ認められる","契約から10年を過ぎるまで、請求できない"],"普通建物賃貸借のとき。重要事項でこの点を説明する必要がある。"],
+["q014","特定賃貸借（サブリース）","サブリース業者と組んで、契約の勧誘を行う建設会社などは",["勧誘者として規制の対象になる","規制の対象外","貸主とみなされる","管理業者とみなされる"],"誇大広告等の禁止と、不当な勧誘等の禁止が適用される。"],
+["q015","特定賃貸借（サブリース）","マスターリース契約が終わったとき、転借人（入居者）が負う家賃の支払い先を定めるため、国のひな形で用意されている条項は",["貸主が転貸人の地位を承継する条項","入居者が退去する条項","家賃を0にする条項","裁判を禁止する条項"],"入居者を守るため、標準契約書に盛り込まれている。"],
+["q016","賃貸借契約","普通建物賃貸借で、貸主が更新を拒むのに必要なものは",["期間満了の1年前から6か月前までの通知と、正当事由","期間満了の1か月前までの通知だけ","期間満了の3か月前までの通知と、敷金の返還","契約書に「更新しない」と書いてあること"],"正当事由は、双方の使用の必要性、経過、立退料の申出などを総合して判断する。"],
+["q017","賃貸借契約","期間を1年未満と定めた普通建物賃貸借は",["期間の定めのないものとみなされる","契約の全体が無効とされる","期間が1年に延長される","定めたとおりの期間で終わる"],"定期建物賃貸借では、1年未満の期間も有効。"],
+["q018","賃貸借契約","敷金の返還時期は",["賃貸借が終わり、建物の明渡しを受けたとき","契約が終わる1か月前","明渡しと同時に引き換え","次の入居者が決まったとき"],"明渡しが先で、敷金の返還と同時履行の関係には立たない。"],
+["q019","賃貸借契約","ガイドラインによる原状回復で、貸主の負担となるものは",["日照による壁紙の変色","たばこのやにや臭い","引越しで付けた傷","結露を放置して広がったかび"],"通常の使用や時の経過による損耗は、賃料に含まれると考える。"],
+["q020","賃貸借契約","原状回復の壁紙の負担を考えるとき、耐用年数は",["6年","3年","10年","15年"],"6年で残存価値が1円になるような線を考える。故意の傷でも、工事の手間の負担が生じることがある。"],
+["q021","賃貸借契約","個人が賃貸借の根保証人になるとき、書面で定めないと無効になるものは",["極度額","利率","保証人の職業","保証料"],"2020年4月の民法改正による。法人の保証人には不要。"],
+["q022","賃貸借契約","家賃滞納での契約解除について、裁判例の考え方は",["信頼関係が壊れたと認められるときに解除できる","1日遅れればすぐ解除できる","どんな滞納でも解除できない","口頭の注意があれば必ず解除できる"],"目安として3か月程度の滞納と、催告が考慮される。"],
+["q023","賃貸借契約","家賃を払わない入居者に対し、貸主が無断で鍵を替えることは",["違法な自力救済として許されない","契約にあれば必ず適法","1か月の滞納で適法","管理会社なら適法"],"明渡しには、訴訟と強制執行の手続きが必要。"],
+["q024","賃貸借契約","入居者が死亡し、相続人がいるとき、賃借権は",["相続人が受け継ぐ","当然に消える","貸主に戻る","管理会社に移る"],"公営住宅の使用権は当然には相続されない。"],
+["q025","賃貸借契約","賃貸借で、建物の修繕の義務を負うのは、原則",["貸主","借主","管理会社","保証人"],"借主の責任で壊れた場合は除く。急迫の事情があれば借主が自分で修繕できる。"],
+["q026","賃貸借契約","建物の一部が、借主の責任でなく使えなくなったとき、家賃は",["使えない割合に応じて減額される","貸主が認めた場合だけ減額される","修繕が終わるまで全額が免除される","使えない部分があっても全額払う"],"2020年の民法改正で、当然に減額される定めになった。"],
+["q027","建物・税","新耐震基準が適用されるのは、いつ以降に建築確認を受けた建物か",["1981年6月1日","1971年6月1日","1995年1月17日","2000年6月1日"],"震度6強から7程度の地震で倒壊しないことを目標とする。"],
+["q028","建物・税","消防用設備の点検で、総合点検を行う頻度は",["1年に1回","6か月に1回","3年に1回","5年に1回"],"機器点検は6か月に1回。共同住宅では、結果を3年に1回報告する。"],
+["q029","建物・税","不動産所得の計算で、必要経費にならないものは",["借入金の元本の返済","固定資産税","管理委託の費用","減価償却費"],"借入金の利子は経費にできる。"],
+["q030","建物・税","住宅用地の固定資産税の課税標準で、200㎡以下の部分は価格の",["1/6","1/3","1/2","1/10"],"小規模住宅用地の特例。200㎡を超える部分は1/3。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【賃貸不動産経営管理士ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+#ファイルとコマンド
+q001~カレントディレクトリの、隠しファイルも含めて詳細に表示するコマンドは|ls -la|ls -R|ls -d|ls -h|-aで「.」から始まるファイルも表示、-lで詳細表示。
+q002~ファイルaccess.logの末尾を、追記を見ながら表示し続けるコマンドは|tail -f access.log|head -f access.log|cat -n access.log|less -N access.log|Ctrl+Cで終わる。
+q003~標準エラー出力を、標準出力と同じファイルlogに書き出す指定は|command > log 2>&1|command 2>&1 > log|command < log|command 2> /dev/null|順番に注意。「2>&1 > log」では、エラーは画面に出る。
+q004~ファイルの権限をrwxr-xr-xにするコマンドは|chmod 755 file|chmod 644 file|chmod 777 file|chmod 711 file|r=4、w=2、x=1。644はrw-r--r--。
+q005~umaskが022のとき、新しく作る通常のファイルの権限は|644|755|666|622|ファイルは666、ディレクトリは777から、該当するビットを除く。
+q006~/tmpのように、所有者以外が他人のファイルを消せないようにするものは|スティッキービット|SUID|SGID|ACLマスク|chmod +t で付ける。権限は1777と表す。
+q007~シンボリックリンクを作るコマンドは|ln -s 元 リンク名|ln 元 リンク名|cp -l 元 リンク名|mv -s 元 リンク名|-sがないとハードリンク。ハードリンクは別のファイルシステムには作れない。
+q008~/etcの下から、名前がconfで終わるファイルを探すコマンドは|find /etc -name "*.conf"|grep /etc "*.conf"|which *.conf|locate -r /etc conf$ -d|findは、その場で実際に探す。locateはデータベースを使う。
+q009~ファイルから、文字列errorを大文字と小文字を区別せずに探すコマンドは|grep -i error file|grep -v error file|grep -c ERROR file|grep -n error file|-vは一致しない行、-cは行数、-nは行番号。
+q010~カンマ区切りのファイルから、2番目の項目だけを取り出すコマンドは|cut -d, -f2 file|cut -c2 file|sort -k2 file|paste -d, file|-dで区切り文字、-fで項目の番号を指定する。
+q011~sedで、各行のすべてのfooをbarに置き換える指定は|s/foo/bar/g|s/foo/bar/|d/foo/bar/|y/foo/bar/g|gがないと、各行の最初の1つだけを置き換える。
+q012~重複する行を取り除くuniqを使う前に、普通行う処理は|sortで並べ替える|wcで数える|trで消す|headで切る|uniqは、隣り合う重複だけをまとめる。
+q013~dirをgzipで圧縮してまとめるコマンドは|tar czf dir.tar.gz dir|tar xzf dir.tar.gz|tar tzf dir.tar.gz|gzip -d dir|cは作成、xは展開、tは一覧、zはgzip、fはファイル名の指定。
+q014~viで、保存せずに強制的に終わるコマンドは|:q!|:wq|:w|ZZ|:wqとZZは保存して終わる。
+#プロセスとシステム
+q015~プロセスに終了を求める標準のシグナルは|SIGTERM（15）|SIGKILL（9）|SIGHUP（1）|SIGSTOP（19）|killの既定。応答しないときSIGKILLを使う。
+q016~バックグラウンドでコマンドを動かすとき、末尾に付けるものは|&|;|&&|!|&&は、前が成功したとき次を実行する。
+q017~優先度を下げて（niceの値10）コマンドを動かすものは|nice -n 10 command|renice command 10|nohup 10 command|top -n 10|値が大きいほど優先度は低い。負の値はrootだけが設定できる。
+q018~systemdで、サービスを起動時に自動で始まるようにするコマンドは|systemctl enable サービス|systemctl start サービス|systemctl status サービス|systemctl reload サービス|startは、今すぐ始めるだけ。enable --nowで両方できる。
+q019~カーネルのメッセージを表示するコマンドは|dmesg|uname|lsmod|free|lsmodは読み込まれたモジュール、unameはカーネルの版などを示す。
+q020~UEFIのシステムで、起動に使うブートローダなどを置く領域は|EFIシステムパーティション|スワップ領域|MBRのパーティションテーブル|/home|FAT系のファイルシステムで、普通/boot/efiにマウントする。
+#パッケージとファイルシステム
+q021~Debian系で、パッケージの一覧の情報を更新するコマンドは|apt update|apt upgrade|dpkg -l|apt search|upgradeは、入っているパッケージを新しくする。
+q022~RPMで、入っているすべてのパッケージを一覧するコマンドは|rpm -qa|rpm -ivh|rpm -e|rpm -qf|-ivhは導入、-eは削除、-qfはファイルを含むパッケージの確認。
+q023~ファイルシステムごとの使用量を、読みやすい単位で示すコマンドは|df -h|du -s|fdisk -l|mount -a|duは、ディレクトリやファイルごとの使用量。
+q024~起動のときに自動でマウントする設定を書くファイルは|/etc/fstab|/etc/mtab|/etc/hosts|/etc/passwd|mount -a で、記述した内容をまとめてマウントできる。
+#ユーザー・ネットワーク・管理
+q025~利用者の暗号化されたパスワードを保存するファイルは|/etc/shadow|/etc/passwd|/etc/group|/etc/login.defs|rootだけが読める。passwdは、だれでも読める。
+q026~利用者taroを、今のグループに加えてwheelグループにも入れるコマンドは|usermod -aG wheel taro|usermod -G wheel taro|useradd wheel taro|groupadd taro wheel|-aがないと、ほかの補助グループから外れる。
+q027~毎日3時30分に動かすcrontabの書き方は|30 3 * * *|3 30 * * *|* * 3 30 *|30 3 1 * *|分、時、日、月、曜日の順。
+q028~ネットワークインターフェースのIPアドレスを表示するコマンドは|ip addr show|ip route show|ss -t|hostname|ifconfigの代わりに使う。ip routeは経路を示す。
+q029~SSHの公開鍵を、接続先で登録するファイルは|~/.ssh/authorized_keys|~/.ssh/known_hosts|~/.ssh/id_rsa|/etc/ssh/ssh_config|known_hostsには、接続した相手のホスト鍵が残る。
+q030~名前解決に使うDNSサーバを指定するファイルは|/etc/resolv.conf|/etc/services|/etc/nsswitch.conf|/etc/hostname|nsswitch.confは、/etc/hostsとDNSのどちらを先に使うかなどを決める。

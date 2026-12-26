@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>普通自動車免許（学科） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>普通自動車免許（学科） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="menkyo-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","信号・標識","前方の信号が黄色に変わったとき、原則として",["停止位置で止まる","加速して通る","徐行して通る","警音器を鳴らして通る"],"安全に止まれないほど停止位置に近づいているときだけ、そのまま進める。"],
+["q002","信号・標識","赤色の灯火の点滅信号では",["停止位置で一時停止し、安全を確かめて進む","ほかの車に注意して、徐行しながら進む","停止位置で止まり、青に変わるまで待つ","歩行者がいなければ、止まらずに進む"],"黄色の点滅は、他の交通に注意して進める。"],
+["q003","信号・標識","赤信号で、青い左向きの矢印が出ているとき、車は",["左折できる","直進できる","右折と転回ができる","どの方向にも進めない"],"右向きの青い矢印では、右折と転回ができる。黄色の矢印は路面電車だけに対するもの。"],
+["q004","信号・標識","警察官が腕を水平に上げているとき、その正面に向かう車の信号の意味は",["赤色の灯火と同じ","青色の灯火と同じ","黄色の灯火と同じ","点滅と同じ"],"身体の正面と背面に向かう方向は赤、それと平行する方向は青と同じ。"],
+["q005","信号・標識","標識の形で、逆三角形に「止まれ」と書かれたものが示すことは",["一時停止","徐行","駐車禁止","通行止め"],"停止線の直前で必ず止まる。停止線がなければ交差点の直前。"],
+["q006","信号・標識","青地に赤い縁の円形で、赤い斜線が1本だけの標識が示すことは",["駐車禁止","駐停車禁止","車両通行止め","追越し禁止"],"赤い斜線が2本でバツの形なら、駐停車禁止。"],
+["q007","信号・標識","道路の中央の黄色の実線の意味は",["追越しのため右側にはみ出して通行してはならない","駐車や停車のため、道路の左端に寄ってはならない","右折や左折のため、進路を変えてはならない","路面電車の軌道の敷地に入ってはならない"],"自分の側に黄色の線が引かれているとき、はみ出しての追越しが禁じられる。"],
+["q008","通行の方法・速度","2026年9月から、中央線などのない一般道路の自動車の法定速度は",["30km/h","40km/h","50km/h","60km/h"],"標識で指定されているときは、その速度に従う。中央線や車両通行帯などのある一般道路は60km/h。"],
+["q009","通行の方法・速度","高速自動車国道の本線車道での、普通自動車の法定の最高速度は",["100km/h","80km/h","90km/h","120km/h"],"最低速度は50km/h。標識で120km/hと指定された区間もある。"],
+["q010","通行の方法・速度","徐行の説明は",["すぐに止まれる速度で進むこと","時速30kmで進むこと","必ず止まること","前の車と同じ速度で進むこと"],"目安は10km/h以下。"],
+["q011","通行の方法・速度","徐行しなければならない場所に当たるものは",["道路の曲がり角の付近","上り坂の途中","トンネルの中","橋の上"],"左右の見通しのきかない交差点、上り坂の頂上付近、勾配の急な下り坂なども当たる。"],
+["q012","通行の方法・速度","同じ方向に2つの車両通行帯がある道路では、普通は",["左側の通行帯を通る","右側の通行帯を通る","どちらでもよい","中央をまたいで通る"],"右側は、追越しや右折などのためにあけておく。"],
+["q013","通行の方法・速度","追越しが禁止されている場所は、交差点の手前から何m以内か",["30m","10m","20m","50m"],"交差点とその手前30m以内。優先道路を通っているときは除く。踏切、横断歩道、自転車横断帯の手前も同じ。"],
+["q014","通行の方法・速度","2026年4月から、自動車が自転車の右側を通り過ぎるとき、十分な間隔がとれない場合に行うことは",["間隔に応じた安全な速度で進む","警音器を鳴らす","速度を上げて早く抜く","そのまま同じ速度で進む"],"自転車の側も、できるだけ道路の左端に寄る義務がある。"],
+["q015","通行の方法・速度","緊急自動車が近づいてきた交差点の付近では",["交差点を避け、道路の左側に寄って一時停止する","交差点の中で、すぐにその場で止まる","徐行しながら、そのまま交差点を通り抜ける","道路の右側に寄り、速度を上げて離れる"],"交差点の付近でない所では、左側に寄って道を譲る。"],
+["q016","交差点・歩行者の保護","信号のない、道幅が同じような交差点で、優先されるのは",["左方から来る車","右方から来る車","速い車","大きい車"],"路面電車は、左右どちらから来ても優先する。優先道路や広い道路の車も優先。"],
+["q017","交差点・歩行者の保護","右折するとき、対向車線の直進車があるときは",["直進車の進行を妨げない","先に右折する","警音器を鳴らして曲がる","直進車を止める"],"先に交差点に入っていても、直進や左折をする車が優先。"],
+["q018","交差点・歩行者の保護","歩行者のそばを通るときは",["安全な間隔をあけるか、徐行する","警音器を鳴らして、注意を促す","ライトを上向きにし、存在を知らせる","早めに通り抜けるため、速度を上げる"],"泥や水をはねないようにする。"],
+["q019","交差点・歩行者の保護","止まっている通学・通園バスのそばを通るときは",["徐行して安全を確かめる","必ず追い越さずに待つ","そのままの速度で通る","警音器を鳴らす"],"子どもが急に飛び出すことがある。"],
+["q020","交差点・歩行者の保護","目の見えない人が、つえを持って歩いているときは",["一時停止か徐行をして、安全に通れるようにする","警音器を鳴らして、車がいることを知らせる","そばを早く通り過ぎて、道をあける","窓を開けて、止まるように声をかける"],"つえの色は白または黄。盲導犬を連れた人も同じ。"],
+["q021","駐停車・踏切・夜間","駐車に当たるものは",["客待ちや荷待ちのための停止","人の乗り降りのための停止","5分以内の荷物の積みおろしのための停止","信号待ち"],"車がすぐに運転できない状態も駐車となる。"],
+["q022","駐停車・踏切・夜間","駐停車が禁止される場所は、交差点とその端から何m以内か",["5m","3m","10m","15m"],"横断歩道や自転車横断帯は、前後5m以内。踏切とバス停などは10m以内。"],
+["q023","駐停車・踏切・夜間","消火栓や消防用防火水槽の標識から、駐車してはならない距離は",["5m以内","1m以内","3m以内","10m以内"],"火災報知機からは1m以内、駐車場などの出入口からは3m以内。"],
+["q024","駐停車・踏切・夜間","踏切を渡るときの方法は",["直前で一時停止し、目と耳で左右の安全を確かめる","前の車に続いて、止まらずに渡る","変速しながら渡る","警報機が鳴り始めたら急いで渡る"],"信号機のある踏切で青のときは、止まらずに通れる。向こう側に余地がなければ入らない。"],
+["q025","駐停車・踏切・夜間","夜間に対向車とすれ違うとき、前照灯は",["下向きに切り替える","上向きにする","消す","点滅させる"],"前の車のすぐ後ろを走るときも同じ。"],
+["q026","駐停車・踏切・夜間","霧で見通しが悪いとき、前照灯は",["早めにつけ、下向きにする","上向きにする","消す","駐車灯だけつける"],"上向きにすると、霧に乱反射して見えにくい。"],
+["q027","運転者の心得・事故","飲酒運転について正しいものは",["少しでも酒を飲んだら運転してはならない","飲んでから1時間休めば運転してよい","自宅までの近い距離なら運転してよい","酔っていると感じなければ運転してよい"],"酒を飲んだ人に車を貸した人や、同乗した人も罰せられる。"],
+["q028","運転者の心得・事故","チャイルドシートの使用が必要なのは、原則",["6歳未満の幼児","3歳未満の幼児","10歳未満の子ども","小学生すべて"],"病気などで使えないときは除く。身長150cm未満の子どもにも、使うことが勧められる。"],
+["q029","運転者の心得・事故","雨の日に高速で走り、タイヤが水に浮いてハンドルやブレーキが効かなくなる現象は",["ハイドロプレーニング現象","フェード現象","スタンディングウェーブ現象","蒸発現象"],"急ブレーキをかけず、速度が落ちるのを待つ。"],
+["q030","運転者の心得・事故","交通事故を起こしたとき、最初に行うことは",["車を安全な所に止め、負傷者を救護する","保険会社に電話し、指示を受けてから救護する","相手と話し合い、示談の金額を決める","車をそのままにして、目撃者を探しに行く"],"その後、必ず警察官に報告する。けがが軽くても医師の診断を受ける。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【普通自動車免許（学科）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

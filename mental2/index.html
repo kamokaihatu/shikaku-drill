@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>メンタルヘルス・マネジメント検定II種 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>メンタルヘルス・マネジメント検定II種 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="mental2-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","メンタルヘルスケアの意義と管理監督者の役割","メンタルヘルス指針の4つのケアのうち、管理監督者が行うものは",["ラインによるケア","セルフケア","事業場内産業保健スタッフ等によるケア","事業場外資源によるケア"],"職場環境の把握と改善、部下の相談への対応、職場復帰の支援などを行う。"],
+["q002","メンタルヘルスケアの意義と管理監督者の役割","使用者の、労働者の生命と身体の安全を守る安全配慮義務を明文で定める法律は",["労働契約法","最低賃金法","労働組合法","職業安定法"],"第5条。心の健康も含むと考えられている。"],
+["q003","メンタルヘルスケアの意義と管理監督者の役割","不調を未然に防ぐ取組みは、何次予防か",["一次予防","二次予防","三次予防","四次予防"],"二次は早期の発見と対応、三次は職場復帰の支援や再発の防止。"],
+["q004","メンタルヘルスケアの意義と管理監督者の役割","ストレスチェック制度の主な目的は",["一次予防（不調の未然の防止）","二次予防（精神疾患の発見と診断）","三次予防（職場復帰の支援）","人事評価（配置や昇進の判断）"],"自分のストレスに気付くことと、職場環境の改善につなげること。"],
+["q005","メンタルヘルスケアの意義と管理監督者の役割","過労死等防止対策推進法で、過労死等防止啓発月間は",["11月","4月","7月","1月"],"過労死等には、過重な業務による脳・心臓疾患や、心理的な負荷による精神障害が含まれる。"],
+["q006","メンタルヘルスケアの意義と管理監督者の役割","長時間労働と脳・心臓疾患の関連が強いとされる時間外労働の目安は",["発症前1か月におおむね100時間","発症前1か月におおむね30時間","発症前1か月におおむね45時間","発症前1か月におおむね60時間"],"または発症前2〜6か月の平均で、月おおむね80時間を超えるとき。"],
+["q007","メンタルヘルスケアの意義と管理監督者の役割","ワーク・エンゲイジメントの3つの要素は",["活力・熱意・没頭","体力・知力・気力","達成・昇進・報酬","集中・緊張・競争"],"仕事に前向きで充実した心理状態。バーンアウトの反対の考え方。"],
+["q008","ストレスとメンタルヘルスの基礎知識","うつ病の基本となる症状は",["抑うつ気分や、興味と喜びの喪失が2週間以上続く","嫌な出来事の当日だけ、気分が沈む","実在しない声が聞こえる状態が1か月以上続く","気分の高ぶりと活動の増加が1週間以上続く"],"睡眠の障害、疲れやすさ、集中力の低下なども見られる。"],
+["q009","ストレスとメンタルヘルスの基礎知識","気分が異常に高まる時期と、うつの時期を繰り返す病気は",["双極症（双極性障害）","統合失調症","パニック症","適応反応症"],"うつ病とは治療の薬が違うので、見極めが大切。"],
+["q010","ストレスとメンタルヘルスの基礎知識","突然の動悸や息苦しさの発作と、また起こるのではという不安が特徴の病気は",["パニック症","うつ病","アルコール依存症","統合失調症"],"電車など、逃げにくい場所を避けるようになることがある（広場恐怖）。"],
+["q011","ストレスとメンタルヘルスの基礎知識","はっきりしたストレスの原因に反応して、気分や行動の面の症状が出るものは",["適応反応症（適応障害）","統合失調症（スキゾフレニア）","双極症（双極性障害）","神経性やせ症（摂食障害）"],"原因が生じて3か月以内に始まり、原因がなくなると6か月以内に治まるとされる。"],
+["q012","ストレスとメンタルヘルスの基礎知識","ストレスを受けると働き、血圧や心拍を上げる神経は",["交感神経","副交感神経","運動神経","感覚神経"],"休むときには副交感神経が優位になる。"],
+["q013","ストレスとメンタルヘルスの基礎知識","NIOSHの職業性ストレスモデルで、ストレスの影響を和らげるものは",["緩衝要因（周囲の支援）","仕事の要求の多さ","役割の葛藤","騒音"],"上司、同僚、家族などの支援。"],
+["q014","ストレスとメンタルヘルスの基礎知識","カラセックのモデルで、最もストレスが高い組合せは",["仕事の要求度が高く、裁量が低い","要求度が低く、裁量が高い","どちらも高い","どちらも低い"],"さらに社会的支援が少ないと、危険が増す。"],
+["q015","ストレスとメンタルヘルスの基礎知識","努力報酬不均衡モデルで、ストレスが生じるのは",["努力に対して報酬が少ないとき","努力に対して報酬が多いとき","努力も報酬も少ないとき","仕事がないとき"],"報酬には、お金のほか、評価や雇用の安定なども含む。シーグリストが示した。"],
+["q016","職場環境の改善と個別の配慮","職場環境の改善で、効果が高いとされる進め方は",["労働者も参加して、改善策を話し合う","管理監督者だけで、改善策を決める","人事部が全職場に同じ対策を指示する","外部の業者に任せ、結果だけを知らせる"],"参加型の改善という。仕事の裁量や支援を高める取組みも有効。"],
+["q017","職場環境の改善と個別の配慮","ストレスチェックの結果を集団ごとに分析するとき、本人の同意なしに事業者へ渡せる人数の下限は、原則",["10人","3人","5人","30人"],"10人を下回る集団では、個人が特定されるおそれがある。"],
+["q018","職場環境の改善と個別の配慮","発達障害の部下への配慮として適切なものは",["指示を具体的に、文字でも示す","あいまいに任せる","一度に多くの指示を出す","人前で強く叱る"],"得意と不得意を確かめ、仕事の内容や環境を合わせる。"],
+["q019","部下への対応・相談","「いつもと違う」部下の変化として注意するものは",["遅刻や欠勤が増え、ミスが目立つ","休暇を計画どおりに取る","毎日同じ時刻に出勤する","会議で意見を言う"],"ふだんの様子を知っておくことが、変化に気付く手がかりになる。"],
+["q020","部下への対応・相談","相談の聴き方で、相手の話を否定せず、関心を持って聴く技法は",["積極的傾聴（アクティブリスニング）","論理的説得（ロジカルトーク）","閉じた質問（クローズドクエスチョン）","直面化（コンフロンテーション）"],"共感的理解、無条件の肯定的関心、自己一致。ロジャーズが示した。"],
+["q021","部下への対応・相談","部下から「死にたい」と打ち明けられたときの対応で適切なものは",["まじめに受け止めて聴き、1人にせず専門家につなぐ","命の大切さを説き、考えを改めるよう説得する","気分が変わるよう、別の話題に切り替える","誰にも言わないと約束し、自分だけで抱える"],"命に関わるときは、本人の同意がなくても、必要な範囲で家族や産業医と連携する。"],
+["q022","部下への対応・相談","はい、いいえで答えられない、自由に話してもらう質問は",["開かれた質問","閉じられた質問","誘導する質問","二者択一の質問"],"「どんな様子ですか」など。"],
+["q023","部下への対応・相談","部下の健康情報を、管理監督者が同僚に話すことは",["本人の同意なく話してはならない","自由に話してよい","朝礼で伝えるべき","人事評価に必ず使う"],"守秘と個人情報の保護。必要な範囲の人だけで共有する。"],
+["q024","部下への対応・相談","管理監督者が、部下の不調について判断すべきことは",["仕事に支障が出ているかの事例性","症状から見た正確な病名","薬を飲む必要があるかどうか","治るまでにかかる治療の期間"],"病気かどうか（疾病性）は、産業医や専門医が判断する。"],
+["q025","社内外資源・職場復帰","職場復帰支援の手引きの第1ステップは",["病気休業の開始と、休業中のケア","復職の可否の判断","復職支援プランの作成","復職後のフォローアップ"],"主治医の復職可能の判断が第2、復職の可否の判断とプラン作成が第3、最終の決定が第4、復職後が第5。"],
+["q026","社内外資源・職場復帰","復職の可否を最終的に決める者は",["事業者","主治医","本人の家族","同僚"],"主治医の判断と、産業医の意見をもとに決める。"],
+["q027","社内外資源・職場復帰","復職した部下への配慮で適切なものは",["残業や出張を制限し、段階的に戻す","初日から元の倍の仕事をさせる","仕事を一切与えない","休んだ理由をみんなの前で聞く"],"元の職場への復帰が原則だが、職場が原因のときは配置の変更も考える。"],
+["q028","社内外資源・職場復帰","会社の外部で、従業員の心の健康などの相談を受けるサービスは",["EAP","OJT","ERP","KPI"],"従業員支援プログラム。社内に置く形もある。"],
+["q029","社内外資源・職場復帰","薬を使ううつ病の治療で大切なことは",["良くなっても、医師の指示があるまで続ける","気分が良ければすぐやめる","効かなければ量を2倍にする","酒と一緒に飲む"],"急にやめると、再発や、体の不調が起こることがある。"],
+["q030","社内外資源・職場復帰","都道府県などに置かれ、心の健康の相談を受ける公的な機関は",["精神保健福祉センター","労働基準監督署","ハローワーク","年金事務所"],"保健所でも相談できる。働く人向けには「こころの耳」などの窓口がある。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【メンタルヘルス・マネジメント検定II種ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

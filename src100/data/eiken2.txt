@@ -1,0 +1,35 @@
+#語彙
+q001~The company decided to (   ) the meeting until next week.|postpone|attend|cancel out|remind|postpone=延期する。put off も同じ意味。
+q002~Many people are concerned about the (   ) of plastic waste on the ocean.|impact|import|impulse|imitation|impact on ~=〜への影響。
+q003~She has a good (   ) for being late: her train was stopped by the snow.|reason|result|season|region|reason for ~=〜の理由。
+q004~The new medicine proved to be highly (   ) against the disease.|effective|expensive|efficiently|affected|effective=効果がある。highlyは形容詞を強める。
+q005~You need to (   ) your password every three months for security.|update|upset|uphold|upload to|update=更新する。
+q006~He was (   ) to admit that he had made a mistake.|reluctant|abundant|distant|constant|be reluctant to do=〜するのをいやがる。
+q007~The scientist conducted an (   ) to test her theory.|experiment|expense|expansion|exception|conduct an experiment=実験を行う。
+q008~The population of the town has (   ) decreased over the past ten years.|gradually|hardly ever|suddenly at|loudly|gradually=徐々に。
+q009~Solar power is a (   ) source of energy that does not run out.|renewable|removable|respectful|regional|renewable energy=再生可能エネルギー。
+q010~The restaurant has a good (   ) for its fresh seafood.|reputation|recipe|receipt|repetition|have a good reputation for ~=〜で評判がよい。
+#熟語
+q011~I am looking forward (   ) from you soon.|to hearing|to hear|hearing|for hearing|look forward to の to は前置詞なので、後ろは動名詞。
+q012~We have run (   ) of milk, so I need to go to the store.|out|away|over|into|run out of ~=〜を使い果たす。
+q013~Could you (   ) me a favor and carry this box?|do|make|take|give to|do ~ a favor=〜の頼みを聞く。
+q014~She takes (   ) her grandmother; they have the same smile.|after|over|off|on|take after ~=〜に似ている。take over=引き継ぐ。
+q015~The game was called (   ) because of heavy rain.|off|up|for|out to|call off=中止する。
+q016~It is difficult to keep up (   ) the latest technology.|with|to|at|from|keep up with ~=〜に遅れずについていく。
+q017~He could not make (   ) what the sign said because it was too dark.|out|up|for|over|make out=見分ける、判読する。make up=作り上げる、仲直りする。
+#文法
+q018~If I (   ) enough money, I would buy a new car.|had|have|will have|had had|仮定法過去。現在の事実と異なる仮定。
+q019~If she had left earlier, she (   ) the train.|would have caught|will catch|would catch|caught|仮定法過去完了。過去の事実と異なる仮定。
+q020~This is the village (   ) my father was born.|where|which|what|whose|関係副詞。後ろに完全な文が続く。in which でも同じ。
+q021~(   ) tired after work, he went to bed early.|Feeling|Felt|Feel|To feel him|分詞構文。Because he felt tired と同じ。
+q022~By the time we arrived at the theater, the movie (   ).|had already started|has already started|already starts|will start|過去のある時点より前に終わったことは、過去完了。
+q023~I had my bicycle (   ) yesterday.|repaired|repair|repairing|to repair|have+物+過去分詞=〜してもらう。
+q024~The harder you study, (   ) your English will become.|the better|better|the best|as good|the+比較級, the+比較級=〜すればするほど…。
+q025~He speaks as (   ) he knew everything about the matter.|if|for|to|like that|as if ~=まるで〜のように。後ろは仮定法。
+q026~Hardly (   ) the house when it started to rain.|had I left|I had left|I left|did I left|否定の語が文頭に出ると、倒置になる。
+#読解・英作文・会話
+q027~"However" is used in a passage mainly to show (   ).|contrast|an example|a result|a time order|逆接の語。例はFor example、結果はAs a result。
+q028~In an opinion essay, which phrase is best to begin your conclusion?|For these reasons,|For example,|First of all,|On the other hand,|結論を述べる前の表現。In conclusion も使える。
+q029~A: Would you mind opening the window?  B: (   ) It is hot in here.|Not at all.|Yes, I would mind it, sure.|You are welcome.|No, thank you.|「いやですか」と聞かれているので、「いいですよ」は否定の形で答える。
+q030~What should you do when writing a summary for the EIKEN Grade 2 test?|Put the main points into your own words|Copy every sentence|Add your own opinion|Write only the title|要約では、自分の意見を入れず、要点を短く言い換える。2024年度から出題された形式。
+q031~A: Do you happen to know where the station is?  B: (   )|I'm afraid I'm new here myself.|I will be fine.|It takes two of them.|Yes, it happened yesterday.|「あいにく、私もこの辺りは初めてで」。happen to know=たまたま知っている。
