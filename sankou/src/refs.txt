@@ -139,10 +139,11 @@ keiryoippan
 freon
 @東京商工会議所|公式 https://kentei.tokyo-cci.or.jp/news/
 eco|教材 https://kentei.tokyo-cci.or.jp/eco/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/eco/support/challenge/example.html
-bijihou2|教材 https://kentei.tokyo-cci.or.jp/houmu/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/houmu/support/challenge/example_01.html
-bijihou3|教材 https://kentei.tokyo-cci.or.jp/houmu/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/houmu/support/challenge/example_01.html
+bijihou2|教材 https://kentei.tokyo-cci.or.jp/houmu/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/houmu/support/challenge/example_02.html
+bijihou3|教材 https://kentei.tokyo-cci.or.jp/houmu/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/houmu/support/challenge/example_03.html
 fukuju2|教材 https://kentei.tokyo-cci.or.jp/fukushi/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/fukushi/support/challenge/example_02.html
 >会計・金融・経営
+ビジネス実務法務検定1級|教材 https://kentei.tokyo-cci.or.jp/houmu/support/official-text.html|例題 https://kentei.tokyo-cci.or.jp/houmu/support/challenge/example_01.html
 ビジネスマネジャー検定|案内 https://kentei.tokyo-cci.or.jp/bijimane/pdf/bijimane-gaiyou.pdf
 カラーコーディネーター検定|教材 https://kentei.tokyo-cci.or.jp/color/support/official-text.html
 >設備・エネルギー・環境
@@ -169,7 +170,7 @@ kenchikushi1|過去問 https://www.jaeic.or.jp/shiken/1k/1k-mondai.html
 kenchikushi2|過去問 https://www.jaeic.or.jp/shiken/2k/2k-mondai.html
 mokuzo|過去問 https://www.jaeic.or.jp/shiken/mk/mk-mondai.html
 setsubishi|過去問 https://www.jaeic.or.jp/shiken/bmee/bmee-mondai.html
-@日本建設機械施工協会|公式 https://jcmanet.or.jp/kenteishiken/
+@日本建設機械施工協会|公式 https://jcmanet-shiken.jp/|過去問 https://jcmanet-shiken.jp/kako-shiken-mondai/
 kenki1
 kenki2
 @日本道路建設業協会|公式 https://www.dohkenkyo.or.jp/shikakushiken/pavement/|過去問 https://www.dohkenkyo.or.jp/shikakushiken/pavement/shikakusyutoku/kakomondai/
@@ -177,8 +178,8 @@ hosou2
 >建設・測量
 1級舗装施工管理技術者
 @日本コンクリート工学会|公式 https://www.jci-net.or.jp/j/exam/certification.html
-concrete|案内 https://www.jci-net.or.jp/j/exam/gishi/test/index.html
-concshunin|案内 https://www.jci-net.or.jp/j/exam/gishi/test/index.html
+concrete|案内 https://www.jci-net.or.jp/j/exam/gishi/pdf/gishi_2026_20260605.pdf
+concshunin|案内 https://www.jci-net.or.jp/j/exam/gishi/pdf/gishi_2026_20260605.pdf
 concshindan|案内 https://www.jci-net.or.jp/j/exam/shindan/index.html
 @国土地理院|公式 https://www.gsi.go.jp/LAW/SHIKEN/SHIKEN-top.htm|過去問 https://www.gsi.go.jp/LAW/SHIKEN/past.html
 sokuryoho
@@ -236,7 +237,7 @@ yukajo
 fork|教材 https://shop.jisha.or.jp/products/23177
 @登録教習機関（作業主任者の技能講習）|案内 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/index.html
 sanketsu|教材 https://shop.jisha.or.jp/products/23423
-yuki|教材 https://shop.jisha.or.jp/products/23274
+yuki|教材 https://shop.jisha.or.jp/products/23442
 tokka|教材 https://shop.jisha.or.jp/products/23441
 >安全衛生
 木材加工用機械作業主任者;プレス機械作業主任者;乾燥設備作業主任者;コンクリート破砕器作業主任者;地山の掘削及び土止め支保工作業主任者;ずい道等の掘削等作業主任者;ずい道等の覆工作業主任者;採石のための掘削作業主任者;はい作業主任者;船内荷役作業主任者;型わく支保工の組立て等作業主任者;建築物等の鉄骨の組立て等作業主任者;鋼橋架設等作業主任者;木造建築物の組立て等作業主任者;コンクリート造の工作物の解体等作業主任者;コンクリート橋架設等作業主任者;化学設備関係第一種圧力容器取扱作業主任者;普通第一種圧力容器取扱作業主任者;鉛作業主任者;金属アーク溶接等作業主任者;ガス溶接技能講習;ショベルローダー等運転技能講習;車両系建設機械（基礎工事用）運転技能講習;車両系建設機械（解体用）運転技能講習;不整地運搬車運転技能講習;ボイラー取扱技能講習
@@ -244,7 +245,7 @@ tokka|教材 https://shop.jisha.or.jp/products/23441
 dokugeki
 @不動産適正取引推進機構|公式 https://www.retio.or.jp/|過去問 https://www.retio.or.jp/exam/past_ques_ans/other/
 takken
-@マンション管理センター|公式 https://www.mankan.or.jp/|案内 https://www.mankan.or.jp/about/download.html
+@マンション管理センター|公式 https://www.mankan.org/|過去問 https://www.mankan.or.jp/about/download.html
 mankan
 @マンション管理業協会|公式 https://www.kanrikyo.or.jp/kanri/siken.html|過去問 https://www.kanrikyo.or.jp/kanri/mondaiseikai/index.html
 kangyo
@@ -259,16 +260,16 @@ kanteishi
 競売不動産取扱主任者
 @行政書士試験研究センター|公式 https://gyosei-shiken.or.jp/|過去問 https://gyosei-shiken.or.jp/doc/exam/index.html
 gyosei
-@全国社会保険労務士会連合会 試験センター|公式 https://www.sharosi-siken.or.jp/
+@全国社会保険労務士会連合会 試験センター|公式 https://www.sharosi-siken.or.jp/|過去問（令和8年度択一式） https://www.sharosi-siken.or.jp/wp-content/uploads/2026/08/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E6%8A%9E%E4%B8%80%E5%BC%8F.pdf|合格発表 https://www.sharosi-siken.or.jp/results/
 sharoshi
 @法務省
 shoshi|過去問 https://www.moj.go.jp/MINJI/minji05_00715.html|案内 https://www.moj.go.jp/list_test.html
-chosashi|正解（令和7年度） https://www.moj.go.jp/MINJI/minji05_00734.html|過去問（令和5年度） https://www.moj.go.jp/MINJI/minji05_00568.html|案内 https://www.moj.go.jp/list_test.html
+chosashi|正解（令和7年度） https://www.moj.go.jp/MINJI/minji05_00734.html|過去問（令和7年度） https://www.moj.go.jp/MINJI/minji05_00732.html|案内 https://www.moj.go.jp/list_test.html
 >法律・労務
 司法試験予備試験|過去問 https://www.moj.go.jp/jinji/shihoushiken/jinji07_00317.html
-@特許庁|過去問 https://www.jpo.go.jp/news/benrishi/shiken-mondai/2026tanto.html
+@特許庁|過去問 https://www.jpo.go.jp/news/benrishi/shiken-mondai/2026index.html
 benrishi
-@税関|過去問 https://www.customs.go.jp/tsukanshi/59_shiken/59shikenkaito.html
+@税関|過去問 https://www.customs.go.jp/tsukanshi/60_shiken/60shikenkaito.html
 tsukan
 @国土交通省（海事代理士）|公式 https://www.mlit.go.jp/about/file000049.html|過去問 https://www.mlit.go.jp/about/content/001974840.pdf
 kaijidairi
@@ -281,7 +282,7 @@ kashikin
 @全日本情報学習振興協会|公式 https://www.joho-gakushu.or.jp/
 kojin|例題 https://www.joho-gakushu.or.jp/piip/sample.php|教材 https://www.joho-gakushu.or.jp/piip/book.php
 個人情報保護実務検定|例題 https://www.joho-gakushu.or.jp/pipl/sample.php
-マイナンバー実務検定|例題 https://www.my-number.or.jp/sample.php
+マイナンバー実務検定|例題 https://www.joho-gakushu.or.jp/nns/sample.php
 労働法務士|例題 https://www.work.or.jp/llc/reference.php
 民法法務士
 >教養
@@ -289,11 +290,11 @@ kojin|例題 https://www.joho-gakushu.or.jp/piip/sample.php|教材 https://www.j
 >IT・データ
 パソコン技能検定
 >法律・労務
-会社法法務士|例題 https://www.company.or.jp/questions.php
-ハラスメントアドバイザー|例題 https://www.harassment.or.jp/advisor/questions.php
+会社法法務士|例題 https://www.joho-gakushu.or.jp/cac/questions.php
+ハラスメントアドバイザー|例題 https://www.joho-gakushu.or.jp/nsp/questions.php
 企業危機・コンプライアンス管理士|例題 https://www.crisis-manage.com/questions.php
 ワークライフ・コーディネーター|例題 https://www.work.or.jp/life-coordinator/questions.php
-女性活躍検定|例題 https://www.work.or.jp/dsm/questions.php
+女性活躍検定|例題 https://www.joho-gakushu.or.jp/dsm/questions.php
 >IT・データ
 情報・サイバーセキュリティ管理士|例題 https://www.joho-gakushu.or.jp/isme/questions.php
 DXパスポート|例題 https://www.joho-gakushu.or.jp/dx/dx-passport/sample.php
@@ -310,12 +311,15 @@ nenkin3
 kyuyo2
 @日本商工会議所|公式 https://www.kentei.ne.jp/|例題 https://www.kentei.ne.jp/sample_list
 boki1|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
-boki2|案内 https://www.kentei.ne.jp/bookkeeping/exam-list|例題 https://www.kentei.ne.jp/bookkeeping/ca/sample
-boki3|案内 https://www.kentei.ne.jp/bookkeeping/exam-list|例題 https://www.kentei.ne.jp/bookkeeping/ca/sample
+boki2|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
+boki3|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
 hanbai2
 hanbai3|教材 https://www.kentei.ne.jp/retailsales/class3/books
 >会計・金融・経営
-日商簿記 初級;原価計算初級;販売士1級
+日商簿記 初級;販売士1級;DCプランナー;電子会計実務検定
+原価計算初級|例題 https://www.kentei.ne.jp/bookkeeping/ca/sample
+>語学
+日商ビジネス英語検定
 >IT・データ
 日商プログラミング検定|例題 https://www.kentei.ne.jp/pg/sample
 >会計・金融・経営
@@ -476,7 +480,7 @@ eiyo|公式 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000089299.html|過
 助産師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/josanpu/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-03_04_05.html
 医師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/ishi/|過去問（第117回） https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp230502-01.html
 歯科医師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaishi/|過去問 https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-02.html
-薬剤師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/yakuzaishi/
+薬剤師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/yakuzaishi/|過去問（第110回） https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000198928.html
 診療放射線技師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shinryouhoushasengishi/|過去問（第77回） https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp250428-06.html
 臨床検査技師|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rinshoukensagishi/
 理学療法士|公式 https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rigakuryouhoushi/
@@ -558,9 +562,9 @@ shikisai2|例題 https://www.aft.or.jp/pages/feature/exam2
 shikisai3|例題 https://www.aft.or.jp/pages/feature/exam3
 色彩検定1級|例題 https://www.aft.or.jp/pages/feature/exam1-first
 @実務技能検定協会|公式 https://jitsumu-kentei.jp/kentei-info/top
-hisho2|例題 https://jitsumu-kentei.jp/HS/example/contents
+hisho2|例題 https://jitsumu-kentei.jp/HS/anc/example
 >会計・金融・経営
-秘書検定（3級・準1級・1級）|例題 https://jitsumu-kentei.jp/HS/example/contents
+秘書検定（3級・準1級・1級）|例題 https://jitsumu-kentei.jp/HS/anc/example
 ビジネス文書検定;サービス接遇検定;ビジネス実務マナー検定
 >運輸・乗りもの
 @運行管理者試験センター|過去問 https://www.unkan.or.jp/after/answer/
