@@ -8,6 +8,7 @@
 - `kisho/` 気象予報士
 - `ryoko/` 旅行業務取扱管理者（国内・総合）
 - `chiri/` 観光地理ワーク
+- `cruise/` クルーズ・コンサルタント（元データは `cruise/src/`、`python3 cruise/src/build.py` で作り直す）
 - `sekaken/` 世界遺産検定2級
 - `keiri1/` 建設業経理士1級（財務諸表・財務分析・原価計算）
 - `shiwake/` 建設業経理士（仕訳ドリル）の写し
