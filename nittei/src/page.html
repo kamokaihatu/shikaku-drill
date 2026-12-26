@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日申し込める試験</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--on:#10201d}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.6;padding:24px 16px 40px;overflow-wrap:anywhere}
+a{color:var(--acc)}
+h1{font-size:22px;margin:8px 0}
+h2{font-size:18px;margin:32px 0 8px}
+.back{display:inline-flex;align-items:center;min-height:44px}
+.note{font-size:14px;color:var(--sub);margin:8px 0}
+ul{list-style:none;margin:0;padding:0}
+.find{position:sticky;top:0;z-index:1;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.find input,.find select{width:100%;min-width:0;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:0 10px}
+.find label{min-width:0}
+.find .ck{grid-column:1/-1;display:flex;align-items:center;gap:8px;min-height:44px}
+.ck input{width:20px;height:20px;min-height:0;accent-color:var(--acc)}
+#cnt{margin-left:auto;font-size:14px;color:var(--sub)}
+section li{padding:12px 16px 6px}
+section li+li{border-top:1px solid var(--line)}
+section li b{display:block}
+section li small{display:block;font-size:13px;color:var(--sub)}
+section li .nt{margin:4px 0 0;font-size:14px}
+.ln{display:flex;flex-wrap:wrap;column-gap:16px}
+.ln a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+.ln .drill{min-height:32px;margin:6px 0;padding:0 12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+section>ul{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.drill{background:var(--acc);color:var(--on)!important;text-decoration:none;border-radius:8px}
+.day{font-size:18px;font-weight:700}
+.day small{display:inline!important;font-size:14px;font-weight:400;margin-left:8px}
+.lim{margin:0;font-size:14px}
+.soon{font-weight:700;color:var(--warn)}
+.more{width:100%;min-height:44px;margin-top:8px;font:inherit;color:var(--acc);background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+:root{--warn:#b42318}
+@media (prefers-color-scheme:dark){:root{--warn:#ff9c8f}}
+</style>
+</head>
+<body>
+<a class="back" href="../">ドリルの一覧へ戻る</a>
+<h1>今日申し込める試験</h1>
+<p><span id="today"></span>に申し込める試験を、試験日が近い順に並べています。</p>
+<p class="note" id="chk"></p>
+<div class="find" role="search">
+<label><span class="vh">分野</span><select id="f"><option value="">すべての分野</option>{{OPTS}}</select></label>
+<label><span class="vh">消防の試験の都道府県</span><select id="p"><option value="">消防の都道府県</option>{{PREFS}}</select></label>
+<label class="ck"><input id="r" type="checkbox">レア検定を除く<span id="cnt" role="status"></span></label>
+</div>
+<section><h2>今日申し込める</h2><ul id="now"></ul><p class="note" id="now0" hidden>この条件で今日申し込める試験は、載せている中にはありません。</p></section>
+<section><h2>これから申込が始まる</h2><p class="note">申込が始まる日が近い順です。</p><ul id="next"></ul><button class="more" id="more" type="button">残りも表示</button><p class="note" id="next0" hidden>この条件に合う試験はありません。</p></section>
+<section><h2>いつでも申し込める</h2><p class="note">決まった申込期間がなく、会場やセンターの日程から日を選ぶ試験です。</p><ul id="any"></ul><p class="note" id="any0" hidden>この条件に合う試験はありません。</p></section>
+<noscript><p>このページを使うには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
+<script>
+(function(){
+  var D={{DATA}};
+  var $=function(i){return document.getElementById(i)},MAX=15,open=false;
+  // 日付は日本時間で数える
+  var T=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+  function at(s){return new Date(s+'T00:00:00Z')}
+  function gap(a,b){return Math.round((at(b)-at(a))/864e5)}
+  function md(s){var d=at(s);return (d.getUTCMonth()+1)+'月'+d.getUTCDate()+'日（'+'日月火水木金土'[d.getUTCDay()]+'）'}
+  function ymd(s){return (s.slice(0,4)===T.slice(0,4)?'':s.slice(0,4)+'年')+md(s)}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function link(h,x,c,n){var a=el('a',c,x);a.href=h;if(!c){a.target='_blank';a.rel='noopener'}a.appendChild(el('span','vh','（'+n+'）'));return a}
+  function links(r){
+    var b=el('div','ln');
+    r.d.forEach(function(x){b.appendChild(link('../'+x[0]+'/',r.d.length>1?'ドリル '+x[1].replace(/^危険物取扱者 /,''):'ドリル','drill',x[1]))});
+    b.appendChild(link(r.u,'公式の日程',null,r.n));return b;
+  }
+  function when(r){
+    var p=el('div','day'),s=r.s<T?T:r.s,run=r.s<=T&&r.e>r.s;
+    p.textContent=run?ymd(r.e)+'まで':r.e>r.s?ymd(r.s)+'から'+md(r.e):ymd(r.s);
+    p.appendChild(el('small','',run?'受験期間中':'あと'+gap(T,s)+'日'));return p;
+  }
+  function card(r,now,more){
+    var li=el('li');li.appendChild(when(r));
+    li.appendChild(el('b','',r.n+(r.g?' '+r.g:'')));
+    if(r.p)li.appendChild(el('small','',r.p+(more?'。ほかの日程が'+more+'件あります。上で都道府県を選ぶと、その分だけ出ます。':'')));
+    var l=el('p','lim'),n=gap(T,r.c);
+    if(now){
+      l.textContent='申込は'+ymd(r.c)+'まで ';
+      l.appendChild(el('span',n<=7?'soon':'',n?'あと'+n+'日':'今日が締切'));
+    }else l.textContent='申込は'+ymd(r.o)+'から'+md(r.c)+'まで';
+    li.appendChild(l);
+    if(r.t)li.appendChild(el('p','nt',r.t));
+    li.appendChild(links(r));return li;
+  }
+  function key(r){return r.s<T?T:r.s}
+  function cmp(a,b){return a<b?-1:a>b?1:0}
+  function put(id,items){var u=$(id);u.textContent='';items.forEach(function(x){u.appendChild(x)});u.hidden=!items.length;$(id+'0').hidden=!!items.length}
+  // 都道府県を選んでいないとき、消防の試験は同じ名前を1件にまとめる
+  function fold(list){
+    if($('p').value)return list.map(function(r){return [r,0]});
+    var seen={},out=[];
+    list.forEach(function(r){
+      if(!r.p)return out.push([r,0]);
+      if(seen[r.n])seen[r.n][1]++;else out.push(seen[r.n]=[r,0]);
+    });
+    return out;
+  }
+  function run(){
+    var f=$('f').value,p=$('p').value,r=$('r').checked;
+    function ok(x){return (!f||x.f===f)&&!(r&&x.f==='レア検定')&&(!p||!x.p||x.p===p)}
+    var live=D.rows.filter(function(x){return ok(x)&&x.c>=T});
+    var now=fold(live.filter(function(x){return x.o<=T}).sort(function(a,b){return cmp(key(a),key(b))||cmp(a.c,b.c)}));
+    var next=fold(live.filter(function(x){return x.o>T}).sort(function(a,b){return cmp(a.o,b.o)||cmp(a.s,b.s)}));
+    var any=D.always.filter(function(x){return ok(x)&&(!x.c||x.c>=T)});
+    put('now',now.map(function(x){return card(x[0],true,x[1])}));
+    put('next',(open?next:next.slice(0,MAX)).map(function(x){return card(x[0],false,x[1])}));
+    $('more').hidden=open||next.length<=MAX;$('more').textContent='残りの'+(next.length-MAX)+'件も表示';
+    put('any',any.map(function(x){
+      var li=el('li');li.appendChild(el('b','',x.n));
+      if(x.o>T)li.appendChild(el('p','lim soon','申込の再開は'+ymd(x.o)+'の予定です'));
+      if(x.c)li.appendChild(el('p','lim','申込は'+ymd(x.c)+'まで'));
+      if(x.t)li.appendChild(el('p','nt',x.t));
+      li.appendChild(links(x));return li;
+    }));
+    $('cnt').textContent='今日申し込める '+now.length+'件';
+  }
+  $('today').textContent=T.slice(0,4)+'年'+md(T);
+  $('chk').textContent=D.checked.slice(0,4)+'年'+md(D.checked).replace(/（.*/,'')+'に公式の案内で確かめた日程だけを載せています。すべての試験ではありません。申し込む前に公式サイトで確かめてください。'
+    +(gap(D.checked,T)>60?'確かめてから'+gap(D.checked,T)+'日たっているので、新しい日程が抜けているかもしれません。':'');
+  ['f','p','r'].forEach(function(i){$(i).addEventListener('change',function(){open=false;run()})});
+  $('more').addEventListener('click',function(){var n=$('next').children.length;open=true;run();var a=$('next').children[n];if(a){a.tabIndex=-1;a.focus()}});
+  run();
+})();
+</script>
+</body>
+</html>
