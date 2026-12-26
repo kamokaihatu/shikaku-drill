@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>公害防止管理者（騒音・振動） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>公害防止管理者（騒音・振動） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="kougaisouon-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","公害総論","環境基本法で定める典型7公害に含まれるものは",["悪臭","日照の不足","光害","電波の障害"],"大気汚染、水質汚濁、土壌汚染、騒音、振動、地盤沈下、悪臭。"],
+["q002","公害総論","公害防止組織整備法で、騒音の公害防止管理者が要る施設は",["能力が980kN以上の機械プレスなど","事務用のコピー機","家庭用のエアコン","定格出力が1kW以上のすべての送風機など"],"指定地域内の、鍛造機（落下部分の重量が1トン以上のハンマー）も対象。"],
+["q003","騒音の基礎","人間が聞くことのできる音の周波数は、およそ",["20Hz〜20kHz","1Hz〜1kHz","200Hz〜200kHz","2kHz〜200kHz"],"4kHz付近の感度が高い。"],
+["q004","騒音の基礎","空気中の音速は、15℃でおよそ",["340m/s","1,500m/s","300m/s","5,000m/s"],"331.5+0.6t[m/s]。温度が上がると速くなる。"],
+["q005","騒音の基礎","周波数340Hzの音の、空気中の波長は、およそ",["1m","0.34m","3.4m","10m"],"波長=音速÷周波数。"],
+["q006","騒音の基礎","音圧レベルの基準となる音圧は",["20μPa","20mPa","1Pa","2μPa"],"1kHzの最小可聴値に近い。"],
+["q007","騒音の基礎","音圧が10倍になると、音圧レベルは",["20dB増える","10dB増える","6dB増える","100dB増える"],"20log₁₀(10)。音の強さが10倍なら10dB。"],
+["q008","騒音の基礎","80dBの騒音源を2台、同時に動かしたときの騒音レベルは",["83dB","160dB","86dB","80dB"],"同じレベルが2つで、3dB増える。"],
+["q009","騒音の基礎","80dBと70dBの音を合わせると、およそ",["80.4dB","83dB","85dB","150dB"],"差が10dB以上あると、大きいほうにほとんど近い。"],
+["q010","騒音の基礎","点音源からの距離が2倍になると、音圧レベルは",["6dB下がる","3dB下がる","10dB下がる","変わらない"],"線音源では3dB下がる。"],
+["q011","騒音の基礎","騒音レベルの測定に使う、耳の感度に合わせた周波数の補正は",["A特性","C特性","Z特性","B特性だけ"],"低い音を小さく評価する。"],
+["q012","騒音の基礎","等価騒音レベル（LAeq）の説明は",["変動する騒音を、エネルギーの平均で表した値","最大の値","最小の値","変動する騒音の、最大値と最小値を単純に平均した値"],"環境基準の評価に使われる。"],
+["q013","騒音の基礎","時間率騒音レベルLA5の説明は",["そのレベルを超える時間が、全体の5%となる値","平均から5dB引いた値","そのレベルを超える時間が、全体の95%となる値","5回の測定の平均"],"騒音規制法の工場騒音で、不規則に変わるときは90%レンジの上端の値を使う。"],
+["q014","騒音の基礎","対象の騒音が85dB、暗騒音が78dBのとき、測定値の補正の考え方は",["差が10dB未満のときは、暗騒音の影響を補正する","補正はいらない","常に3dBを足す","差が3dB以上あれば、暗騒音の影響は無視できる"],"差が10dB以上なら無視できる。"],
+["q015","騒音の防止","壁の遮音で、単位面積の質量が2倍になると、質量則による透過損失は、およそ",["6dB増える","3dB増える","20dB増える","変わらない"],"周波数が2倍でも約6dB増える。"],
+["q016","騒音の防止","単層の壁で、ある周波数で透過損失が質量則より下がる現象は",["コインシデンス効果","ドップラー効果","マスキング効果","カルマン渦"],"曲げの波と、入射する音の波が一致するとき起きる。"],
+["q017","騒音の防止","グラスウールなどの多孔質材料が、よく吸収する音は",["中・高音域","低音域だけ","超音波だけ","どの音も吸収しない"],"背後の空気層を厚くすると、低い音も吸収しやすい。"],
+["q018","騒音の防止","穴あき板などの共鳴器型の吸音の特徴は",["共鳴する周波数の付近で、よく吸音する","全部の周波数で同じ","高音だけを反射する","低い音から高い音まで、同じようによく吸音する"],"ヘルムホルツの共鳴の原理。"],
+["q019","騒音の防止","防音塀の効果が大きいのは",["音源か受音点に近く、高い塀のとき","中間に低い塀を置くとき","低い音のとき","すき間があるとき"],"高い音ほど、回折による減音が大きい。"],
+["q020","騒音の防止","送風機の騒音のうち、羽根の枚数と回転数で決まる周波数の音は",["回転音","渦流音","軸受音だけ","暗騒音"],"基本の周波数は、枚数×毎秒の回転数。"],
+["q021","騒音の防止","膨張形の消音器の原理は",["管の断面の変化で音を反射させる","布に音を吸わせる","電気で打ち消す","水で冷やす"],"吸音ダクト形は、内側に吸音材を貼る。"],
+["q022","振動","公害振動の測定で主に使う方向の補正は",["鉛直特性","水平特性","平坦特性だけ","A特性"],"規制の基準は、鉛直方向の振動レベルで表す。"],
+["q023","振動","振動加速度レベルの基準の加速度は",["10⁻⁵m/s²","10⁻²m/s²","1m/s²","20μm/s²"],"計量法による値。"],
+["q024","振動","振動の規制の対象となる周波数の範囲は、およそ",["1〜80Hz","20〜20,000Hz","100〜1,000Hz","0.01〜0.1Hz"],"鉛直方向では、4〜8Hzで人が最も感じやすい。"],
+["q025","振動","防振支持で、振動の伝達率が1より小さくなるのは、加振の振動数が固有振動数の",["√2倍を超えるとき","1倍のとき","1/2倍のとき","常に"],"固有振動数を、加振の振動数の1/3以下にするのが望ましい。"],
+["q026","振動","防振ゴムの特徴は、金属のばねと比べて",["内部の減衰が大きい","減衰が全くない","低い固有振動数にしやすい","油や熱に強い"],"空気ばねは、最も低い固有振動数が得られる。"],
+["q027","振動","機械の質量をm、ばねの定数をkとすると、固有振動数の式は",["(1/2π)√(k/m)","(1/2π)√(m/k)","2πkm","k/m"],"ばねが柔らかく、質量が大きいほど、固有振動数は低い。"],
+["q028","振動","機械の下に重いコンクリートの基礎を付ける効果は",["振幅を小さくする","騒音を大きくする","固有振動数を必ず上げる","電気を節約する"],"質量を増やして、振動の振幅を抑える。"],
+["q029","振動","地盤を伝わる振動で、距離減衰が小さく、公害で主に問題となる波は",["レイリー波（表面波）","P波","S波","縦波（疎密波、P波）"],"実体波は、距離とともに大きく減衰する。"],
+["q030","振動","振動規制法で、特定建設作業に当たるものは",["くい打機を使う作業","塗装の作業","電線の配線の作業","清掃の作業"],"規制基準は、敷地の境界線で75dB。騒音規制法では85dB。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【公害防止管理者（騒音・振動）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

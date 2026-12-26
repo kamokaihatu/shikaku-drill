@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QC検定3級 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>QC検定3級 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="qc3-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","品質管理の考え方","QC的な考え方で、「次の工程の人を顧客と考える」ことを",["後工程はお客様","三現主義","源流管理","重点指向"],"自分の工程の仕事の質を高める。"],
+["q002","品質管理の考え方","「現場、現物、現実」を重んじる考え方は",["三現主義","5S","PDCA","VE"],"これに原理、原則を加えたものは「5ゲン主義」。"],
+["q003","品質管理の考え方","管理のサイクルPDCAの「C」は",["Check（確認）","Control（制御）","Change（変化）","Cost（費用）"],"Plan、Do、Check、Act。"],
+["q004","品質管理の考え方","標準化された仕事を維持するサイクルは",["SDCA","PDPC","QCDS","DMAIC"],"Standardize、Do、Check、Act。"],
+["q005","品質管理の考え方","魅力的品質の説明で正しいものは",["あれば満足を与え、なくても仕方ないと受け取られる","あって当たり前で、ないと不満になる","あればあるほど満足し、ないと不満になる","あってもなくても関係ない"],"順に、魅力的、当たり前、一元的、無関心品質（狩野モデル）。"],
+["q006","品質管理の考え方","製品の設計で決めた、ねらいの品質は",["設計品質","適合品質","使用品質","当たり前品質"],"適合品質（できばえの品質）は、設計どおりにできているか。"],
+["q007","品質管理の考え方","QCDの「D」は",["納期・量","設計","データ","需要"],"Quality、Cost、Delivery。"],
+["q008","品質管理の考え方","問題解決型のQCストーリーで、「テーマの選定」の次に行うのは",["現状の把握と目標の設定","対策の立案","効果の確認","標準化"],"その後、要因の解析、対策、効果の確認、標準化と管理の定着と進む。"],
+["q009","品質管理の考え方","未然防止と再発防止の違いで、正しいものは",["未然防止は、起こりそうな問題を事前に防ぐ","未然防止は、起きた後に行う","再発防止は、起きる前に行う","同じ意味"],"再発防止は、発生した問題の原因を取り除く。"],
+["q010","品質管理の考え方","方針管理の説明で正しいものは",["経営の方針を、各部門の目標と方策に展開し、達成を図る","毎日の仕事を維持するだけ","方針を秘密にする","日常の仕事の手順を守り、現在の水準を維持し続ける活動"],"日常管理は、日々の業務の維持と向上。"],
+["q011","データと統計","データ3、5、7、9、11の中央値は",["7","5","35","8"],"平均も7。"],
+["q012","データと統計","データ2、4、6の平方和Sは",["8","4","2","12"],"平均4。(−2)²+0+2²=8。"],
+["q013","データと統計","上の3つのデータ（2、4、6）の不偏分散は",["4","8","2.67","2"],"8÷(3−1)。"],
+["q014","データと統計","標準偏差10、平均50の変動係数は",["20%","5%","10%","500%"],"10÷50。"],
+["q015","データと統計","範囲Rとは",["最大値と最小値の差","平均と中央値の差","標準偏差の2倍","データの数"],"サンプルの大きさが小さいとき、ばらつきの目安に使う。"],
+["q016","データと統計","計数値のデータに当たるものは",["不適合品の個数","長さ","重さ","温度"],"長さや重さは計量値。"],
+["q017","データと統計","正規分布N(50、2²)で、54を超える確率は、およそ",["2.3%","15.9%","0.13%","5%"],"(54−50)/2=2。P(Z≥2)=0.0228。"],
+["q018","データと統計","母集団から、ある規則によらず、どれも同じ確率で抜き取ることを",["ランダムサンプリング","有意サンプリング","全数検査","層別"],"層別サンプリング、集落サンプリングなどの方法もある。"],
+["q019","QC七つ道具・新QC七つ道具","ヒストグラムで、山が2つある形（二山形）の、考えられる原因は",["平均の違う2つの分布が混ざっている","ばらつきが小さい","規格を外れたものを、全数の検査で取り除いた","データが1つだけ"],"層別して調べ直す。"],
+["q020","QC七つ道具・新QC七つ道具","ヒストグラムで、規格の下限の外を取り除いたときに現れる形は",["絶壁形","歯抜け形","離れ小島形","一般形"],"歯抜け形は、区間の幅が測定の単位の整数倍でないときなど。"],
+["q021","QC七つ道具・新QC七つ道具","パレート図で分かることは",["重点的に取り組むべき項目","時間の変化","2つのデータの関係","工程の安定"],"件数や金額の大きい順に並べる。"],
+["q022","QC七つ道具・新QC七つ道具","散布図で、xが増えるとyも増える傾向は",["正の相関","負の相関","無相関","因果の証明"],"相関があっても、因果関係があるとは限らない。"],
+["q023","QC七つ道具・新QC七つ道具","データを、機械や作業者、時間などで分けて考えることを",["層別","管理","標準化","検定"],"違いの原因を見つける。"],
+["q024","QC七つ道具・新QC七つ道具","連関図法の説明で正しいものは",["原因と結果、目的と手段の、絡み合った関係を矢印で示す","言葉のデータを、似たものでまとめる","目的を達成する手段を枝分かれさせる","日程を矢線で表す"],"順に、連関図、親和図、系統図、アロー・ダイアグラム。"],
+["q025","QC七つ道具・新QC七つ道具","行と列に要素を置き、交点で関係の強さを表す方法は",["マトリックス図法","PDPC法","親和図法","アロー・ダイアグラム法"],"多くの要素の対応関係を整理する。"],
+["q026","QC七つ道具・新QC七つ道具","思いがけない事態を予測し、対処の手順を考えておく方法は",["PDPC法","系統図法","マトリックス・データ解析法","連関図法"],"過程決定計画図。"],
+["q027","管理図・工程能力","X̄−R管理図で、工程の平均の変化を見るのは",["X̄管理図","R管理図","p管理図","c管理図"],"R管理図は、群の中のばらつきの変化を見る。"],
+["q028","管理図・工程能力","不適合品率を管理する管理図は",["p管理図","X̄管理図","R管理図","u管理図"],"サンプルの大きさが一定でなくても使える。npは不適合品数、uは単位当たりの不適合数。"],
+["q029","管理図・工程能力","管理図で、異常と判断するものは",["点が管理限界の外に出た","点が中心線の上下にばらついた","点が限界の中で、くせがない","点が中心線に近い点と遠い点に散る"],"連続して中心線の片側に並ぶ「連」なども、くせとして調べる。"],
+["q030","管理図・工程能力","規格の上限が60、下限が40、標準偏差が2.5のとき、工程能力指数Cpは",["1.33","0.67","2.67","1.00"],"(60−40)/(6×2.5)。"],
+["q031","管理図・工程能力","Cpが1.33以上1.67未満のとき、工程能力の判断は",["十分である","不足している","非常に不足している","過剰すぎて測れない"],"1.00以上1.33未満は、十分とはいえないが、まずまず。"],
+["q032","管理図・工程能力","平均56、規格40〜60、標準偏差2.5のとき、かたよりを考えたCpkは",["0.53","1.33","2.13","1.00"],"(60−56)/(3×2.5)=0.53。"],
+["q033","検査・標準化","破壊検査になる項目に、適さない検査の方式は",["全数検査","抜取検査","無試験検査","間接検査"],"製品が残らなくなる。"],
+["q034","検査・標準化","社内標準化の目的に当たらないものは",["個人のやり方を自由に変えること","品質の安定","作業の手順を統一し、誰でも同じようにできること","互換性の確保"],"決めた標準は守り、必要に応じて見直す。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【QC検定3級ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

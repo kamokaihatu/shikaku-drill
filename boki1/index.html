@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>日商簿記1級 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>日商簿記1級 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。2027年4月から、日商簿記の出題区分が変わります。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="boki1-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","商業簿記・会計学","収益認識に関する会計基準の5つのステップの、最初は",["契約の識別","履行義務の識別","取引価格の算定","収益の認識"],"契約、履行義務、取引価格の算定、配分、収益の認識の順。"],
+["q002","商業簿記・会計学","商品と2年間の保守を、合わせて120万円で契約した。独立販売価格が商品100万円、保守50万円のとき、商品への配分額は",["80万円","100万円","70万円","60万円"],"120×100/150。"],
+["q003","商業簿記・会計学","割賦販売で、代金に重要な金融要素が含まれるとき、利息の分は",["収益（売上）と分けて認識する","売上に含める","費用にする","受取手形と相殺して処理する"],"現金の販売価格で売上を計上する。"],
+["q004","商業簿記・会計学","その他有価証券の時価の評価差額は、税効果を考えて、原則どこに計上するか（全部純資産直入法）",["純資産の部","営業外収益","特別利益","売上高"],"部分純資産直入法では、評価差損は当期の損失にする。"],
+["q005","商業簿記・会計学","満期保有目的の債券を、額面より低い価額で取得し、差額が金利の調整のとき、適用する方法は",["償却原価法","時価法","低価法","総平均法だけ"],"原則は利息法。継続を条件に、定額法もできる。"],
+["q006","商業簿記・会計学","減損損失を認識するのは",["割引前の将来キャッシュ・フローの総額が、帳簿価額を下回るとき","時価が少し下がったとき","耐用年数が過ぎたとき","割引前の将来キャッシュ・フローの総額が、帳簿価額を上回るとき"],"測定では、帳簿価額を回収可能価額まで減らす。"],
+["q007","商業簿記・会計学","減損の「回収可能価額」とは",["正味売却価額と使用価値の、いずれか高いほう","いずれか低いほう","両者の平均","正味売却価額と使用価値の、いずれか低いほう"],"使用価値は、将来キャッシュ・フローの割引現在価値。"],
+["q008","商業簿記・会計学","退職給付債務800、年金資産500のとき（未認識の項目なし）、個別財務諸表の退職給付引当金は",["300","1,300","500","800"],"連結では「退職給付に係る負債」とし、未認識の差異も反映する。"],
+["q009","商業簿記・会計学","年金資産の、期首の額1,000、長期期待運用収益率3%のとき、期待運用収益は",["30","3","300","1,030"],"退職給付費用から差し引く。"],
+["q010","商業簿記・会計学","資産除去債務を計上するとき、相手の勘定は",["有形固定資産（除去費用を取得原価に加える）","長期前払費用（支払の年に全額を費用とする）","修繕費","資本金"],"割引現在価値で計上し、時の経過による増加は利息費用とする。"],
+["q011","商業簿記・会計学","自己株式を取得したときの付随費用の処理は",["営業外費用（支払手数料など）","自己株式の取得原価に含める","資本金から引く","無形固定資産"],"自己株式は、純資産の株主資本から控除して示す。"],
+["q012","商業簿記・会計学","新株予約権が、行使されずに期限を迎えたときの処理は",["特別利益（新株予約権戻入益）とする","資本金に入れる","負債にする","発行のときにさかのぼり、売上高を減額する"],"行使されたときは、払込金とともに資本金などに振り替える。"],
+["q013","商業簿記・会計学","為替予約を付した外貨建の取引を、予約の相場で換算し、差額を期間に配分する方法は",["振当処理","独立処理","時価ヘッジ","時価法"],"独立処理が原則。振当処理は特例。"],
+["q014","商業簿記・会計学","連結で、親会社が子会社に商品を売り、期末に子会社に残る在庫の未実現の利益は",["全額を消去し、親会社の持分が負担する","消去しない","半分を消去する","非支配株主がすべて負担する"],"ダウンストリーム。アップストリームは、持分に応じて非支配株主も負担する。"],
+["q015","商業簿記・会計学","子会社の純資産の簿価1,000、時価評価の差額200（税効果は無視）、80%を1,100で取得したときののれんは",["140","300","100","60"],"1,100−(1,200×80%)。"],
+["q016","商業簿記・会計学","持分法で、関連会社の当期純利益500、持分20%のとき、投資の増加額は",["100","500","20","400"],"持分法による投資利益として計上する。"],
+["q017","商業簿記・会計学","キャッシュ・フロー計算書の間接法で、税引前当期純利益に加えるものは",["減価償却費","売上債権の増加額","仕入債務の減少額","固定資産の売却益"],"支出のない費用は加え、売上債権の増加は引く。"],
+["q018","商業簿記・会計学","1株当たり当期純利益（EPS）で、当期純利益900、普通株式の期中平均株式数300株のとき",["3","0.33","270,000","600"],"普通株主に帰属する利益÷普通株式の期中平均株式数。"],
+["q019","商業簿記・会計学","2027年4月以後開始の年度から、借手のリースについて原則となる処理は",["使用権資産とリース負債を計上する","すべて費用だけで処理する","売上に計上する","注記もしない"],"新しいリースに関する会計基準。短期や少額のリースは例外がある。"],
+["q020","工業簿記・原価計算","標準原価計算の直接材料費差異で、価格差異の計算式は",["(標準価格−実際価格)×実際消費量","(標準消費量−実際消費量)×標準価格","(標準価格−実際価格)×標準消費量","実際価格×標準消費量"],"数量差異は、(標準消費量−実際消費量)×標準価格。"],
+["q021","工業簿記・原価計算","標準の作業時間500時間、実際520時間、標準賃率1,000円のとき、作業時間差異は",["20,000円の不利差異","20,000円の有利差異","10,000円の不利差異","520,000円の不利差異"],"(500−520)×1,000。"],
+["q022","工業簿記・原価計算","公式法変動予算で、操業度差異の計算式は",["固定費率×(実際操業度−基準操業度)","変動費率×(実際操業度−基準操業度)","予算許容額−実際発生額","標準賃率×時間差"],"予算差異は、予算許容額−実際発生額。"],
+["q023","工業簿記・原価計算","全部原価計算と直接原価計算の営業利益の差は、何によって生じるか",["期首と期末の棚卸資産に含まれる固定製造原価","販売費の変動分","売上高の差","期首と期末の売掛金に含まれる変動販売費"],"期末に含まれる分を足し、期首に含まれる分を引いて調整する。"],
+["q024","工業簿記・原価計算","売上高1,000、変動費600、固定費300のとき、損益分岐点の売上高は",["750","500","900","600"],"貢献利益率40%。300÷0.4。"],
+["q025","工業簿記・原価計算","安全余裕率を求める式は",["(売上高−損益分岐点の売上高)÷売上高","損益分岐点の売上高÷売上高","固定費÷貢献利益率","営業利益÷売上高"],"上の例では25%。"],
+["q026","工業簿記・原価計算","連産品に、結合原価を配分する基準で、正常な市価などを使うものは",["正常市価基準","物量基準だけ","度外視法","累加法"],"分離点の後に加工するなら、その個別費を引いた見積正味実現可能価額を使う。"],
+["q027","工業簿記・原価計算","活動基準原価計算（ABC）の特徴は",["製造間接費を活動ごとに集計し、コスト・ドライバーで配賦する","直接材料費だけを計算する","すべてを操業度で配賦する","製造間接費をすべて直接作業時間だけで配賦し、活動は区別しない"],"多品種少量の製品に、より正確な原価を負担させる。"],
+["q028","工業簿記・原価計算","正味現在価値法で、投資を行うべきなのは",["正味現在価値が正のとき","正味現在価値が負のとき","回収期間が最長のとき","内部利益率が資本コストより低いとき"],"将来のキャッシュ・フローの割引現在価値の合計から、投資額を引く。"],
+["q029","工業簿記・原価計算","投資額1,000、毎年の正味キャッシュ・フロー400、3年、年金現価係数2.5のとき、正味現在価値は",["0","200","500","−200"],"400×2.5−1,000。"],
+["q030","工業簿記・原価計算","特注品の注文を受けるかの判断で、考慮しなくてよいものは",["どちらでも発生する固定費（埋没原価）","追加の変動費","追加の収益","失う利益（機会原価）"],"案によって変わらない原価は、無関連原価。"],
+["q031","工業簿記・原価計算","設備の更新で、旧設備の帳簿価額は、意思決定の上では",["埋没原価（税への影響を除く）","関連原価","機会原価","将来の現金支出を伴う差額原価"],"過去の支出で、どの案でも変わらない。売却の損益の税の影響は考える。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return (S.range==="all"||x.t===S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(S.range!=="all"&&!ALL.some(function(x){return x.t===S.range;})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す */
+var exam=null;
+function startExam(){exam={ids:shuffle(pool().map(function(x){return x.id;})).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+'<br><b>'+esc(x.o[0])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p><div class="opts">';
+    if(!cur.order){cur.order=shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===0);ans=cur.o[0];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span><br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【日商簿記1級ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

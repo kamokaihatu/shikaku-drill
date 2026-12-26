@@ -1,0 +1,37 @@
+#クラウドの概念
+q001~クラウドの利点として、AWSが挙げるものに当たるものは|固定費を変動費に変えられる|設備を先に大量に買う|容量の予測が必ず必要になる|データセンターを自分で持つ|規模の経済、速さ、容量の推測が不要なども利点。
+q002~需要の増減に合わせて、リソースを自動で増減できる性質は|伸縮性（弾力性）|耐久性|整合性|可搬性|Auto Scalingなどで実現する。
+q003~AWS Well-Architected Frameworkの柱に含まれないものは|マーケティング|セキュリティ|信頼性|コスト最適化|ほかに運用上の優秀性、パフォーマンス効率、持続可能性。
+q004~複数のアベイラビリティーゾーンに配置する主な目的は|可用性を高める|料金を0にする|言語を変える|通信を暗号化する|1つのAZの障害でも、続けて動く。
+q005~リージョンの説明で正しいものは|複数のAZからなる、地理的な場所|1台のサーバー|1つのデータセンターの部屋|利用者のパソコン|法令、遅延、料金、使えるサービスを考えて選ぶ。
+#セキュリティとコンプライアンス
+q006~責任共有モデルで、AWSが責任を持つものは|データセンターの物理的な安全|顧客のデータの暗号化の設定|IAMのユーザーの管理|EC2のゲストOSの更新|AWSは「クラウドのセキュリティ」、顧客は「クラウド内のセキュリティ」。
+q007~EC2のゲストOSに修正を当てる責任を持つのは|顧客|AWS|OSの開発者だけ|リージョンの政府|RDSやLambdaなどのマネージドなものは、AWSが行う。
+q008~ユーザーや権限を管理するサービスは|IAM|VPC|S3|SNS|最小権限の原則に従う。
+q009~ルートユーザーの扱いで、推奨されるものは|MFAを有効にし、日常の作業には使わない|日常の作業に使い、パスワードを部署で共有する|アクセスキーを配る|パスワードを公開する|普段は、IAM Identity Centerなどで権限を与えたユーザーを使う。
+q010~EC2などに、認証情報を埋め込まずに権限を渡す仕組みは|IAMロール|ルートユーザー|キーペア|セキュリティグループ|一時的な認証情報を使う。
+q011~AWSのAPIの呼び出しの記録を残すサービスは|CloudTrail|CloudWatch|Config|Inspector|CloudWatchは監視とメトリクス、Configは設定の変更の記録。
+q012~AWSのコンプライアンスの報告書を、入手できるサービスは|AWS Artifact|AWS Shield|Amazon Macie|AWS WAF|SOCやISOの報告書など。
+q013~DDoS攻撃から守るサービスは|AWS Shield|Amazon Macie|AWS KMS|Amazon Cognito|Standardは追加の料金なしで使える。
+q014~S3の中の個人情報などを、機械学習で見つけるサービスは|Amazon Macie|Amazon GuardDuty|AWS WAF|AWS Shield|GuardDutyは、脅威の検知。
+q015~暗号化の鍵を作り、管理するサービスは|AWS KMS|Amazon SQS|AWS Glue|Amazon EBS|多くのサービスの暗号化と連携する。
+#コンピューティング・ストレージ・データベース
+q016~サーバーを管理せずに、コードを実行できるサービスは|AWS Lambda|Amazon EC2|Amazon EBS|Amazon VPC|実行した時間と回数で課金される。
+q017~コンテナを、サーバーの管理なしで動かすものは|AWS Fargate|Amazon Route 53|AWS Snowball|Amazon Athena|ECSやEKSと一緒に使う。
+q018~オブジェクトストレージのサービスは|Amazon S3|Amazon EBS|Amazon EFS|Amazon RDS|EBSはブロック、EFSは共有のファイルストレージ。
+q019~めったに使わないデータを、最も安く長く保存するS3のクラスは|S3 Glacier Deep Archive|S3 Standard|S3 Intelligent-Tieringだけ|S3 Express One Zone|取り出しには時間がかかる。
+q020~S3の、標準のストレージクラスのデータの耐久性の設計は|99.999999999%|99.9%|95%|99.99%だけ|イレブンナイン。複数のAZに保存される。
+q021~マネージドなリレーショナルデータベースは|Amazon RDS|Amazon DynamoDB|Amazon ElastiCache|Amazon S3|DynamoDBはキーバリュー型のNoSQL。
+q022~データウェアハウスのサービスは|Amazon Redshift|Amazon Aurora|Amazon Neptune|AWS DMS|大量のデータの分析に使う。
+#ネットワーク・統合・AI
+q023~AWSの中に、論理的に分けた自分専用のネットワークを作るものは|Amazon VPC|Amazon CloudFront|AWS Direct Connect|Amazon SNS|サブネット、ルートテーブル、ゲートウェイなどを設定する。
+q024~世界中のエッジから、コンテンツを速く配信するものは|Amazon CloudFront|Amazon Route 53|AWS VPN|Elastic Load Balancing|CDN。Route 53はDNSのサービス。
+q025~オンプレミスとAWSを、専用線でつなぐものは|AWS Direct Connect|AWS Site-to-Site VPN|Amazon API Gateway|AWS Transfer Family|VPNは、インターネットを暗号化して使う。
+q026~アプリの部品の間を、メッセージのキューで疎結合にするものは|Amazon SQS|Amazon EC2|AWS IAM|Amazon EBS|SNSは、発行と購読による通知。
+q027~インフラを、コード（テンプレート）で作るサービスは|AWS CloudFormation|AWS CodeCommit|Amazon Connect|AWS Trusted Advisor|同じ環境を、何度でも再現できる。
+q028~生成AIの基盤モデルを、APIで使えるサービスは|Amazon Bedrock|Amazon Polly|Amazon Lex|Amazon Rekognition|Pollyは音声の合成、Lexは対話、Rekognitionは画像の分析。
+#料金とサポート
+q029~1年や3年の利用を約束し、割引を受けるEC2の購入方法は|リザーブドインスタンスやSavings Plans|オンデマンド|使った秒数だけを、契約なしで後払いする方法|専有ホストだけ|スポットは、余った容量を大幅に安く使えるが、中断されることがある。
+q030~将来の料金を、事前に見積もる道具は|AWS Pricing Calculator|AWS Cost Explorer|AWS Budgets|AWS Config|Cost Explorerは過去の分析、Budgetsは予算の超過の通知。
+q031~複数のアカウントを、まとめて管理し、一括の請求にするサービスは|AWS Organizations|AWS Artifact|Amazon Inspector|AWS Batch|ボリューム割引も合算できる。
+q032~コスト、性能、安全などの推奨の改善を示すサービスは|AWS Trusted Advisor|AWS CloudShell|Amazon Kinesis|AWS Amplify|使えるチェックの項目は、サポートのプランで違う。

@@ -13,7 +13,7 @@
 - `keiri1/` 建設業経理士1級（財務諸表・財務分析・原価計算）
 - `shiwake/` 建設業経理士（仕訳ドリル）の写し
 
-- `src100/` 資格100本シリーズの元データ。`list.txt`（資格の一覧）、`data/`（問題）、`template.html`（画面）から、`python3 src100/build.py` で各フォルダの `index.html` と一覧ページの数字を作ります。各フォルダの `index.html` は直接直さず、`src100/data/` を直して作り直します。
+- `src100/` 資格100本シリーズ（追加分を含めて203本）の元データ。`list.txt`（資格の一覧）、`data/`（問題）、`template.html`（画面）から、`python3 src100/build.py` で各フォルダの `index.html` と一覧ページの数字を作ります。各フォルダの `index.html` は直接直さず、`src100/data/` を直して作り直します。
 
 仕訳ドリルの元は https://github.com/kamokaihatu/shiwake-drill です。直すときは元を先に直し、`shiwake/index.html` に写します。
 

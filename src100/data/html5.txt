@@ -1,0 +1,36 @@
+#Webの基礎
+q001~HTTPのステータスコードで「見つからない」を示すものは|404|200|301|500|200は成功、301は恒久的な移動、500はサーバー内部のエラー。
+q002~HTTPのメソッドで、データの取得に使い、サーバーの状態を変えないものは|GET|POST|PUT|DELETE|POSTは送信や作成、PUTは置き換え、DELETEは削除。
+q003~HTTPSで、通信の暗号化に使われるものは|TLS|FTP|SMTP|ARP|盗聴や改ざん、なりすましを防ぐ。
+q004~Cookieの属性で、JavaScriptからの読み取りを禁じるものは|HttpOnly|Secure|Path|Max-Age|SecureはHTTPSのときだけ送る。SameSiteは、別サイトからの送信を制限する。
+q005~他人のサイトに、悪意のあるスクリプトを埋め込む攻撃は|クロスサイトスクリプティング（XSS）|SQLインジェクション|DoS攻撃|総当たり攻撃|出力のときのエスケープなどで防ぐ。
+#HTML要素
+q006~HTML文書の最初に書く宣言は|<!DOCTYPE html>|<html5>|<?xml?>|<meta name="html" version="5">|標準モードで表示させる。
+q007~文字コードをUTF-8に指定する正しい書き方は|<meta charset="utf-8">|<charset utf-8>|<meta code="utf-8">|<encoding="utf-8">|headの中の、できるだけ早い位置に書く。
+q008~記事として独立し、単体で配信できる内容を表す要素は|article|section|div|aside|sectionは文書の区切り、asideは本文と関係の薄い補足。
+q009~主なナビゲーションのリンクのまとまりを表す要素は|nav|menuitem|header|footer|文書の主要な内容は、main要素で表す。
+q010~画像が表示できないときの、代わりの文を書く属性は|alt|title|src|desc|装飾だけの画像は、alt=""とする。
+q011~重要性や深刻さを表す要素は|strong|b|i|span|emは強調。bとiは、特別な重要性を示さない。
+q012~フォームで、入力を必須にする属性は|required|pattern|placeholder|readonly|placeholderは、入力の例を薄く示す。
+q013~input要素のtype属性で、日付の入力欄を作る値は|date|text|range|search|ほかに、email、url、number、colorなど。
+q014~labelを入力欄に関連付けるには、forに何を指定するか|入力欄のid|入力欄のname|入力欄のclass|入力欄のvalue|文字を押しても、入力欄が選ばれるようになる。
+q015~画面の幅などに合わせて、違う画像を出し分ける要素は|picture|figure|canvas|map|source要素とともに使う。srcset属性も使える。
+q016~video要素で、再生の操作の部品を表示する属性は|controls|autoplay|loop|muted|自動再生は、mutedがないと止められることが多い。
+q017~script要素で、HTMLの解析を止めずに読み込み、解析の後に順番どおり実行する属性は|defer|async|type|nonce|asyncは、読み込み終わり次第、実行する。
+#CSS
+q018~詳細度が最も高いセレクタは|#menu|.menu|nav|*|ID、クラス、要素の順。インラインのstyleは、さらに優先される。
+q019~子要素（直下）だけを選ぶ書き方は|ul > li|ul li|ul + li|ul ~ li|空白は子孫、+は直後の兄弟、~は後の兄弟。
+q020~box-sizing: border-boxのとき、widthに含まれるものは|パディングとボーダー|マージン|パディングだけ|内容だけ|標準のcontent-boxでは、内容の幅だけ。
+q021~Flexboxで、主軸の方向の配置を決めるプロパティは|justify-content|align-items|flex-wrap|order|align-itemsは、交差する軸の方向。
+q022~CSS Gridで、同じ幅の3列を作る書き方は|grid-template-columns: repeat(3, 1fr)|grid-columns: 3|flex-direction: column repeat(3)|display: 3-grid|frは、余った空間を分ける割合。
+q023~画面幅が600px以下のときに適用する書き方は|@media (max-width: 600px)|@media (min-width: 600px)|@screen 600px|@if (width < 600)|レスポンシブWebデザインで使う。
+q024~ルート要素の文字の大きさを基準にする単位は|rem|em|px|vh|emは、その要素（または親）の文字の大きさが基準。
+q025~position: absoluteの要素の、位置の基準は|static以外のpositionを持つ、最も近い祖先|ページの一番下にある、最後のブロック要素|直前の兄弟要素|自分の元の位置|自分の元の位置が基準なのは、relative。
+q026~リンクにマウスを重ねたときの、擬似クラスは|:hover|:active|:visited|::before|::beforeは擬似要素で、内容の前に加える。
+#レスポンシブ・API
+q027~スマートフォンで、幅を端末に合わせるためのmeta要素の名前は|viewport|description|robots|refresh|content="width=device-width, initial-scale=1"。
+q028~ブラウザに、キーと値を、期限なしで保存するものは|localStorage|sessionStorage|Cookie|IndexedDBだけ|sessionStorageは、タブを閉じると消える。
+q029~サーバーとの、双方向の通信を続けるAPIは|WebSocket|Fetch|Geolocation|History|チャットなどに使う。
+q030~画面の裏側で、重い計算を並行して動かすものは|Web Workers|Canvas|Web Storage|File API|DOMを直接操作できない。
+q031~オフラインでの動作や、プッシュ通知の基盤になるものは|Service Worker|Drag and Drop|MathML|WebGL|PWAの中心となる技術。
+q032~検索エンジンに、ページを登録させないためのmetaの指定は|name="robots" content="noindex"|name="viewport"|charset="noindex"|name="author"|リンクをたどらせない指定は、nofollow。

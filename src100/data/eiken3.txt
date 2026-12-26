@@ -1,0 +1,36 @@
+#語彙
+q001~I'm hungry. Let's (  ) something to eat.|buy|wear|sing|close|「おなかがすいた。何か食べる物を買おう。」
+q002~My sister is a (  ). She works at a hospital.|nurse|pilot|farmer|singer|「姉（妹）は看護師です。病院で働いています。」
+q003~Please (  ) off your shoes before you enter the house.|take|put|turn|get|take offは「脱ぐ」。put onは「身に着ける」。
+q004~I'm looking (  ) to seeing you again.|forward|after|at|up|look forward to ～ingは「～するのを楽しみに待つ」。
+q005~Ken was late (  ) school this morning.|for|to|at|on|be late forは「～に遅れる」。
+q006~This box is too (  ). I can't carry it.|heavy|light|cheap|short|「この箱は重すぎて、運べない。」
+q007~Can you (  ) me how to use this computer?|show|say|speak|look|show 人 how to ～で「～のしかたを教える」。
+q008~We had a good (  ) at the party.|time|day off|hour|clock|have a good timeは「楽しく過ごす」。
+q009~Don't give (  ). You can do it!|up|in|out|away|give upは「あきらめる」。
+q010~Mt. Fuji is (  ) for its beauty.|famous|afraid|ready|late|be famous forは「～で有名である」。
+#文法
+q011~I have (  ) in Osaka for ten years.|lived|live|living|lives|現在完了の継続。have+過去分詞。
+q012~This picture was (  ) by my father.|painted|paint|painting|paints|受け身。be動詞+過去分詞。
+q013~Tom is (  ) than his brother.|taller|tall|tallest|as tall|比較級+than。
+q014~This is the (  ) movie of the three.|most interesting|more interesting|interesting|much interesting|the+最上級+of the three。
+q015~My mother told me (  ) my room.|to clean|cleaning|cleaned|clean|tell 人 to ～で「人に～するように言う」。
+q016~I enjoyed (  ) tennis with my friends.|playing|to play|play|played|enjoyの後は、動詞のing形。
+q017~The boy (  ) is running over there is my cousin.|who|which|what|whose|人を説明する関係代名詞の主格。
+q018~Do you know (  )?|where she lives|where does she live|where she live|where lives she|文の中に入る疑問文は、主語+動詞の順。
+q019~It is important for us (  ) water.|to save|save|saved|saves|It is ～ for 人 to …の形。
+q020~You went to Kyoto last week, (  ) you?|didn't|don't|weren't|did|付加疑問。前が肯定なら、後ろは否定。
+q021~I was watching TV (  ) my father came home.|when|if|because of|but|「父が帰ってきたとき、テレビを見ていた。」
+q022~Have you ever (  ) to Canada?|been|be|went|going|have been toは「～に行ったことがある」。
+#会話
+q023~A: How about going to a movie?　B: (  ) What time shall we meet?|Sounds good.|I'm sorry, I can't.|Here you are.|You're welcome.|後で待ち合わせの時間を聞いているので、賛成の返事。
+q024~A: May I help you?　B: (  ) I'm just looking.|No, thank you.|Yes, please.|That's too bad.|See you.|店員に「見ているだけです」と答えるとき。
+q025~A: I have a bad cold.　B: (  )|That's too bad.|That's great.|You're welcome.|Nice to meet you.|「それはお気の毒に。」体の具合の悪い人への言葉。
+q026~A: Hello. This is Lisa. Can I speak to Yumi?　B: (  )|Hold on, please.|I'm fine.|Nice to see you.|It's Monday.|電話で「少しお待ちください」。
+q027~A: How long does it take to get to the station?　B: (  )|About ten minutes.|Two kilometers.|Ten dollars.|At ten o'clock.|How longは、かかる時間を尋ねる。
+q028~A: How often do you play soccer?　B: (  )|Twice a week.|For two hours.|With my brother.|In the park.|How oftenは、回数を尋ねる。
+q029~A: Whose umbrella is this?　B: (  )|It's mine.|It's me.|It's rainy.|It's new.|Whoseは「だれの」。mineは「私のもの」。
+#読解
+q030~掲示「The library will be closed from May 3 to May 5.」から分かることは|5月4日は図書館が休み|5月3日だけ開いている|5月5日から開く|毎日開いている|from A to Bは「AからBまで」。
+q031~「Emma was too busy to eat lunch.」の意味は|忙しすぎて、昼食を食べられなかった|忙しいのに、昼食を食べた|昼食の後、忙しかった|昼食を作るのに忙しかった|too ～ to …は「～すぎて…できない」。
+q032~「Bring your own cup if you want free tea.」と書かれたとき、無料のお茶に必要なものは|自分のカップ|お金|会員のカード|予約|「無料のお茶が欲しければ、自分のカップを持ってきてください。」
