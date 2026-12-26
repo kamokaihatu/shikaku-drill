@@ -15,23 +15,27 @@ body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--ink);font-fa
 h1{font-size:22px;margin:0 0 16px}
 ul{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:10px}
 li+li{border-top:1px solid var(--line)}
-li a{display:block;padding:14px 16px;color:inherit;text-decoration:none}
+li a{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:baseline;padding:14px 16px;color:inherit;text-decoration:none}
 li a b{color:var(--acc)}
-li a span{display:block;font-size:14px;color:var(--sub)}
+li a em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+li a span{grid-column:1/-1;font-size:14px;color:var(--sub)}
 a:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:10px}
 p{font-size:14px;color:var(--sub)}
-p a{color:var(--acc)}
+.total{font-size:16px;color:inherit;margin:0 0 12px}
+.total strong{font-size:22px;margin:0 2px}
 </style>
 </head>
 <body>
 <h1>資格試験ドリル</h1>
+<p class="total">全部で<strong>8,796問</strong>（2026年12月26日現在）</p>
 <ul>
-<li><a href="denko1/"><b>第1種電気工事士</b><span>学科の練習、過去問、模試</span></a></li>
-<li><a href="kisho/"><b>気象予報士</b><span>一問一答</span></a></li>
-<li><a href="ryoko/"><b>旅行業務取扱管理者</b><span>国内と総合を選べる一問一答、過去問</span></a></li>
-<li><a href="chiri/"><b>観光地理ワーク</b><span>旅行業務の観光地理を地図つきで</span></a></li>
-<li><a href="sekaken/"><b>世界遺産検定2級</b><span>世界と日本の遺産、基礎知識、時事</span></a></li>
-<li><a href="shiwake/"><b>建設業経理士（仕訳ドリル）</b><span>分類、選択、組立、計算の練習と過去問</span></a></li>
+<li><a href="denko1/"><b>第1種電気工事士</b><em>913問</em><span>学科の練習、過去問、模試</span></a></li>
+<li><a href="kisho/"><b>気象予報士</b><em>119問</em><span>一問一答</span></a></li>
+<li><a href="ryoko/"><b>旅行業務取扱管理者</b><em>549問</em><span>国内と総合を選べる一問一答、過去問</span></a></li>
+<li><a href="chiri/"><b>観光地理ワーク</b><em>4,312問</em><span>旅行業務の観光地理を地図つきで</span></a></li>
+<li><a href="sekaken/"><b>世界遺産検定2級</b><em>2,090問</em><span>世界と日本の遺産、基礎知識、時事</span></a></li>
+<li><a href="shiwake/"><b>建設業経理士（仕訳ドリル）</b><em>813問</em><span>分類、選択、組立、計算の練習と過去問</span></a></li>
 </ul>
+<p>観光地理と世界遺産は、1つの観光地や遺産を地図・場所・説明など複数の聞き方で出すため、問題数が多くなっています。</p>
 </body>
 </html>

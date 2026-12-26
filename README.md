@@ -12,3 +12,5 @@
 仕訳ドリルの元は https://github.com/kamokaihatu/shiwake-drill です。直すときは元を先に直し、`shiwake/index.html` に写します。
 
 学習記録は、使っている端末のブラウザの中（localStorage）に残ります。記録のキーと問題の id は、変えると記録が読めなくなるので変えません。
+
+一覧ページの問題数は手で書いた数字です。問題を足したり減らしたりしたら、`index.html` のそのドリルの数と合計も直します。
