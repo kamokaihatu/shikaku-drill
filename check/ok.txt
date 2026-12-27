@@ -34,3 +34,5 @@ toukei3|q027|gotou|期待値は10×0.3=3で正しい。2.1は分散
 unkoka|q002|gotou|60÷30=2に1を足して3人で正しい
 sagyokankyo1|q082|hint|作業環境評価基準のとおり、定量下限の値とみなす
 boilertori|q019|hint|高くなるか低くなるかを問う問題
+rikumu2|q050|gotou|2の6乗=64の説明で、正解は6ビットで正しい
+rikumu2|q059|gotou|2の8乗=256の説明で、正解は8ビットで正しい
