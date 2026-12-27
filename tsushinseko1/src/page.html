@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1級電気通信工事施工管理ドリル</title>
+<meta name="description" content="1級電気通信工事施工管理技術検定のスマホ用ドリル。第一次検定の四択と応用能力、本番と同じ選択解答の模試と、第二次検定の用語・記述・図記号・工程計算・法規。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* 1列で、上から記録、解説、問題、自信の順。 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161f);--paper:light-dark(#f5f7fa,#18212d);--ink:light-dark(#18222f,#e6ebf2);--sub:light-dark(#5b6676,#9aa6b6);--line:light-dark(#d6dce4,#2c3a4b);--red:light-dark(#c2382b,#ff7b6b);--ok:light-dark(#1f5fbf,#7fb0ff);--sel:light-dark(#e8eefb,#22324a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:8px 12px 40px}
+button,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+[hidden]{display:none!important}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-bottom:6px}
+h1{font-size:17px;margin:0;line-height:1.1}
+.stat{color:var(--sub);font-size:12px;white-space:nowrap}.stat b{color:var(--ink);font-size:14px}
+.bar{display:flex;gap:6px;align-items:center;margin-bottom:8px}
+.mode{display:flex;width:100%;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bar .mode{flex:1.2;width:auto}
+.mode button{flex:1;min-height:38px;border:0;background:var(--paper);font-size:13px;white-space:nowrap;padding:0 6px}
+.mode button[aria-pressed=true]{background:var(--ok);color:var(--bg);font-weight:700}
+.mode.sub{margin:-2px 0 10px}
+select{flex:1;min-height:38px;padding:4px 6px;font-size:14px;border-radius:10px;border:1px solid var(--line);background:var(--paper)}
+.exp{border-left:4px solid var(--ok);background:var(--paper);border-radius:0 12px 12px 0;padding:6px 10px;margin-bottom:8px;font-size:14px;line-height:1.5}
+.exp.ng{border-left-color:var(--red)}.exp p{margin:2px 0}.exp .hd,.exp .ans{font-weight:700}
+.card{border:1px solid var(--line);border-radius:16px;padding:10px 12px}
+.meta{color:var(--sub);font-size:12px;margin-bottom:2px}
+.q{font-size:16px;margin:0 0 8px;line-height:1.55}
+.q.big{font-size:22px;font-weight:700;text-align:center;line-height:1.4}
+.fig{text-align:center;margin:0 0 8px}
+.fig svg{width:100%;max-width:460px;height:auto}
+svg path,svg circle,svg rect,svg ellipse{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+svg rect{fill:var(--bg)}
+svg .f{fill:currentColor}svg text{fill:currentColor;font-size:13px}
+svg .nb{fill:var(--ok);stroke:none}svg .nt{fill:var(--bg);font-size:14px;font-weight:700}
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt{width:100%;min-height:46px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--paper);text-align:center;line-height:1.4}
+.opt[aria-pressed=true]{background:var(--sel);border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.opt.good{border-color:var(--ok);background:var(--sel)}.opt.bad{border-color:var(--red)}
+.opts.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opts.past:not(.four):not(.two) .opt{text-align:left}
+.pi{background:#fff;border-radius:8px;padding:6px;margin:0 0 8px;overflow-x:auto;cursor:zoom-in}
+.pi img{display:block;height:auto;width:var(--w);max-width:100%;margin:0 auto}
+.pi.pf{border:1px solid var(--line)}.pi.pf img{width:100%}
+.pi.zoom{cursor:zoom-out}.pi.zoom img{width:var(--n);max-width:none;margin:0}
+.cap,.cite{font-size:12px;color:var(--sub);margin:-4px 0 8px}
+.conf{margin-top:8px;display:none}.conf.on{display:block}
+.conf .lb{font-size:12px;color:var(--sub);margin-bottom:4px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.row3 button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:15px}
+.row3 button:active,.chip:active,.kk:active{background:var(--sel)}
+.row3 button:disabled{opacity:.4}
+.exb{margin-top:8px;padding:6px 12px;min-height:38px;font-size:14px;border:1px dashed var(--line);border-radius:10px;background:transparent;color:var(--sub)}
+.exv{margin-top:6px;padding:8px 10px;border-radius:10px;background:var(--sel);font-size:14px}
+.cv{min-height:48px;padding:8px 12px;border:1px dashed var(--line);border-radius:10px;margin-bottom:8px;font-size:22px;font-weight:700;text-align:right}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.kk{min-height:44px;font-size:18px;border:1px solid var(--line);border-radius:10px;background:transparent}
+.kk.kx{font-size:14px;color:var(--sub);border-style:dashed}.kk.w3{grid-column:span 3}
+.hint{margin-top:6px;color:var(--ok);font-weight:700;font-size:14px}
+.ansline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;align-content:flex-start;min-height:88px;padding:6px;border:1px dashed var(--line);border-radius:10px;margin-bottom:8px}
+.tok{min-height:36px;padding:2px 10px;border:1px solid var(--ok);border-radius:8px;background:var(--sel);font-weight:700;font-size:15px}
+.tok.sl{border-color:var(--red);color:var(--red);background:transparent}
+.ph{color:var(--sub);font-size:14px;font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:42px;padding:4px 12px;border:1px solid var(--line);border-radius:22px;background:var(--bg);font-size:15px}
+.chip.sw{border-color:var(--red);color:var(--red)}.chip.clr{color:var(--sub);border-style:dashed}
+.chip:disabled{opacity:.4}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.35}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 6px}.fr>span:last-child{padding:0 6px}
+.step{margin-top:8px;padding:8px 12px;border:1px solid var(--ok);border-radius:10px}
+.tools{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.btn,.tools button{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);font-size:15px}
+.btn.main{background:var(--ok);color:var(--bg);border-color:var(--ok);font-weight:700}
+.arm{border-color:var(--red)!important;color:var(--red)!important}
+.sum{margin-top:12px;white-space:pre-wrap;background:var(--paper);border-radius:12px;padding:12px;font-size:14px;overflow-wrap:anywhere}
+.wl{white-space:normal}.wl h3{font-size:15px;margin:0;display:inline}
+.wl details{border-top:1px solid var(--line);padding:8px 0}.wl .sec{border:0;padding:6px 0}
+.wl summary{cursor:pointer;line-height:1.5}.wl .wm{color:var(--sub);font-size:12px}
+.wl .wa{margin:6px 0 2px;font-weight:700}.wl .we{margin:0}
+.empty{color:var(--sub);text-align:center;padding:24px 0}
+.note{color:var(--sub);font-size:13px;margin-top:18px}
+.mh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--sub);margin-bottom:6px}
+.mh b{color:var(--ink);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:10px 0}
+.grid button{min-height:34px;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:13px}
+.grid .dn{background:var(--sel);border-color:var(--ok)}.grid .cu{box-shadow:inset 0 0 0 2px var(--ink)}
+.score{font-size:34px;font-weight:700;line-height:1.2}
+.tb{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}.tb td{border-top:1px solid var(--line);padding:4px 2px}.tb td:last-child{text-align:right;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.opts .opt.l{text-align:left}
+.ta{width:100%;font:15px/1.5 inherit;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;padding:8px}
+.pts{margin:6px 0;padding-left:1.3em}.pts li{margin:4px 0}
+.blk{font-size:13px;margin:0 0 6px;padding:4px 8px;border-radius:8px;background:var(--sel)}
+.warn{color:var(--red);font-size:13px;margin:6px 0 0}
+.grid h4{grid-column:1/-1;margin:6px 0 0;font-size:12px;color:var(--sub);font-weight:400}
+.q{white-space:pre-line}
+.fig svg.sy{max-width:200px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>1級電気通信工事施工管理ドリル</h1>
+  <div class="stat">今日 <b id="sToday">0</b> 問中 <b id="sTodayOk">0</b> 正解 ・ 累計 <span id="sAll">0</span> 問</div>
+</header>
+<div class="bar">
+  <div class="mode"><button data-kind="first">一次</button><button data-kind="second">二次</button><button data-kind="mock">模試</button></div>
+  <select id="range" aria-label="出題の範囲"></select>
+</div>
+<div class="mode sub" id="sub"><button data-mode="term">用語</button><button data-mode="essay">記述</button><button data-mode="sym">図記号</button><button data-mode="calc2">工程</button><button data-mode="law2">法規</button></div>
+<div id="exp" class="exp" hidden aria-live="polite"></div>
+<div class="card" id="card"></div>
+<div class="tools">
+  <button id="btnSum">まとめを作る</button>
+  <button id="btnCopy" hidden>まとめをコピー</button>
+  <button id="btnWrong">解いた問題</button>
+  <button id="btnAi">AI用に記録を書き出す</button>
+  <button id="btnBk">記録のバックアップ</button>
+  <button id="danger">記録を消す</button>
+</div>
+<div id="sum" class="sum" hidden></div>
+<div id="wl" class="sum wl" hidden></div>
+<div id="bk" class="sum wl" hidden>
+  <div>下の文字をコピーしてメモなどに保存しておくと、記録が消えたときに戻せます。戻すときは、保存した文字を貼り付けて「この内容で戻す」を押します。</div>
+  <textarea id="bkText" rows="4" aria-label="記録のバックアップ" style="width:100%;margin-top:8px;font:14px/1.4 monospace;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px"></textarea>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="bkCopy">コピー</button><button class="btn" id="bkLoad">この内容で戻す</button></div>
+  <div id="bkMsg" style="margin-top:6px;color:var(--sub)"></div>
+</div>
+<p class="note">記録はこの端末のブラウザにだけ保存されます。ときどき「記録のバックアップ」をしておいてください。</p>
+<p class="note">問題と解説は、すべてこのドリル用に作ったものです。過去問は載せていません。本番の問題と正答は、<a href="https://www.jctc.jp/" style="color:inherit">全国建設研修センターの公式サイト</a>で見られます。模試の配分は、令和7・8年度の出題数をもとにしました。二次の解答例は一例です。経験記述は、必ず自分の経験で書いてください。</p>
+<p class="note">問題はClaude（AI）が作成し、専門家の確認は受けていません。全{{ALLN}}問のうち、{{CKN}}問は法令、国の仕様書、公表されている試験問題の正答などと照合し、{{CAN}}問は計算し直しました（資料名は解説の終わりに出ます）。残りの{{RESTN}}問は、一般的な理論や用語、解答例で、資料とはまだ照合できていません。解説が教科書や最新の法令と違うときは、そちらを優先してください。</p>
+</div>
+<script>
+/*APP*/
+</script>
+</body>
+</html>
