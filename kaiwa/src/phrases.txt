@@ -1,0 +1,467 @@
+# 会話の元データ。2行1組（A=話しかける、B=返事）。{L} は学んでいる言語の名前に置き換わる。
+# e|英文|メモ   d|独文|読み|メモ   f|仏文|読み|メモ   =e =d =f は並べ替えで正解にする別の語順
+# x|この組の返事を選ぶ問題で、誤答に使う組の番号（場面.組）。返事として成り立たないものを選ぶ
+# 場面の順番と組の順番は番号（id）になるので、公開後は変えず、後ろに足す。
+## あいさつ
+A|こんにちは。お元気ですか？
+e|Hello. How are you?|
+d|Guten Tag. Wie geht es Ihnen?|グーテン ターク。ヴィー ゲート エス イーネン？|Tag＝日、wie＝どのように。友達には Wie geht's?
+f|Bonjour. Comment allez-vous ?|ボンジュール。コマンタレ ヴ？|comment＝どのように。友達には Ça va ?
+B|元気です、ありがとう。あなたは？
+e|I'm fine, thanks. And you?|
+d|Mir geht es gut, danke. Und Ihnen?|ミア ゲート エス グート、ダンケ。ウント イーネン？|gut＝よい、danke＝ありがとう、und＝そして
+f|Je vais bien, merci. Et vous ?|ジュ ヴェ ビヤン、メルスィ。エ ヴ？|bien＝よく、merci＝ありがとう、et＝そして、vous＝あなた
+x|6.1 4.5
+A|おはようございます。よく眠れましたか？
+e|Good morning. Did you sleep well?|
+d|Guten Morgen. Haben Sie gut geschlafen?|グーテン モルゲン。ハーベン ズィー グート ゲシュラーフェン？|Morgen＝朝、geschlafen＝眠った（schlafen の過去分詞）
+f|Bonjour. Vous avez bien dormi ?|ボンジュール。ヴザヴェ ビヤン ドルミ？|dormi＝眠った（dormir の過去分詞）。朝のあいさつも Bonjour
+B|はい、とてもよく眠れました。
+e|Yes, I slept very well.|slept は sleep の過去形
+d|Ja, ich habe sehr gut geschlafen.|ヤー、イヒ ハーベ ゼーア グート ゲシュラーフェン。|ja＝はい、ich＝私は、sehr＝とても
+f|Oui, j'ai très bien dormi.|ウィ、ジェ トレ ビヤン ドルミ。|oui＝はい、très＝とても
+x|5.2 6.3
+A|手伝ってくれて、ありがとうございます。
+e|Thank you for your help.|
+d|Vielen Dank für Ihre Hilfe.|フィーレン ダンク フューア イーレ ヒルフェ。|für＝〜のために、Hilfe＝助け
+f|Merci pour votre aide.|メルスィ プール ヴォートル エッド。|pour＝〜に対して、votre＝あなたの、aide＝助け
+B|どういたしまして。
+e|You're welcome.|
+d|Gern geschehen.|ゲルン ゲシェーエン。|gern＝喜んで。短く Gerne. でもよい
+f|Je vous en prie.|ジュ ヴザン プリ。|友達には De rien.
+x|2.1 5.5
+A|遅れてすみません。
+e|Sorry I'm late.|
+d|Entschuldigung, ich bin zu spät.|エントシュルディグング、イヒ ビン ツー シュペート。|zu spät＝遅すぎる
+f|Excusez-moi, je suis en retard.|エクスキュゼ モワ、ジュ スュイ アン ルタール。|en retard＝遅れて
+B|大丈夫ですよ。
+e|No problem.|
+d|Kein Problem.|カイン プロブレーム。|kein＝1つも〜ない
+f|Ce n'est pas grave.|ス ネ パ グラーヴ。|grave＝重大な。「大したことではない」
+x|10.3 5.2
+A|もう行かないと。また明日。
+e|I have to go. See you tomorrow.|have to＝〜しなければならない
+d|Ich muss los. Bis morgen.|イヒ ムス ロース。ビス モルゲン。|muss＝〜しなければ、bis＝〜まで、morgen＝明日
+f|Je dois y aller. À demain.|ジュ ドワ イ アレ。ア ドゥマン。|dois＝〜しなければ、aller＝行く、demain＝明日
+B|さようなら。よい一日を。
+e|Goodbye. Have a nice day.|
+d|Auf Wiedersehen. Schönen Tag noch.|アウフ ヴィーダーゼーエン。シェーネン ターク ノホ。|schön＝すてきな。友達には Tschüss!
+f|Au revoir. Bonne journée.|オ ルヴォワール。ボンヌ ジュルネ。|bonne＝よい、journée＝一日。友達には Salut !
+x|2.2 9.1
+## 自己紹介
+A|お名前は何ですか？
+e|What's your name?|
+d|Wie heißen Sie?|ヴィー ハイセン ズィー？|heißen＝〜という名前だ。Sie は「あなた」のていねいな形
+f|Comment vous appelez-vous ?|コマン ヴザプレ ヴ？|s'appeler＝〜という名前だ。vous は「あなた」のていねいな形
+B|私の名前はケンです。
+e|My name is Ken.|Ken を自分の名前に替えて言ってみましょう
+d|Ich heiße Ken.|イヒ ハイセ ケン。|Ken を自分の名前に替えて言ってみましょう
+f|Je m'appelle Ken.|ジュ マペル ケン。|Ken を自分の名前に替えて言ってみましょう
+x|4.1 6.2
+A|どちらのご出身ですか？
+e|Where are you from?|
+d|Woher kommen Sie?|ヴォヘーア コメン ズィー？|woher＝どこから、kommen＝来る
+f|Vous venez d'où ?|ヴ ヴネ ドゥー？|venir＝来る、d'où＝どこから
+B|日本から来ました。
+e|I'm from Japan.|
+d|Ich komme aus Japan.|イヒ コメ アウス ヤーパン。|aus＝〜から
+f|Je viens du Japon.|ジュ ヴィヤン デュ ジャポン。|du＝de＋le。Japon は男性名詞
+x|6.4 7.3
+A|日本語を話しますか？
+e|Do you speak Japanese?|
+d|Sprechen Sie Japanisch?|シュプレッヒェン ズィー ヤパーニッシュ？|sprechen＝話す。動詞を前に出すと質問になる
+f|Vous parlez japonais ?|ヴ パルレ ジャポネ？|parler＝話す。語尾を上げれば質問になる
+B|いいえ、残念ながら。
+e|No, unfortunately not.|
+d|Nein, leider nicht.|ナイン、ライダー ニヒト。|nein＝いいえ、leider＝残念ながら、nicht＝〜ない
+f|Non, malheureusement pas.|ノン、マルールーズマン パ。|non＝いいえ、malheureusement＝残念ながら
+x|6.5 4.1
+A|ここは初めてですか？
+e|Is this your first time here?|
+d|Sind Sie zum ersten Mal hier?|ズィント ズィー ツム エーアステン マール ヒーア？|zum ersten Mal＝初めて、hier＝ここ
+f|C'est votre première fois ici ?|セ ヴォートル プルミエール フォワ イスィ？|première fois＝1回目、ici＝ここ
+B|はい、昨日着きました。
+e|Yes, I arrived yesterday.|
+d|Ja, ich bin gestern angekommen.|ヤー、イヒ ビン ゲスターン アンゲコメン。|gestern＝昨日、ankommen＝着く
+f|Oui, je suis arrivé hier.|ウィ、ジュ スュイ アリヴェ イエール。|hier＝昨日。女性が書くときは arrivée（音は同じ）
+x|4.3 5.3
+A|お会いできてうれしいです。
+e|Nice to meet you.|
+d|Freut mich, Sie kennenzulernen.|フロイト ミヒ、ズィー ケネンツーレルネン。|freut mich＝うれしい、kennenlernen＝知り合う
+f|Enchanté de faire votre connaissance.|アンシャンテ ドゥ フェール ヴォートル コネサンス。|Enchanté. だけでもよい。女性が書くときは enchantée（音は同じ）
+B|こちらこそ。
+e|Nice to meet you, too.|
+d|Freut mich auch.|フロイト ミヒ アオホ。|auch＝〜もまた
+f|Moi de même.|モワ ドゥ メーム。|moi＝私、même＝同じ
+x|5.4 9.2
+## 聞き返す・困ったとき
+A|私の言うことがわかりますか？
+e|Do you understand me?|
+d|Verstehen Sie mich?|フェアシュテーエン ズィー ミヒ？|verstehen＝理解する、mich＝私を
+f|Vous me comprenez ?|ヴ ム コンプルネ？|comprendre＝理解する、me＝私を
+B|すみません、わかりません。
+e|Sorry, I don't understand.|
+d|Entschuldigung, ich verstehe nicht.|エントシュルディグング、イヒ フェアシュテーエ ニヒト。|nicht＝〜ない
+f|Désolé, je ne comprends pas.|デゾレ、ジュ ヌ コンプラン パ。|ne 〜 pas＝〜ない。女性が書くときは désolée（音は同じ）
+x|1.5 4.2
+A|もう一度言ってもらえますか？
+e|Could you say that again?|
+d|Können Sie das bitte wiederholen?|ケネン ズィー ダス ビッテ ヴィーダーホーレン？|bitte＝お願いします、wiederholen＝くり返す
+=d|Können Sie bitte das wiederholen?
+f|Vous pouvez répéter, s'il vous plaît ?|ヴ プヴェ レペテ、スィル ヴ プレ？|répéter＝くり返す、s'il vous plaît＝お願いします
+B|もちろん。ゆっくり話しますね。
+e|Of course. I'll speak slowly.|
+d|Natürlich. Ich spreche langsam.|ナテューアリヒ。イヒ シュプレッヒェ ラングザーム。|natürlich＝もちろん、langsam＝ゆっくり
+f|Bien sûr. Je vais parler lentement.|ビヤン スュール。ジュ ヴェ パルレ ラントマン。|bien sûr＝もちろん、lentement＝ゆっくり
+x|10.2 9.3
+A|これは{L}で何と言いますか？
+e|How do you say this in English?|
+d|Wie sagt man das auf Deutsch?|ヴィー ザークト マン ダス アウフ ドイチュ？|sagen＝言う、man＝人は、auf Deutsch＝ドイツ語で
+f|Comment dit-on ça en français ?|コマン ディトン サ アン フランセ？|dire＝言う、on＝人は、en français＝フランス語で
+B|「水」と言います。
+e|You say "water."|
+d|Man sagt „Wasser“.|マン ザークト ヴァッサー。|Wasser＝水
+f|On dit « eau ».|オン ディ オー。|eau＝水。3文字で「オー」と読む
+x|6.4 1.4
+A|何かお困りですか？
+e|Can I help you?|
+d|Kann ich Ihnen helfen?|カン イヒ イーネン ヘルフェン？|helfen＝助ける、Ihnen＝あなたに
+f|Je peux vous aider ?|ジュ プ ヴゼデ？|aider＝助ける、peux＝〜できる
+B|はい、道に迷いました。
+e|Yes, I'm lost.|
+d|Ja, ich habe mich verlaufen.|ヤー、イヒ ハーベ ミヒ フェアラオフェン。|sich verlaufen＝（歩いていて）道に迷う
+f|Oui, je suis perdu.|ウィ、ジュ スュイ ペルデュ。|perdu＝迷った。女性が書くときは perdue（音は同じ）
+x|1.3 8.3
+A|この単語はどういう意味ですか？
+e|What does this word mean?|
+d|Was bedeutet dieses Wort?|ヴァス ベドイテット ディーゼス ヴォルト？|was＝何、bedeuten＝意味する、Wort＝単語
+f|Que veut dire ce mot ?|ク ヴ ディール ス モ？|vouloir dire＝意味する、mot＝単語
+B|わかりません。調べてみましょう。
+e|I don't know. Let's look it up.|look up＝調べる
+d|Ich weiß es nicht. Schauen wir mal nach.|イヒ ヴァイス エス ニヒト。シャオエン ヴィーア マール ナーハ。|wissen＝知っている、nachschauen＝調べる
+f|Je ne sais pas. On va chercher.|ジュ ヌ セ パ。オン ヴァ シェルシェ。|savoir＝知っている、chercher＝探す・調べる
+x|7.3 9.5
+## カフェ・レストラン
+A|ご注文は何になさいますか？
+e|What would you like?|
+d|Was möchten Sie?|ヴァス メヒテン ズィー？|möchten＝〜がほしい（ていねい）
+f|Que désirez-vous ?|ク デズィレ ヴ？|que＝何を、désirer＝望む
+B|コーヒーを1つお願いします。
+e|I'd like a coffee, please.|I'd like は I want よりていねい
+d|Ich hätte gern einen Kaffee, bitte.|イヒ ヘッテ ゲルン アイネン カフェー、ビッテ。|Ich hätte gern 〜＝〜をいただきたい。注文の決まり文句
+f|Je voudrais un café, s'il vous plaît.|ジュ ヴドレ アン カフェ、スィル ヴ プレ。|Je voudrais 〜＝〜がほしいのですが。注文の決まり文句
+x|1.4 6.1
+A|この席は空いていますか？
+e|Is this seat free?|
+d|Ist dieser Platz frei?|イスト ディーザー プラッツ フライ？|Platz＝席、frei＝空いている
+f|Cette place est libre ?|セット プラス エ リーブル？|place＝席、libre＝空いている
+B|はい、どうぞおかけください。
+e|Yes, please sit down.|
+d|Ja, bitte setzen Sie sich.|ヤー、ビッテ ゼッツェン ズィー ズィヒ。|sich setzen＝座る
+f|Oui, asseyez-vous.|ウィ、アセイエ ヴ。|s'asseoir＝座る
+x|8.2 7.5
+A|おすすめは何ですか？
+e|What do you recommend?|
+d|Was empfehlen Sie?|ヴァス エンプフェーレン ズィー？|empfehlen＝すすめる
+f|Qu'est-ce que vous recommandez ?|ケス ク ヴ ルコマンデ？|qu'est-ce que＝何を、recommander＝すすめる
+B|本日のスープがとてもおいしいです。
+e|Today's soup is very good.|
+d|Die Tagessuppe ist sehr gut.|ディー ターゲスズッペ イスト ゼーア グート。|Tag（日）＋Suppe（スープ）＝日替わりスープ
+f|La soupe du jour est très bonne.|ラ スプ デュ ジュール エ トレ ボンヌ。|du jour＝本日の、bonne＝おいしい
+x|2.2 9.1
+A|お食事はお口に合いましたか？
+e|Did you enjoy your meal?|
+d|Hat es Ihnen geschmeckt?|ハット エス イーネン ゲシュメックト？|schmecken＝おいしいと感じられる
+f|Ça vous a plu ?|サ ヴザ プリュ？|plaire＝気に入る（plu は過去分詞）
+B|はい、とてもおいしかったです。
+e|Yes, it was delicious.|
+d|Ja, es war sehr lecker.|ヤー、エス ヴァー ゼーア レッカー。|war＝〜だった、lecker＝おいしい
+f|Oui, c'était délicieux.|ウィ、セテ デリスュー。|c'était＝〜だった、délicieux＝とてもおいしい
+x|6.5 3.4
+A|お会計をお願いします。
+e|The check, please.|イギリスでは The bill, please.
+d|Die Rechnung, bitte.|ディー レヒヌング、ビッテ。|Rechnung＝勘定書き
+f|L'addition, s'il vous plaît.|ラディスィヨン、スィル ヴ プレ。|addition＝勘定書き
+B|ご一緒ですか、別々ですか？
+e|Together or separate?|
+d|Zusammen oder getrennt?|ツザメン オーダー ゲトレント？|zusammen＝一緒に、oder＝または、getrennt＝別々に
+f|Ensemble ou séparément ?|アンサンブル ウ セパレマン？|ensemble＝一緒に、ou＝または、séparément＝別々に
+x|2.4 8.1
+## 買い物
+A|何かお探しですか？
+e|Are you looking for something?|look for＝探す
+d|Suchen Sie etwas?|ズーヘン ズィー エトヴァス？|suchen＝探す、etwas＝何か
+f|Vous cherchez quelque chose ?|ヴ シェルシェ ケルク ショーズ？|chercher＝探す、quelque chose＝何か
+B|見ているだけです、ありがとう。
+e|I'm just looking, thanks.|
+d|Ich schaue mich nur um, danke.|イヒ シャオエ ミヒ ヌーア ウム、ダンケ。|sich umschauen＝見て回る、nur＝〜だけ
+f|Je regarde seulement, merci.|ジュ ルギャルド スールマン、メルスィ。|regarder＝見る、seulement＝〜だけ
+x|10.3 6.4
+A|これはいくらですか？
+e|How much is this?|
+d|Wie viel kostet das?|ヴィー フィール コステット ダス？|wie viel＝どれだけ、kosten＝〜の値段だ
+f|C'est combien ?|セ コンビヤン？|combien＝どれだけ
+B|20ユーロです。
+e|It's twenty euros.|
+d|Das kostet zwanzig Euro.|ダス コステット ツヴァンツィヒ オイロ。|zwanzig＝20。Euro はドイツ語で「オイロ」
+f|Ça coûte vingt euros.|サ クート ヴァントゥロ。|coûter＝〜の値段だ、vingt＝20。続けて読むと t の音が出る
+x|3.4 2.5
+A|試着してもいいですか？
+e|Can I try this on?|try on＝試着する
+d|Kann ich das anprobieren?|カン イヒ ダス アンプロビーレン？|anprobieren＝試着する
+f|Je peux l'essayer ?|ジュ プ レセイエ？|essayer＝試す、l'＝それを
+B|はい、試着室はあちらです。
+e|Yes, the fitting room is over there.|
+d|Ja, die Umkleide ist dort drüben.|ヤー、ディー ウムクライデ イスト ドルト ドリューベン。|Umkleide＝試着室、dort drüben＝あちらに
+f|Oui, la cabine est là-bas.|ウィ、ラ カビーヌ エ ラバ。|cabine＝試着室、là-bas＝あちらに
+x|1.4 9.2
+A|これのもっと大きいサイズはありますか？
+e|Do you have this in a bigger size?|
+d|Haben Sie das auch größer?|ハーベン ズィー ダス アオホ グレーサー？|haben＝持っている、größer＝もっと大きい（groß の比較級）
+f|Vous l'avez en plus grand ?|ヴ ラヴェ アン プリュ グラン？|avoir＝持っている、plus grand＝もっと大きい
+B|いいえ、これが最後の1点です。
+e|No, this is the last one.|
+d|Nein, das ist das letzte Stück.|ナイン、ダス イスト ダス レッツテ シュテュック。|letzt＝最後の、Stück＝1個
+f|Non, c'est le dernier.|ノン、セ ル デルニエ。|dernier＝最後の。女性名詞の品物なら la dernière
+x|7.3 8.3
+A|カードで払えますか？
+e|Can I pay by card?|
+d|Kann ich mit Karte zahlen?|カン イヒ ミット カルテ ツァーレン？|mit＝〜で、zahlen＝払う
+f|Je peux payer par carte ?|ジュ プ ペイエ パール カルト？|payer＝払う、par＝〜で
+B|すみません、現金だけです。
+e|Sorry, cash only.|
+d|Tut mir leid, nur bar.|トゥート ミア ライト、ヌーア バール。|tut mir leid＝申し訳ない、bar＝現金で
+f|Désolé, seulement en espèces.|デゾレ、スールマン アネスペス。|en espèces＝現金で
+x|10.2 8.2
+## 道・乗り物
+A|すみません、駅はどこですか？
+e|Excuse me, where is the station?|
+d|Entschuldigung, wo ist der Bahnhof?|エントシュルディグング、ヴォー イスト デア バーンホーフ？|wo＝どこ、Bahnhof＝駅
+f|Excusez-moi, où est la gare ?|エクスキュゼ モワ、ウ エ ラ ギャール？|où＝どこ、gare＝駅
+B|まっすぐ行って、それから左です。
+e|Go straight, then turn left.|
+d|Gehen Sie geradeaus und dann links.|ゲーエン ズィー ゲラーデアオス ウント ダン リンクス。|geradeaus＝まっすぐ、dann＝それから、links＝左へ（右へは rechts）
+f|Allez tout droit, puis à gauche.|アレ トゥ ドロワ、ピュイ ア ゴーシュ。|tout droit＝まっすぐ、puis＝それから、à gauche＝左へ（右へは à droite）
+x|5.2 10.1
+A|ここから遠いですか？
+e|Is it far from here?|
+d|Ist es weit von hier?|イスト エス ヴァイト フォン ヒーア？|weit＝遠い、von＝〜から
+f|C'est loin d'ici ?|セ ロワン ディスィ？|loin＝遠い、d'ici＝ここから
+B|いいえ、歩いて5分です。
+e|No, it's a five-minute walk.|
+d|Nein, es sind fünf Minuten zu Fuß.|ナイン、エス ズィント フュンフ ミヌーテン ツー フース。|fünf＝5、zu Fuß＝歩いて
+f|Non, c'est à cinq minutes à pied.|ノン、セタ サン ミニュット ア ピエ。|cinq＝5、à pied＝歩いて
+x|5.5 8.5
+A|このバスは中心街へ行きますか？
+e|Does this bus go downtown?|イギリスでは go to the city centre
+d|Fährt dieser Bus ins Zentrum?|フェーアト ディーザー ブス インス ツェントルム？|fahren＝（乗り物が）行く、ins＝in＋das
+f|Ce bus va au centre-ville ?|ス ビュス ヴァ オ サントル ヴィル？|aller＝行く（va）、centre-ville＝中心街
+B|いいえ、2番のバスに乗ってください。
+e|No, take bus number two.|
+d|Nein, nehmen Sie die Linie zwei.|ナイン、ネーメン ズィー ディー リーニエ ツヴァイ。|nehmen＝取る・乗る、Linie zwei＝2番の路線
+f|Non, prenez le bus numéro deux.|ノン、プルネ ル ビュス ニュメロ ドゥー。|prendre＝取る・乗る、deux＝2
+x|4.4 2.3
+A|次の電車は何時ですか？
+e|What time is the next train?|
+d|Wann fährt der nächste Zug?|ヴァン フェーアト デア ネーヒステ ツーク？|wann＝いつ、nächst＝次の、Zug＝電車
+f|À quelle heure est le prochain train ?|ア ケルール エ ル プロシャン トラン？|quelle heure＝何時、prochain＝次の
+B|10分後に出ます。
+e|It leaves in ten minutes.|
+d|Er fährt in zehn Minuten.|エア フェーアト イン ツェーン ミヌーテン。|zehn＝10。Zug は男性名詞なので er で受ける
+f|Il part dans dix minutes.|イル パール ダン ディ ミニュット。|partir＝出発する、dans＝〜後に、dix＝10
+x|4.1 5.4
+A|どこで降りればいいですか？
+e|Where should I get off?|get off＝降りる
+d|Wo muss ich aussteigen?|ヴォー ムス イヒ アオスシュタイゲン？|aussteigen＝降りる（乗るは einsteigen）
+f|Je dois descendre où ?|ジュ ドワ デサンドル ウ？|descendre＝降りる、où＝どこ
+B|次の停留所です。
+e|At the next stop.|
+d|An der nächsten Haltestelle.|アン デア ネーヒステン ハルテシュテレ。|Haltestelle＝停留所
+f|Au prochain arrêt.|オ プロシェナレ。|arrêt＝停留所
+x|1.2 7.2
+## 友達と約束する
+A|土曜日、時間ある？
+e|Are you free on Saturday?|
+d|Hast du am Samstag Zeit?|ハスト ドゥー アム ザムスターク ツァイト？|Zeit＝時間。友達には du（親しい「あなた」）を使う
+f|Tu es libre samedi ?|テュ エ リーブル サムディ？|samedi＝土曜日。友達には tu（親しい「あなた」）を使う
+B|うん、午後は空いているよ。
+e|Yes, I'm free in the afternoon.|
+d|Ja, am Nachmittag habe ich Zeit.|ヤー、アム ナーハミッターク ハーベ イヒ ツァイト。|Nachmittag＝午後。動詞（habe）は文の2番目に置く
+=d|Ja, ich habe am Nachmittag Zeit.
+f|Oui, je suis libre l'après-midi.|ウィ、ジュ スュイ リーブル ラプレ ミディ。|après-midi＝午後
+x|1.3 4.3
+A|映画に行かない？
+e|Shall we go to the movies?|
+d|Wollen wir ins Kino gehen?|ヴォレン ヴィーア インス キーノ ゲーエン？|Wollen wir 〜?＝〜しない？、Kino＝映画館
+f|On va au cinéma ?|オン ヴァ オ スィネマ？|on＝私たち（話し言葉）、va＝行く
+B|いい考えだね！
+e|Good idea!|
+d|Gute Idee!|グーテ イデー！|gut＝よい、Idee＝考え
+f|Bonne idée !|ボニデ！|bonne＝よい、idée＝考え
+x|9.2 5.2
+A|何時に会う？
+e|What time shall we meet?|
+d|Um wie viel Uhr treffen wir uns?|ウム ヴィー フィール ウーア トレッフェン ヴィーア ウンス？|um 〜 Uhr＝〜時に、sich treffen＝会う
+f|On se voit à quelle heure ?|オン ス ヴォワ ア ケルール？|se voir＝会う、quelle heure＝何時
+B|3時に駅の前で。
+e|At three in front of the station.|
+d|Um drei Uhr vor dem Bahnhof.|ウム ドライ ウーア フォーア デム バーンホーフ。|drei＝3、vor＝〜の前で
+f|À trois heures devant la gare.|ア トロワズール ドゥヴァン ラ ギャール。|trois＝3、devant＝〜の前で
+x|2.2 8.2
+A|今どこにいるの？
+e|Where are you now?|
+d|Wo bist du gerade?|ヴォー ビスト ドゥー ゲラーデ？|gerade＝ちょうど今
+f|Tu es où maintenant ?|テュ エ ウ マントナン？|maintenant＝今
+B|もうすぐ着くよ。
+e|I'm almost there.|almost＝ほとんど
+d|Ich bin gleich da.|イヒ ビン グライヒ ダー。|gleich＝すぐに、da＝そこに
+f|Je suis bientôt là.|ジュ スュイ ビヤント ラ。|bientôt＝もうすぐ、là＝そこに
+x|5.4 10.5
+A|また近いうちに会える？
+e|Can we meet again soon?|
+d|Können wir uns bald wiedersehen?|ケネン ヴィーア ウンス バルト ヴィーダーゼーエン？|bald＝近いうちに、wiedersehen＝また会う
+f|On peut se revoir bientôt ?|オン プ ス ルヴォワール ビヤント？|se revoir＝また会う
+B|もちろん。電話するね。
+e|Of course. I'll call you.|
+d|Klar. Ich rufe dich an.|クラー。イヒ ルーフェ ディヒ アン。|anrufen＝電話する。an が文の最後に離れる
+f|Bien sûr. Je t'appelle.|ビヤン スュール。ジュ タペル。|appeler＝電話する・呼ぶ、t'＝君に
+x|9.1 6.3
+## 雑談（天気・休日・趣味）
+A|今日はいい天気ですね。
+e|Nice weather today, isn't it?|
+d|Schönes Wetter heute, nicht wahr?|シェーネス ヴェッター ホイテ、ニヒト ヴァール？|Wetter＝天気、heute＝今日、nicht wahr?＝〜ですよね
+f|Il fait beau aujourd'hui, non ?|イル フェ ボ オジュルデュイ、ノン？|il fait beau＝天気がよい、aujourd'hui＝今日
+B|ええ、でも明日は雨になりそうです。
+e|Yes, but it's going to rain tomorrow.|
+d|Ja, aber morgen soll es regnen.|ヤー、アーバー モルゲン ゾル エス レーグネン。|aber＝でも、regnen＝雨が降る、soll＝〜だそうだ
+=d|Ja, aber es soll morgen regnen.
+f|Oui, mais il va pleuvoir demain.|ウィ、メ イル ヴァ プルヴォワール ドゥマン。|mais＝でも、pleuvoir＝雨が降る
+x|3.4 10.1
+A|週末は何をしましたか？
+e|What did you do over the weekend?|
+d|Was haben Sie am Wochenende gemacht?|ヴァス ハーベン ズィー アム ヴォッヘンエンデ ゲマハト？|Wochenende＝週末、machen＝する
+f|Qu'est-ce que vous avez fait ce week-end ?|ケス ク ヴザヴェ フェ ス ウィケンド？|faire＝する（fait は過去分詞）
+B|友達と料理をしました。
+e|I cooked with friends.|
+d|Ich habe mit Freunden gekocht.|イヒ ハーベ ミット フロインデン ゲコホト。|mit＝〜と、Freunde＝友達（複数）、kochen＝料理する
+f|J'ai cuisiné avec des amis.|ジェ キュイズィネ アヴェック デザミ。|cuisiner＝料理する、avec＝〜と、amis＝友達（複数）
+x|6.1 4.2
+A|空いた時間は何をするのが好きですか？
+e|What do you like to do in your free time?|
+d|Was machen Sie gern in Ihrer Freizeit?|ヴァス マッヘン ズィー ゲルン イン イーラー フライツァイト？|gern＝好んで、Freizeit＝空いた時間
+f|Qu'est-ce que vous aimez faire pendant votre temps libre ?|ケス ク ヴゼメ フェール パンダン ヴォートル タン リーブル？|aimer＝好きだ、temps libre＝空いた時間
+B|音楽を聴くのが好きです。
+e|I like listening to music.|
+d|Ich höre gern Musik.|イヒ ヘーレ ゲルン ムズィーク。|hören＝聴く。動詞＋gern で「〜するのが好き」
+f|J'aime écouter de la musique.|ジェム エクテ ドゥ ラ ミュズィック。|écouter＝聴く。aimer＋動詞で「〜するのが好き」
+x|5.5 2.4
+A|日本に行ったことはありますか？
+e|Have you ever been to Japan?|
+d|Waren Sie schon einmal in Japan?|ヴァーレン ズィー ショーン アインマール イン ヤーパン？|schon einmal＝これまでに一度
+f|Vous êtes déjà allé au Japon ?|ヴゼット デジャ アレ オ ジャポン？|déjà＝これまでに。相手が女性なら allée と書く（音は同じ）
+B|まだですが、行ってみたいです。
+e|Not yet, but I'd like to go.|
+d|Noch nicht, aber ich würde gern hinfahren.|ノホ ニヒト、アーバー イヒ ヴュルデ ゲルン ヒンファーレン。|noch nicht＝まだ〜ない、hinfahren＝そこへ行く
+f|Pas encore, mais j'aimerais y aller.|パザンコール、メ ジェムレ イ アレ。|pas encore＝まだ〜ない、j'aimerais＝〜したいのですが、y＝そこへ
+x|6.5 2.1
+A|この音楽は好きですか？
+e|Do you like this music?|
+d|Mögen Sie diese Musik?|メーゲン ズィー ディーゼ ムズィーク？|mögen＝好きだ
+f|Vous aimez cette musique ?|ヴゼメ セット ミュズィック？|cette＝この
+B|はい、とても気に入っています。
+e|Yes, I like it a lot.|
+d|Ja, sie gefällt mir sehr.|ヤー、ズィー ゲフェルト ミア ゼーア。|gefallen＝気に入る。Musik は女性名詞なので sie で受ける
+f|Oui, elle me plaît beaucoup.|ウィ、エル ム プレ ボクー。|plaire＝気に入る、beaucoup＝とても
+x|9.3 6.2
+## 体調
+A|どうしましたか？
+e|What's wrong?|
+d|Was ist los?|ヴァス イスト ロース？|くだけた言い方にも、心配して聞くときにも使う
+f|Qu'est-ce qui ne va pas ?|ケス キ ヌ ヴァ パ？|ne va pas＝うまくいっていない
+B|頭が痛いです。
+e|I have a headache.|
+d|Ich habe Kopfschmerzen.|イヒ ハーベ コプフシュメルツェン。|Kopf＝頭、Schmerzen＝痛み
+f|J'ai mal à la tête.|ジェ マル ア ラ テット。|avoir mal à 〜＝〜が痛い、tête＝頭
+x|1.3 6.4
+A|熱はありますか？
+e|Do you have a fever?|
+d|Haben Sie Fieber?|ハーベン ズィー フィーバー？|Fieber＝熱
+f|Vous avez de la fièvre ?|ヴザヴェ ドゥ ラ フィエーヴル？|fièvre＝熱
+B|はい、昨日からです。
+e|Yes, since yesterday.|
+d|Ja, seit gestern.|ヤー、ザイト ゲスターン。|seit＝〜以来
+f|Oui, depuis hier.|ウィ、ドゥピュイ イエール。|depuis＝〜以来
+x|7.2 4.5
+A|この近くに薬局はありますか？
+e|Is there a pharmacy near here?|
+d|Gibt es hier in der Nähe eine Apotheke?|ギープト エス ヒーア イン デア ネーエ アイネ アポテーケ？|es gibt＝〜がある、in der Nähe＝近くに
+f|Il y a une pharmacie près d'ici ?|イリヤ ユヌ ファルマスィ プレ ディスィ？|il y a＝〜がある、près d'ici＝この近くに
+B|はい、角に1軒あります。
+e|Yes, there's one on the corner.|
+d|Ja, an der Ecke ist eine.|ヤー、アン デア エッケ イスト アイネ。|Ecke＝角
+f|Oui, il y en a une au coin.|ウィ、イリヤナ ユヌ オ コワン。|coin＝角、en＝それ（薬局）の中の
+x|1.2 8.3
+A|疲れているみたいだね。
+e|You look tired.|
+d|Du siehst müde aus.|ドゥー ズィースト ミューデ アオス。|aussehen＝〜のように見える。aus が最後に離れる
+f|Tu as l'air fatigué.|テュ ア レール ファティゲ。|avoir l'air＝〜のように見える。相手が女性なら fatiguée とも書く（音は同じ）
+B|うん、あまり寝ていないんだ。
+e|Yes, I didn't sleep much.|
+d|Ja, ich habe nicht viel geschlafen.|ヤー、イヒ ハーベ ニヒト フィール ゲシュラーフェン。|nicht viel＝あまり〜ない
+f|Oui, je n'ai pas beaucoup dormi.|ウィ、ジュ ネ パ ボクー ドルミ。|pas beaucoup＝あまり〜ない
+x|5.2 6.5
+A|お大事に。
+e|Get well soon.|
+d|Gute Besserung.|グーテ ベッセルング。|Besserung＝よくなること
+f|Bon rétablissement.|ボン レタブリスマン。|rétablissement＝回復
+B|ありがとう。もう良くなってきました。
+e|Thanks. I already feel better.|
+d|Danke. Es geht mir schon besser.|ダンケ。エス ゲート ミア ショーン ベッサー。|schon＝もう、besser＝もっとよく
+f|Merci. Je vais déjà mieux.|メルスィ。ジュ ヴェ デジャ ミユー。|déjà＝もう、mieux＝もっとよく
+x|7.3 5.3
+## 仕事・家族・住まい
+A|お仕事は何をされていますか？
+e|What do you do for a living?|for a living＝生計のために
+d|Was machen Sie beruflich?|ヴァス マッヘン ズィー ベルーフリヒ？|beruflich＝仕事では
+f|Qu'est-ce que vous faites dans la vie ?|ケス ク ヴ フェット ダン ラ ヴィ？|直訳は「人生で何をしていますか」。仕事をたずねる決まり文句
+B|会社で働いています。
+e|I work for a company.|
+d|Ich arbeite in einer Firma.|イヒ アルバイテ イン アイナー フィルマ。|arbeiten＝働く、Firma＝会社
+f|Je travaille dans une entreprise.|ジュ トラヴァイユ ダンズュナントルプリーズ。|travailler＝働く、entreprise＝会社
+x|1.4 7.5
+A|ごきょうだいはいますか？
+e|Do you have any brothers or sisters?|
+d|Haben Sie Geschwister?|ハーベン ズィー ゲシュヴィスター？|Geschwister＝兄弟姉妹
+f|Vous avez des frères et sœurs ?|ヴザヴェ デ フレール エ スール？|frère＝兄弟、sœur＝姉妹
+B|はい、姉が1人います。
+e|Yes, I have an older sister.|
+d|Ja, ich habe eine ältere Schwester.|ヤー、イヒ ハーベ アイネ エルテレ シュヴェスター。|älter＝年上の、Schwester＝姉妹
+f|Oui, j'ai une grande sœur.|ウィ、ジェ ユヌ グランド スール。|grande sœur＝姉（妹は petite sœur）
+x|9.2 4.1
+A|どこに住んでいますか？
+e|Where do you live?|
+d|Wo wohnen Sie?|ヴォー ヴォーネン ズィー？|wohnen＝住む
+f|Vous habitez où ?|ヴザビテ ウ？|habiter＝住む。où（どこ）を後ろに置くのは話し言葉
+B|小さな町に住んでいます。
+e|I live in a small town.|
+d|Ich wohne in einer kleinen Stadt.|イヒ ヴォーネ イン アイナー クライネン シュタット。|klein＝小さい、Stadt＝町
+f|J'habite dans une petite ville.|ジャビット ダンズュヌ プティット ヴィル。|petit＝小さい、ville＝町
+x|3.2 9.1
+A|お仕事は気に入っていますか？
+e|Do you like your job?|
+d|Gefällt Ihnen Ihre Arbeit?|ゲフェルト イーネン イーレ アルバイト？|gefallen＝気に入る、Arbeit＝仕事
+f|Votre travail vous plaît ?|ヴォートル トラヴァイユ ヴ プレ？|travail＝仕事、plaire＝気に入る
+B|はい、でも忙しいです。
+e|Yes, but I'm busy.|
+d|Ja, aber ich habe viel zu tun.|ヤー、アーバー イヒ ハーベ フィール ツー トゥーン。|viel zu tun＝することがたくさん
+f|Oui, mais j'ai beaucoup de travail.|ウィ、メ ジェ ボクー ドゥ トラヴァイユ。|beaucoup de 〜＝たくさんの〜
+x|6.4 2.2
+A|なぜ{L}を勉強しているのですか？
+e|Why are you learning English?|
+d|Warum lernen Sie Deutsch?|ヴァルム レルネン ズィー ドイチュ？|warum＝なぜ、lernen＝学ぶ
+f|Pourquoi apprenez-vous le français ?|プルコワ アプルネ ヴ ル フランセ？|pourquoi＝なぜ、apprendre＝学ぶ
+B|旅行が好きだからです。
+e|Because I like to travel.|
+d|Weil ich gern reise.|ヴァイル イヒ ゲルン ライゼ。|weil＝なぜなら。weil の文では動詞が最後にくる
+f|Parce que j'aime voyager.|パルス ク ジェム ヴォワイヤジェ。|parce que＝なぜなら、voyager＝旅行する
+x|4.5 6.1

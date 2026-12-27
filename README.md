@@ -10,6 +10,7 @@
 - `chiri/` 観光地理ワーク
 - `cruise/` クルーズ・コンサルタント（元データは `cruise/src/`、`python3 cruise/src/build.py` で作り直す）
 - `sekaken/` 世界遺産検定2級
+- `kaiwa/` 日常会話ドリル（英語・ドイツ語・フランス語）。試験用ではない。`kaiwa/src/phrases.txt` に会話を足し、`python3 kaiwa/src/build.py` で作り直す。場面も組も後ろに足す（番号が記録の id になる）
 - `keiri1/` 建設業経理士1級（財務諸表・財務分析・原価計算）
 - `shiwake/` 建設業経理士（仕訳ドリル）の写し
 

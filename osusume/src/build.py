@@ -32,6 +32,8 @@ def rows(path):
 names, field = {}, {}
 for _, line in rows(ROOT / 'src100/list.txt'):
     slug, name, f = line.split('|')[:3]
+    if slug == 'kaiwa':  # 試験ではないので診断に出さない
+        continue
     names[slug], field[slug] = name, f
 
 # 参考資料ページのリンク集から、公式サイト（なければ最初のリンク）を取る

@@ -32,6 +32,8 @@ drills = {}
 for line in (ROOT / 'src100/list.txt').read_text(encoding='utf-8').splitlines():
     if line.strip() and not line.startswith('#'):
         slug, name, field = line.split('|')[:3]
+        if slug == 'kaiwa':  # 試験ではないので載せない
+            continue
         drills[slug] = (name, field)
 
 items, org, shared, field, seen = [], None, [], None, set()

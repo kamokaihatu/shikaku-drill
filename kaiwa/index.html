@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>日常会話ドリル（英語・ドイツ語・フランス語）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--onacc:#fff;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--onacc:#10201d;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.6;padding:max(10px,env(safe-area-inset-top)) 12px 32px}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:17px;margin:2px 0 10px}
+h2{font-size:16px;margin:20px 0 6px}
+p{margin:0 0 10px}
+a{color:var(--acc)}
+.home{font-size:13px;font-weight:400;margin-right:8px}
+button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
+button{cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:8px}
+.seg button{flex:1;border:0;border-radius:0;padding:8px 2px}
+.seg button:focus-visible{outline-offset:-3px}
+.seg [aria-pressed=true]{background:var(--acc);color:var(--onacc);font-weight:700}
+.main{width:100%;background:var(--acc);color:var(--onacc);border-color:var(--acc);font-weight:700;min-height:50px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+.small{font-size:13px;color:var(--sub)}
+.big{font-size:22px;font-weight:700;line-height:1.4;margin:0 0 4px;overflow-wrap:anywhere}
+.kana{font-size:14px;color:var(--sub);margin:0 0 6px}
+.ja{font-size:17px;margin:0 0 6px}
+.memo{font-size:14px;color:var(--sub);margin:0 0 12px}
+.ask{font-weight:700;margin:0 0 10px}
+.opts{display:grid;gap:8px;margin-bottom:12px}
+.opts button{text-align:left}
+.opts button:disabled{opacity:.75}
+.opts .good,.opts .good:disabled{border-color:var(--ok);background:var(--okbg);opacity:1}
+.opts .bad,.opts .bad:disabled{border-color:var(--ng);background:var(--ngbg);opacity:1}
+.play{display:flex;gap:8px;margin-bottom:12px}
+.play button{flex:1}
+.line{min-height:58px;border:1px dashed var(--sub);border-radius:10px;padding:6px;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.pool{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;min-height:44px}
+.chip.used{visibility:hidden}
+.res{border-top:1px solid var(--line);margin-top:4px;padding-top:12px}
+.res .r{font-weight:700;margin:0 0 6px}
+.ok .r{color:var(--ok)}.ng .r{color:var(--ng)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:var(--acc)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.top button{min-height:36px;padding:4px 12px;font-size:14px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.row.b{padding-left:18px}
+.row p{margin:0}
+.row .t{font-weight:700;overflow-wrap:anywhere}
+.warnbox{border:1px solid var(--ng);background:var(--ngbg);border-radius:10px;padding:10px 12px;margin:12px 0;font-size:14px}
+.set label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0}
+.set select{max-width:62%}
+.set input{width:22px;height:22px;accent-color:var(--acc)}
+textarea{width:100%;min-height:90px;font:inherit;font-size:13px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}
+summary{cursor:pointer;padding:10px 0;font-weight:700}
+.foot{margin-top:20px;font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>日常会話ドリル</h1>
+<div id="nav">
+<div class="seg" id="langs" role="group" aria-label="言語"></div>
+<div class="seg" id="tabs" role="group" aria-label="画面"></div>
+</div>
+<div id="warn" class="warnbox" hidden></div>
+<main id="main"></main>
+<div class="foot" id="foot">例文は自作です。Claude（AI）が作成し、各言語を母語とする人の確認は受けていません。カタカナの読みは目安なので、音声を手本にしてください。音声は端末の読み上げ機能を使います。記録はこの端末のブラウザの中だけに残ります。</div>
+</div>
+<script>
+"use strict";
+var DATA=[{"name":"あいさつ","pairs":[{"a":{"id":"0101a","ja":"こんにちは。お元気ですか？","e":{"t":"Hello. How are you?","k":"","n":"","alt":[]},"d":{"t":"Guten Tag. Wie geht es Ihnen?","k":"グーテン ターク。ヴィー ゲート エス イーネン？","n":"Tag＝日、wie＝どのように。友達には Wie geht's?","alt":[]},"f":{"t":"Bonjour. Comment allez-vous ?","k":"ボンジュール。コマンタレ ヴ？","n":"comment＝どのように。友達には Ça va ?","alt":[]}},"b":{"id":"0101b","ja":"元気です、ありがとう。あなたは？","e":{"t":"I'm fine, thanks. And you?","k":"","n":"","alt":[]},"d":{"t":"Mir geht es gut, danke. Und Ihnen?","k":"ミア ゲート エス グート、ダンケ。ウント イーネン？","n":"gut＝よい、danke＝ありがとう、und＝そして","alt":[]},"f":{"t":"Je vais bien, merci. Et vous ?","k":"ジュ ヴェ ビヤン、メルスィ。エ ヴ？","n":"bien＝よく、merci＝ありがとう、et＝そして、vous＝あなた","alt":[]}},"x":["0601b","0405b"]},{"a":{"id":"0102a","ja":"おはようございます。よく眠れましたか？","e":{"t":"Good morning. Did you sleep well?","k":"","n":"","alt":[]},"d":{"t":"Guten Morgen. Haben Sie gut geschlafen?","k":"グーテン モルゲン。ハーベン ズィー グート ゲシュラーフェン？","n":"Morgen＝朝、geschlafen＝眠った（schlafen の過去分詞）","alt":[]},"f":{"t":"Bonjour. Vous avez bien dormi ?","k":"ボンジュール。ヴザヴェ ビヤン ドルミ？","n":"dormi＝眠った（dormir の過去分詞）。朝のあいさつも Bonjour","alt":[]}},"b":{"id":"0102b","ja":"はい、とてもよく眠れました。","e":{"t":"Yes, I slept very well.","k":"","n":"slept は sleep の過去形","alt":[]},"d":{"t":"Ja, ich habe sehr gut geschlafen.","k":"ヤー、イヒ ハーベ ゼーア グート ゲシュラーフェン。","n":"ja＝はい、ich＝私は、sehr＝とても","alt":[]},"f":{"t":"Oui, j’ai très bien dormi.","k":"ウィ、ジェ トレ ビヤン ドルミ。","n":"oui＝はい、très＝とても","alt":[]}},"x":["0502b","0603b"]},{"a":{"id":"0103a","ja":"手伝ってくれて、ありがとうございます。","e":{"t":"Thank you for your help.","k":"","n":"","alt":[]},"d":{"t":"Vielen Dank für Ihre Hilfe.","k":"フィーレン ダンク フューア イーレ ヒルフェ。","n":"für＝〜のために、Hilfe＝助け","alt":[]},"f":{"t":"Merci pour votre aide.","k":"メルスィ プール ヴォートル エッド。","n":"pour＝〜に対して、votre＝あなたの、aide＝助け","alt":[]}},"b":{"id":"0103b","ja":"どういたしまして。","e":{"t":"You're welcome.","k":"","n":"","alt":[]},"d":{"t":"Gern geschehen.","k":"ゲルン ゲシェーエン。","n":"gern＝喜んで。短く Gerne. でもよい","alt":[]},"f":{"t":"Je vous en prie.","k":"ジュ ヴザン プリ。","n":"友達には De rien.","alt":[]}},"x":["0201b","0505b"]},{"a":{"id":"0104a","ja":"遅れてすみません。","e":{"t":"Sorry I'm late.","k":"","n":"","alt":[]},"d":{"t":"Entschuldigung, ich bin zu spät.","k":"エントシュルディグング、イヒ ビン ツー シュペート。","n":"zu spät＝遅すぎる","alt":[]},"f":{"t":"Excusez-moi, je suis en retard.","k":"エクスキュゼ モワ、ジュ スュイ アン ルタール。","n":"en retard＝遅れて","alt":[]}},"b":{"id":"0104b","ja":"大丈夫ですよ。","e":{"t":"No problem.","k":"","n":"","alt":[]},"d":{"t":"Kein Problem.","k":"カイン プロブレーム。","n":"kein＝1つも〜ない","alt":[]},"f":{"t":"Ce n’est pas grave.","k":"ス ネ パ グラーヴ。","n":"grave＝重大な。「大したことではない」","alt":[]}},"x":["1003b","0502b"]},{"a":{"id":"0105a","ja":"もう行かないと。また明日。","e":{"t":"I have to go. See you tomorrow.","k":"","n":"have to＝〜しなければならない","alt":[]},"d":{"t":"Ich muss los. Bis morgen.","k":"イヒ ムス ロース。ビス モルゲン。","n":"muss＝〜しなければ、bis＝〜まで、morgen＝明日","alt":[]},"f":{"t":"Je dois y aller. À demain.","k":"ジュ ドワ イ アレ。ア ドゥマン。","n":"dois＝〜しなければ、aller＝行く、demain＝明日","alt":[]}},"b":{"id":"0105b","ja":"さようなら。よい一日を。","e":{"t":"Goodbye. Have a nice day.","k":"","n":"","alt":[]},"d":{"t":"Auf Wiedersehen. Schönen Tag noch.","k":"アウフ ヴィーダーゼーエン。シェーネン ターク ノホ。","n":"schön＝すてきな。友達には Tschüss!","alt":[]},"f":{"t":"Au revoir. Bonne journée.","k":"オ ルヴォワール。ボンヌ ジュルネ。","n":"bonne＝よい、journée＝一日。友達には Salut !","alt":[]}},"x":["0202b","0901b"]}]},{"name":"自己紹介","pairs":[{"a":{"id":"0201a","ja":"お名前は何ですか？","e":{"t":"What's your name?","k":"","n":"","alt":[]},"d":{"t":"Wie heißen Sie?","k":"ヴィー ハイセン ズィー？","n":"heißen＝〜という名前だ。Sie は「あなた」のていねいな形","alt":[]},"f":{"t":"Comment vous appelez-vous ?","k":"コマン ヴザプレ ヴ？","n":"s'appeler＝〜という名前だ。vous は「あなた」のていねいな形","alt":[]}},"b":{"id":"0201b","ja":"私の名前はケンです。","e":{"t":"My name is Ken.","k":"","n":"Ken を自分の名前に替えて言ってみましょう","alt":[]},"d":{"t":"Ich heiße Ken.","k":"イヒ ハイセ ケン。","n":"Ken を自分の名前に替えて言ってみましょう","alt":[]},"f":{"t":"Je m’appelle Ken.","k":"ジュ マペル ケン。","n":"Ken を自分の名前に替えて言ってみましょう","alt":[]}},"x":["0401b","0602b"]},{"a":{"id":"0202a","ja":"どちらのご出身ですか？","e":{"t":"Where are you from?","k":"","n":"","alt":[]},"d":{"t":"Woher kommen Sie?","k":"ヴォヘーア コメン ズィー？","n":"woher＝どこから、kommen＝来る","alt":[]},"f":{"t":"Vous venez d’où ?","k":"ヴ ヴネ ドゥー？","n":"venir＝来る、d'où＝どこから","alt":[]}},"b":{"id":"0202b","ja":"日本から来ました。","e":{"t":"I'm from Japan.","k":"","n":"","alt":[]},"d":{"t":"Ich komme aus Japan.","k":"イヒ コメ アウス ヤーパン。","n":"aus＝〜から","alt":[]},"f":{"t":"Je viens du Japon.","k":"ジュ ヴィヤン デュ ジャポン。","n":"du＝de＋le。Japon は男性名詞","alt":[]}},"x":["0604b","0703b"]},{"a":{"id":"0203a","ja":"日本語を話しますか？","e":{"t":"Do you speak Japanese?","k":"","n":"","alt":[]},"d":{"t":"Sprechen Sie Japanisch?","k":"シュプレッヒェン ズィー ヤパーニッシュ？","n":"sprechen＝話す。動詞を前に出すと質問になる","alt":[]},"f":{"t":"Vous parlez japonais ?","k":"ヴ パルレ ジャポネ？","n":"parler＝話す。語尾を上げれば質問になる","alt":[]}},"b":{"id":"0203b","ja":"いいえ、残念ながら。","e":{"t":"No, unfortunately not.","k":"","n":"","alt":[]},"d":{"t":"Nein, leider nicht.","k":"ナイン、ライダー ニヒト。","n":"nein＝いいえ、leider＝残念ながら、nicht＝〜ない","alt":[]},"f":{"t":"Non, malheureusement pas.","k":"ノン、マルールーズマン パ。","n":"non＝いいえ、malheureusement＝残念ながら","alt":[]}},"x":["0605b","0401b"]},{"a":{"id":"0204a","ja":"ここは初めてですか？","e":{"t":"Is this your first time here?","k":"","n":"","alt":[]},"d":{"t":"Sind Sie zum ersten Mal hier?","k":"ズィント ズィー ツム エーアステン マール ヒーア？","n":"zum ersten Mal＝初めて、hier＝ここ","alt":[]},"f":{"t":"C’est votre première fois ici ?","k":"セ ヴォートル プルミエール フォワ イスィ？","n":"première fois＝1回目、ici＝ここ","alt":[]}},"b":{"id":"0204b","ja":"はい、昨日着きました。","e":{"t":"Yes, I arrived yesterday.","k":"","n":"","alt":[]},"d":{"t":"Ja, ich bin gestern angekommen.","k":"ヤー、イヒ ビン ゲスターン アンゲコメン。","n":"gestern＝昨日、ankommen＝着く","alt":[]},"f":{"t":"Oui, je suis arrivé hier.","k":"ウィ、ジュ スュイ アリヴェ イエール。","n":"hier＝昨日。女性が書くときは arrivée（音は同じ）","alt":[]}},"x":["0403b","0503b"]},{"a":{"id":"0205a","ja":"お会いできてうれしいです。","e":{"t":"Nice to meet you.","k":"","n":"","alt":[]},"d":{"t":"Freut mich, Sie kennenzulernen.","k":"フロイト ミヒ、ズィー ケネンツーレルネン。","n":"freut mich＝うれしい、kennenlernen＝知り合う","alt":[]},"f":{"t":"Enchanté de faire votre connaissance.","k":"アンシャンテ ドゥ フェール ヴォートル コネサンス。","n":"Enchanté. だけでもよい。女性が書くときは enchantée（音は同じ）","alt":[]}},"b":{"id":"0205b","ja":"こちらこそ。","e":{"t":"Nice to meet you, too.","k":"","n":"","alt":[]},"d":{"t":"Freut mich auch.","k":"フロイト ミヒ アオホ。","n":"auch＝〜もまた","alt":[]},"f":{"t":"Moi de même.","k":"モワ ドゥ メーム。","n":"moi＝私、même＝同じ","alt":[]}},"x":["0504b","0902b"]}]},{"name":"聞き返す・困ったとき","pairs":[{"a":{"id":"0301a","ja":"私の言うことがわかりますか？","e":{"t":"Do you understand me?","k":"","n":"","alt":[]},"d":{"t":"Verstehen Sie mich?","k":"フェアシュテーエン ズィー ミヒ？","n":"verstehen＝理解する、mich＝私を","alt":[]},"f":{"t":"Vous me comprenez ?","k":"ヴ ム コンプルネ？","n":"comprendre＝理解する、me＝私を","alt":[]}},"b":{"id":"0301b","ja":"すみません、わかりません。","e":{"t":"Sorry, I don't understand.","k":"","n":"","alt":[]},"d":{"t":"Entschuldigung, ich verstehe nicht.","k":"エントシュルディグング、イヒ フェアシュテーエ ニヒト。","n":"nicht＝〜ない","alt":[]},"f":{"t":"Désolé, je ne comprends pas.","k":"デゾレ、ジュ ヌ コンプラン パ。","n":"ne 〜 pas＝〜ない。女性が書くときは désolée（音は同じ）","alt":[]}},"x":["0105b","0402b"]},{"a":{"id":"0302a","ja":"もう一度言ってもらえますか？","e":{"t":"Could you say that again?","k":"","n":"","alt":[]},"d":{"t":"Können Sie das bitte wiederholen?","k":"ケネン ズィー ダス ビッテ ヴィーダーホーレン？","n":"bitte＝お願いします、wiederholen＝くり返す","alt":["Können Sie bitte das wiederholen?"]},"f":{"t":"Vous pouvez répéter, s’il vous plaît ?","k":"ヴ プヴェ レペテ、スィル ヴ プレ？","n":"répéter＝くり返す、s'il vous plaît＝お願いします","alt":[]}},"b":{"id":"0302b","ja":"もちろん。ゆっくり話しますね。","e":{"t":"Of course. I'll speak slowly.","k":"","n":"","alt":[]},"d":{"t":"Natürlich. Ich spreche langsam.","k":"ナテューアリヒ。イヒ シュプレッヒェ ラングザーム。","n":"natürlich＝もちろん、langsam＝ゆっくり","alt":[]},"f":{"t":"Bien sûr. Je vais parler lentement.","k":"ビヤン スュール。ジュ ヴェ パルレ ラントマン。","n":"bien sûr＝もちろん、lentement＝ゆっくり","alt":[]}},"x":["1002b","0903b"]},{"a":{"id":"0303a","ja":"これは{L}で何と言いますか？","e":{"t":"How do you say this in English?","k":"","n":"","alt":[]},"d":{"t":"Wie sagt man das auf Deutsch?","k":"ヴィー ザークト マン ダス アウフ ドイチュ？","n":"sagen＝言う、man＝人は、auf Deutsch＝ドイツ語で","alt":[]},"f":{"t":"Comment dit-on ça en français ?","k":"コマン ディトン サ アン フランセ？","n":"dire＝言う、on＝人は、en français＝フランス語で","alt":[]}},"b":{"id":"0303b","ja":"「水」と言います。","e":{"t":"You say \"water.\"","k":"","n":"","alt":[]},"d":{"t":"Man sagt „Wasser“.","k":"マン ザークト ヴァッサー。","n":"Wasser＝水","alt":[]},"f":{"t":"On dit « eau ».","k":"オン ディ オー。","n":"eau＝水。3文字で「オー」と読む","alt":[]}},"x":["0604b","0104b"]},{"a":{"id":"0304a","ja":"何かお困りですか？","e":{"t":"Can I help you?","k":"","n":"","alt":[]},"d":{"t":"Kann ich Ihnen helfen?","k":"カン イヒ イーネン ヘルフェン？","n":"helfen＝助ける、Ihnen＝あなたに","alt":[]},"f":{"t":"Je peux vous aider ?","k":"ジュ プ ヴゼデ？","n":"aider＝助ける、peux＝〜できる","alt":[]}},"b":{"id":"0304b","ja":"はい、道に迷いました。","e":{"t":"Yes, I'm lost.","k":"","n":"","alt":[]},"d":{"t":"Ja, ich habe mich verlaufen.","k":"ヤー、イヒ ハーベ ミヒ フェアラオフェン。","n":"sich verlaufen＝（歩いていて）道に迷う","alt":[]},"f":{"t":"Oui, je suis perdu.","k":"ウィ、ジュ スュイ ペルデュ。","n":"perdu＝迷った。女性が書くときは perdue（音は同じ）","alt":[]}},"x":["0103b","0803b"]},{"a":{"id":"0305a","ja":"この単語はどういう意味ですか？","e":{"t":"What does this word mean?","k":"","n":"","alt":[]},"d":{"t":"Was bedeutet dieses Wort?","k":"ヴァス ベドイテット ディーゼス ヴォルト？","n":"was＝何、bedeuten＝意味する、Wort＝単語","alt":[]},"f":{"t":"Que veut dire ce mot ?","k":"ク ヴ ディール ス モ？","n":"vouloir dire＝意味する、mot＝単語","alt":[]}},"b":{"id":"0305b","ja":"わかりません。調べてみましょう。","e":{"t":"I don't know. Let's look it up.","k":"","n":"look up＝調べる","alt":[]},"d":{"t":"Ich weiß es nicht. Schauen wir mal nach.","k":"イヒ ヴァイス エス ニヒト。シャオエン ヴィーア マール ナーハ。","n":"wissen＝知っている、nachschauen＝調べる","alt":[]},"f":{"t":"Je ne sais pas. On va chercher.","k":"ジュ ヌ セ パ。オン ヴァ シェルシェ。","n":"savoir＝知っている、chercher＝探す・調べる","alt":[]}},"x":["0703b","0905b"]}]},{"name":"カフェ・レストラン","pairs":[{"a":{"id":"0401a","ja":"ご注文は何になさいますか？","e":{"t":"What would you like?","k":"","n":"","alt":[]},"d":{"t":"Was möchten Sie?","k":"ヴァス メヒテン ズィー？","n":"möchten＝〜がほしい（ていねい）","alt":[]},"f":{"t":"Que désirez-vous ?","k":"ク デズィレ ヴ？","n":"que＝何を、désirer＝望む","alt":[]}},"b":{"id":"0401b","ja":"コーヒーを1つお願いします。","e":{"t":"I'd like a coffee, please.","k":"","n":"I'd like は I want よりていねい","alt":[]},"d":{"t":"Ich hätte gern einen Kaffee, bitte.","k":"イヒ ヘッテ ゲルン アイネン カフェー、ビッテ。","n":"Ich hätte gern 〜＝〜をいただきたい。注文の決まり文句","alt":[]},"f":{"t":"Je voudrais un café, s’il vous plaît.","k":"ジュ ヴドレ アン カフェ、スィル ヴ プレ。","n":"Je voudrais 〜＝〜がほしいのですが。注文の決まり文句","alt":[]}},"x":["0104b","0601b"]},{"a":{"id":"0402a","ja":"この席は空いていますか？","e":{"t":"Is this seat free?","k":"","n":"","alt":[]},"d":{"t":"Ist dieser Platz frei?","k":"イスト ディーザー プラッツ フライ？","n":"Platz＝席、frei＝空いている","alt":[]},"f":{"t":"Cette place est libre ?","k":"セット プラス エ リーブル？","n":"place＝席、libre＝空いている","alt":[]}},"b":{"id":"0402b","ja":"はい、どうぞおかけください。","e":{"t":"Yes, please sit down.","k":"","n":"","alt":[]},"d":{"t":"Ja, bitte setzen Sie sich.","k":"ヤー、ビッテ ゼッツェン ズィー ズィヒ。","n":"sich setzen＝座る","alt":[]},"f":{"t":"Oui, asseyez-vous.","k":"ウィ、アセイエ ヴ。","n":"s'asseoir＝座る","alt":[]}},"x":["0802b","0705b"]},{"a":{"id":"0403a","ja":"おすすめは何ですか？","e":{"t":"What do you recommend?","k":"","n":"","alt":[]},"d":{"t":"Was empfehlen Sie?","k":"ヴァス エンプフェーレン ズィー？","n":"empfehlen＝すすめる","alt":[]},"f":{"t":"Qu’est-ce que vous recommandez ?","k":"ケス ク ヴ ルコマンデ？","n":"qu'est-ce que＝何を、recommander＝すすめる","alt":[]}},"b":{"id":"0403b","ja":"本日のスープがとてもおいしいです。","e":{"t":"Today's soup is very good.","k":"","n":"","alt":[]},"d":{"t":"Die Tagessuppe ist sehr gut.","k":"ディー ターゲスズッペ イスト ゼーア グート。","n":"Tag（日）＋Suppe（スープ）＝日替わりスープ","alt":[]},"f":{"t":"La soupe du jour est très bonne.","k":"ラ スプ デュ ジュール エ トレ ボンヌ。","n":"du jour＝本日の、bonne＝おいしい","alt":[]}},"x":["0202b","0901b"]},{"a":{"id":"0404a","ja":"お食事はお口に合いましたか？","e":{"t":"Did you enjoy your meal?","k":"","n":"","alt":[]},"d":{"t":"Hat es Ihnen geschmeckt?","k":"ハット エス イーネン ゲシュメックト？","n":"schmecken＝おいしいと感じられる","alt":[]},"f":{"t":"Ça vous a plu ?","k":"サ ヴザ プリュ？","n":"plaire＝気に入る（plu は過去分詞）","alt":[]}},"b":{"id":"0404b","ja":"はい、とてもおいしかったです。","e":{"t":"Yes, it was delicious.","k":"","n":"","alt":[]},"d":{"t":"Ja, es war sehr lecker.","k":"ヤー、エス ヴァー ゼーア レッカー。","n":"war＝〜だった、lecker＝おいしい","alt":[]},"f":{"t":"Oui, c’était délicieux.","k":"ウィ、セテ デリスュー。","n":"c'était＝〜だった、délicieux＝とてもおいしい","alt":[]}},"x":["0605b","0304b"]},{"a":{"id":"0405a","ja":"お会計をお願いします。","e":{"t":"The check, please.","k":"","n":"イギリスでは The bill, please.","alt":[]},"d":{"t":"Die Rechnung, bitte.","k":"ディー レヒヌング、ビッテ。","n":"Rechnung＝勘定書き","alt":[]},"f":{"t":"L’addition, s’il vous plaît.","k":"ラディスィヨン、スィル ヴ プレ。","n":"addition＝勘定書き","alt":[]}},"b":{"id":"0405b","ja":"ご一緒ですか、別々ですか？","e":{"t":"Together or separate?","k":"","n":"","alt":[]},"d":{"t":"Zusammen oder getrennt?","k":"ツザメン オーダー ゲトレント？","n":"zusammen＝一緒に、oder＝または、getrennt＝別々に","alt":[]},"f":{"t":"Ensemble ou séparément ?","k":"アンサンブル ウ セパレマン？","n":"ensemble＝一緒に、ou＝または、séparément＝別々に","alt":[]}},"x":["0204b","0801b"]}]},{"name":"買い物","pairs":[{"a":{"id":"0501a","ja":"何かお探しですか？","e":{"t":"Are you looking for something?","k":"","n":"look for＝探す","alt":[]},"d":{"t":"Suchen Sie etwas?","k":"ズーヘン ズィー エトヴァス？","n":"suchen＝探す、etwas＝何か","alt":[]},"f":{"t":"Vous cherchez quelque chose ?","k":"ヴ シェルシェ ケルク ショーズ？","n":"chercher＝探す、quelque chose＝何か","alt":[]}},"b":{"id":"0501b","ja":"見ているだけです、ありがとう。","e":{"t":"I'm just looking, thanks.","k":"","n":"","alt":[]},"d":{"t":"Ich schaue mich nur um, danke.","k":"イヒ シャオエ ミヒ ヌーア ウム、ダンケ。","n":"sich umschauen＝見て回る、nur＝〜だけ","alt":[]},"f":{"t":"Je regarde seulement, merci.","k":"ジュ ルギャルド スールマン、メルスィ。","n":"regarder＝見る、seulement＝〜だけ","alt":[]}},"x":["1003b","0604b"]},{"a":{"id":"0502a","ja":"これはいくらですか？","e":{"t":"How much is this?","k":"","n":"","alt":[]},"d":{"t":"Wie viel kostet das?","k":"ヴィー フィール コステット ダス？","n":"wie viel＝どれだけ、kosten＝〜の値段だ","alt":[]},"f":{"t":"C’est combien ?","k":"セ コンビヤン？","n":"combien＝どれだけ","alt":[]}},"b":{"id":"0502b","ja":"20ユーロです。","e":{"t":"It's twenty euros.","k":"","n":"","alt":[]},"d":{"t":"Das kostet zwanzig Euro.","k":"ダス コステット ツヴァンツィヒ オイロ。","n":"zwanzig＝20。Euro はドイツ語で「オイロ」","alt":[]},"f":{"t":"Ça coûte vingt euros.","k":"サ クート ヴァントゥロ。","n":"coûter＝〜の値段だ、vingt＝20。続けて読むと t の音が出る","alt":[]}},"x":["0304b","0205b"]},{"a":{"id":"0503a","ja":"試着してもいいですか？","e":{"t":"Can I try this on?","k":"","n":"try on＝試着する","alt":[]},"d":{"t":"Kann ich das anprobieren?","k":"カン イヒ ダス アンプロビーレン？","n":"anprobieren＝試着する","alt":[]},"f":{"t":"Je peux l’essayer ?","k":"ジュ プ レセイエ？","n":"essayer＝試す、l'＝それを","alt":[]}},"b":{"id":"0503b","ja":"はい、試着室はあちらです。","e":{"t":"Yes, the fitting room is over there.","k":"","n":"","alt":[]},"d":{"t":"Ja, die Umkleide ist dort drüben.","k":"ヤー、ディー ウムクライデ イスト ドルト ドリューベン。","n":"Umkleide＝試着室、dort drüben＝あちらに","alt":[]},"f":{"t":"Oui, la cabine est là-bas.","k":"ウィ、ラ カビーヌ エ ラバ。","n":"cabine＝試着室、là-bas＝あちらに","alt":[]}},"x":["0104b","0902b"]},{"a":{"id":"0504a","ja":"これのもっと大きいサイズはありますか？","e":{"t":"Do you have this in a bigger size?","k":"","n":"","alt":[]},"d":{"t":"Haben Sie das auch größer?","k":"ハーベン ズィー ダス アオホ グレーサー？","n":"haben＝持っている、größer＝もっと大きい（groß の比較級）","alt":[]},"f":{"t":"Vous l’avez en plus grand ?","k":"ヴ ラヴェ アン プリュ グラン？","n":"avoir＝持っている、plus grand＝もっと大きい","alt":[]}},"b":{"id":"0504b","ja":"いいえ、これが最後の1点です。","e":{"t":"No, this is the last one.","k":"","n":"","alt":[]},"d":{"t":"Nein, das ist das letzte Stück.","k":"ナイン、ダス イスト ダス レッツテ シュテュック。","n":"letzt＝最後の、Stück＝1個","alt":[]},"f":{"t":"Non, c’est le dernier.","k":"ノン、セ ル デルニエ。","n":"dernier＝最後の。女性名詞の品物なら la dernière","alt":[]}},"x":["0703b","0803b"]},{"a":{"id":"0505a","ja":"カードで払えますか？","e":{"t":"Can I pay by card?","k":"","n":"","alt":[]},"d":{"t":"Kann ich mit Karte zahlen?","k":"カン イヒ ミット カルテ ツァーレン？","n":"mit＝〜で、zahlen＝払う","alt":[]},"f":{"t":"Je peux payer par carte ?","k":"ジュ プ ペイエ パール カルト？","n":"payer＝払う、par＝〜で","alt":[]}},"b":{"id":"0505b","ja":"すみません、現金だけです。","e":{"t":"Sorry, cash only.","k":"","n":"","alt":[]},"d":{"t":"Tut mir leid, nur bar.","k":"トゥート ミア ライト、ヌーア バール。","n":"tut mir leid＝申し訳ない、bar＝現金で","alt":[]},"f":{"t":"Désolé, seulement en espèces.","k":"デゾレ、スールマン アネスペス。","n":"en espèces＝現金で","alt":[]}},"x":["1002b","0802b"]}]},{"name":"道・乗り物","pairs":[{"a":{"id":"0601a","ja":"すみません、駅はどこですか？","e":{"t":"Excuse me, where is the station?","k":"","n":"","alt":[]},"d":{"t":"Entschuldigung, wo ist der Bahnhof?","k":"エントシュルディグング、ヴォー イスト デア バーンホーフ？","n":"wo＝どこ、Bahnhof＝駅","alt":[]},"f":{"t":"Excusez-moi, où est la gare ?","k":"エクスキュゼ モワ、ウ エ ラ ギャール？","n":"où＝どこ、gare＝駅","alt":[]}},"b":{"id":"0601b","ja":"まっすぐ行って、それから左です。","e":{"t":"Go straight, then turn left.","k":"","n":"","alt":[]},"d":{"t":"Gehen Sie geradeaus und dann links.","k":"ゲーエン ズィー ゲラーデアオス ウント ダン リンクス。","n":"geradeaus＝まっすぐ、dann＝それから、links＝左へ（右へは rechts）","alt":[]},"f":{"t":"Allez tout droit, puis à gauche.","k":"アレ トゥ ドロワ、ピュイ ア ゴーシュ。","n":"tout droit＝まっすぐ、puis＝それから、à gauche＝左へ（右へは à droite）","alt":[]}},"x":["0502b","1001b"]},{"a":{"id":"0602a","ja":"ここから遠いですか？","e":{"t":"Is it far from here?","k":"","n":"","alt":[]},"d":{"t":"Ist es weit von hier?","k":"イスト エス ヴァイト フォン ヒーア？","n":"weit＝遠い、von＝〜から","alt":[]},"f":{"t":"C’est loin d’ici ?","k":"セ ロワン ディスィ？","n":"loin＝遠い、d'ici＝ここから","alt":[]}},"b":{"id":"0602b","ja":"いいえ、歩いて5分です。","e":{"t":"No, it's a five-minute walk.","k":"","n":"","alt":[]},"d":{"t":"Nein, es sind fünf Minuten zu Fuß.","k":"ナイン、エス ズィント フュンフ ミヌーテン ツー フース。","n":"fünf＝5、zu Fuß＝歩いて","alt":[]},"f":{"t":"Non, c’est à cinq minutes à pied.","k":"ノン、セタ サン ミニュット ア ピエ。","n":"cinq＝5、à pied＝歩いて","alt":[]}},"x":["0505b","0805b"]},{"a":{"id":"0603a","ja":"このバスは中心街へ行きますか？","e":{"t":"Does this bus go downtown?","k":"","n":"イギリスでは go to the city centre","alt":[]},"d":{"t":"Fährt dieser Bus ins Zentrum?","k":"フェーアト ディーザー ブス インス ツェントルム？","n":"fahren＝（乗り物が）行く、ins＝in＋das","alt":[]},"f":{"t":"Ce bus va au centre-ville ?","k":"ス ビュス ヴァ オ サントル ヴィル？","n":"aller＝行く（va）、centre-ville＝中心街","alt":[]}},"b":{"id":"0603b","ja":"いいえ、2番のバスに乗ってください。","e":{"t":"No, take bus number two.","k":"","n":"","alt":[]},"d":{"t":"Nein, nehmen Sie die Linie zwei.","k":"ナイン、ネーメン ズィー ディー リーニエ ツヴァイ。","n":"nehmen＝取る・乗る、Linie zwei＝2番の路線","alt":[]},"f":{"t":"Non, prenez le bus numéro deux.","k":"ノン、プルネ ル ビュス ニュメロ ドゥー。","n":"prendre＝取る・乗る、deux＝2","alt":[]}},"x":["0404b","0203b"]},{"a":{"id":"0604a","ja":"次の電車は何時ですか？","e":{"t":"What time is the next train?","k":"","n":"","alt":[]},"d":{"t":"Wann fährt der nächste Zug?","k":"ヴァン フェーアト デア ネーヒステ ツーク？","n":"wann＝いつ、nächst＝次の、Zug＝電車","alt":[]},"f":{"t":"À quelle heure est le prochain train ?","k":"ア ケルール エ ル プロシャン トラン？","n":"quelle heure＝何時、prochain＝次の","alt":[]}},"b":{"id":"0604b","ja":"10分後に出ます。","e":{"t":"It leaves in ten minutes.","k":"","n":"","alt":[]},"d":{"t":"Er fährt in zehn Minuten.","k":"エア フェーアト イン ツェーン ミヌーテン。","n":"zehn＝10。Zug は男性名詞なので er で受ける","alt":[]},"f":{"t":"Il part dans dix minutes.","k":"イル パール ダン ディ ミニュット。","n":"partir＝出発する、dans＝〜後に、dix＝10","alt":[]}},"x":["0401b","0504b"]},{"a":{"id":"0605a","ja":"どこで降りればいいですか？","e":{"t":"Where should I get off?","k":"","n":"get off＝降りる","alt":[]},"d":{"t":"Wo muss ich aussteigen?","k":"ヴォー ムス イヒ アオスシュタイゲン？","n":"aussteigen＝降りる（乗るは einsteigen）","alt":[]},"f":{"t":"Je dois descendre où ?","k":"ジュ ドワ デサンドル ウ？","n":"descendre＝降りる、où＝どこ","alt":[]}},"b":{"id":"0605b","ja":"次の停留所です。","e":{"t":"At the next stop.","k":"","n":"","alt":[]},"d":{"t":"An der nächsten Haltestelle.","k":"アン デア ネーヒステン ハルテシュテレ。","n":"Haltestelle＝停留所","alt":[]},"f":{"t":"Au prochain arrêt.","k":"オ プロシェナレ。","n":"arrêt＝停留所","alt":[]}},"x":["0102b","0702b"]}]},{"name":"友達と約束する","pairs":[{"a":{"id":"0701a","ja":"土曜日、時間ある？","e":{"t":"Are you free on Saturday?","k":"","n":"","alt":[]},"d":{"t":"Hast du am Samstag Zeit?","k":"ハスト ドゥー アム ザムスターク ツァイト？","n":"Zeit＝時間。友達には du（親しい「あなた」）を使う","alt":[]},"f":{"t":"Tu es libre samedi ?","k":"テュ エ リーブル サムディ？","n":"samedi＝土曜日。友達には tu（親しい「あなた」）を使う","alt":[]}},"b":{"id":"0701b","ja":"うん、午後は空いているよ。","e":{"t":"Yes, I'm free in the afternoon.","k":"","n":"","alt":[]},"d":{"t":"Ja, am Nachmittag habe ich Zeit.","k":"ヤー、アム ナーハミッターク ハーベ イヒ ツァイト。","n":"Nachmittag＝午後。動詞（habe）は文の2番目に置く","alt":["Ja, ich habe am Nachmittag Zeit."]},"f":{"t":"Oui, je suis libre l’après-midi.","k":"ウィ、ジュ スュイ リーブル ラプレ ミディ。","n":"après-midi＝午後","alt":[]}},"x":["0103b","0403b"]},{"a":{"id":"0702a","ja":"映画に行かない？","e":{"t":"Shall we go to the movies?","k":"","n":"","alt":[]},"d":{"t":"Wollen wir ins Kino gehen?","k":"ヴォレン ヴィーア インス キーノ ゲーエン？","n":"Wollen wir 〜?＝〜しない？、Kino＝映画館","alt":[]},"f":{"t":"On va au cinéma ?","k":"オン ヴァ オ スィネマ？","n":"on＝私たち（話し言葉）、va＝行く","alt":[]}},"b":{"id":"0702b","ja":"いい考えだね！","e":{"t":"Good idea!","k":"","n":"","alt":[]},"d":{"t":"Gute Idee!","k":"グーテ イデー！","n":"gut＝よい、Idee＝考え","alt":[]},"f":{"t":"Bonne idée !","k":"ボニデ！","n":"bonne＝よい、idée＝考え","alt":[]}},"x":["0902b","0502b"]},{"a":{"id":"0703a","ja":"何時に会う？","e":{"t":"What time shall we meet?","k":"","n":"","alt":[]},"d":{"t":"Um wie viel Uhr treffen wir uns?","k":"ウム ヴィー フィール ウーア トレッフェン ヴィーア ウンス？","n":"um 〜 Uhr＝〜時に、sich treffen＝会う","alt":[]},"f":{"t":"On se voit à quelle heure ?","k":"オン ス ヴォワ ア ケルール？","n":"se voir＝会う、quelle heure＝何時","alt":[]}},"b":{"id":"0703b","ja":"3時に駅の前で。","e":{"t":"At three in front of the station.","k":"","n":"","alt":[]},"d":{"t":"Um drei Uhr vor dem Bahnhof.","k":"ウム ドライ ウーア フォーア デム バーンホーフ。","n":"drei＝3、vor＝〜の前で","alt":[]},"f":{"t":"À trois heures devant la gare.","k":"ア トロワズール ドゥヴァン ラ ギャール。","n":"trois＝3、devant＝〜の前で","alt":[]}},"x":["0202b","0802b"]},{"a":{"id":"0704a","ja":"今どこにいるの？","e":{"t":"Where are you now?","k":"","n":"","alt":[]},"d":{"t":"Wo bist du gerade?","k":"ヴォー ビスト ドゥー ゲラーデ？","n":"gerade＝ちょうど今","alt":[]},"f":{"t":"Tu es où maintenant ?","k":"テュ エ ウ マントナン？","n":"maintenant＝今","alt":[]}},"b":{"id":"0704b","ja":"もうすぐ着くよ。","e":{"t":"I'm almost there.","k":"","n":"almost＝ほとんど","alt":[]},"d":{"t":"Ich bin gleich da.","k":"イヒ ビン グライヒ ダー。","n":"gleich＝すぐに、da＝そこに","alt":[]},"f":{"t":"Je suis bientôt là.","k":"ジュ スュイ ビヤント ラ。","n":"bientôt＝もうすぐ、là＝そこに","alt":[]}},"x":["0504b","1005b"]},{"a":{"id":"0705a","ja":"また近いうちに会える？","e":{"t":"Can we meet again soon?","k":"","n":"","alt":[]},"d":{"t":"Können wir uns bald wiedersehen?","k":"ケネン ヴィーア ウンス バルト ヴィーダーゼーエン？","n":"bald＝近いうちに、wiedersehen＝また会う","alt":[]},"f":{"t":"On peut se revoir bientôt ?","k":"オン プ ス ルヴォワール ビヤント？","n":"se revoir＝また会う","alt":[]}},"b":{"id":"0705b","ja":"もちろん。電話するね。","e":{"t":"Of course. I'll call you.","k":"","n":"","alt":[]},"d":{"t":"Klar. Ich rufe dich an.","k":"クラー。イヒ ルーフェ ディヒ アン。","n":"anrufen＝電話する。an が文の最後に離れる","alt":[]},"f":{"t":"Bien sûr. Je t’appelle.","k":"ビヤン スュール。ジュ タペル。","n":"appeler＝電話する・呼ぶ、t'＝君に","alt":[]}},"x":["0901b","0603b"]}]},{"name":"雑談（天気・休日・趣味）","pairs":[{"a":{"id":"0801a","ja":"今日はいい天気ですね。","e":{"t":"Nice weather today, isn't it?","k":"","n":"","alt":[]},"d":{"t":"Schönes Wetter heute, nicht wahr?","k":"シェーネス ヴェッター ホイテ、ニヒト ヴァール？","n":"Wetter＝天気、heute＝今日、nicht wahr?＝〜ですよね","alt":[]},"f":{"t":"Il fait beau aujourd’hui, non ?","k":"イル フェ ボ オジュルデュイ、ノン？","n":"il fait beau＝天気がよい、aujourd'hui＝今日","alt":[]}},"b":{"id":"0801b","ja":"ええ、でも明日は雨になりそうです。","e":{"t":"Yes, but it's going to rain tomorrow.","k":"","n":"","alt":[]},"d":{"t":"Ja, aber morgen soll es regnen.","k":"ヤー、アーバー モルゲン ゾル エス レーグネン。","n":"aber＝でも、regnen＝雨が降る、soll＝〜だそうだ","alt":["Ja, aber es soll morgen regnen."]},"f":{"t":"Oui, mais il va pleuvoir demain.","k":"ウィ、メ イル ヴァ プルヴォワール ドゥマン。","n":"mais＝でも、pleuvoir＝雨が降る","alt":[]}},"x":["0304b","1001b"]},{"a":{"id":"0802a","ja":"週末は何をしましたか？","e":{"t":"What did you do over the weekend?","k":"","n":"","alt":[]},"d":{"t":"Was haben Sie am Wochenende gemacht?","k":"ヴァス ハーベン ズィー アム ヴォッヘンエンデ ゲマハト？","n":"Wochenende＝週末、machen＝する","alt":[]},"f":{"t":"Qu’est-ce que vous avez fait ce week-end ?","k":"ケス ク ヴザヴェ フェ ス ウィケンド？","n":"faire＝する（fait は過去分詞）","alt":[]}},"b":{"id":"0802b","ja":"友達と料理をしました。","e":{"t":"I cooked with friends.","k":"","n":"","alt":[]},"d":{"t":"Ich habe mit Freunden gekocht.","k":"イヒ ハーベ ミット フロインデン ゲコホト。","n":"mit＝〜と、Freunde＝友達（複数）、kochen＝料理する","alt":[]},"f":{"t":"J’ai cuisiné avec des amis.","k":"ジェ キュイズィネ アヴェック デザミ。","n":"cuisiner＝料理する、avec＝〜と、amis＝友達（複数）","alt":[]}},"x":["0601b","0402b"]},{"a":{"id":"0803a","ja":"空いた時間は何をするのが好きですか？","e":{"t":"What do you like to do in your free time?","k":"","n":"","alt":[]},"d":{"t":"Was machen Sie gern in Ihrer Freizeit?","k":"ヴァス マッヘン ズィー ゲルン イン イーラー フライツァイト？","n":"gern＝好んで、Freizeit＝空いた時間","alt":[]},"f":{"t":"Qu’est-ce que vous aimez faire pendant votre temps libre ?","k":"ケス ク ヴゼメ フェール パンダン ヴォートル タン リーブル？","n":"aimer＝好きだ、temps libre＝空いた時間","alt":[]}},"b":{"id":"0803b","ja":"音楽を聴くのが好きです。","e":{"t":"I like listening to music.","k":"","n":"","alt":[]},"d":{"t":"Ich höre gern Musik.","k":"イヒ ヘーレ ゲルン ムズィーク。","n":"hören＝聴く。動詞＋gern で「〜するのが好き」","alt":[]},"f":{"t":"J’aime écouter de la musique.","k":"ジェム エクテ ドゥ ラ ミュズィック。","n":"écouter＝聴く。aimer＋動詞で「〜するのが好き」","alt":[]}},"x":["0505b","0204b"]},{"a":{"id":"0804a","ja":"日本に行ったことはありますか？","e":{"t":"Have you ever been to Japan?","k":"","n":"","alt":[]},"d":{"t":"Waren Sie schon einmal in Japan?","k":"ヴァーレン ズィー ショーン アインマール イン ヤーパン？","n":"schon einmal＝これまでに一度","alt":[]},"f":{"t":"Vous êtes déjà allé au Japon ?","k":"ヴゼット デジャ アレ オ ジャポン？","n":"déjà＝これまでに。相手が女性なら allée と書く（音は同じ）","alt":[]}},"b":{"id":"0804b","ja":"まだですが、行ってみたいです。","e":{"t":"Not yet, but I'd like to go.","k":"","n":"","alt":[]},"d":{"t":"Noch nicht, aber ich würde gern hinfahren.","k":"ノホ ニヒト、アーバー イヒ ヴュルデ ゲルン ヒンファーレン。","n":"noch nicht＝まだ〜ない、hinfahren＝そこへ行く","alt":[]},"f":{"t":"Pas encore, mais j’aimerais y aller.","k":"パザンコール、メ ジェムレ イ アレ。","n":"pas encore＝まだ〜ない、j'aimerais＝〜したいのですが、y＝そこへ","alt":[]}},"x":["0605b","0201b"]},{"a":{"id":"0805a","ja":"この音楽は好きですか？","e":{"t":"Do you like this music?","k":"","n":"","alt":[]},"d":{"t":"Mögen Sie diese Musik?","k":"メーゲン ズィー ディーゼ ムズィーク？","n":"mögen＝好きだ","alt":[]},"f":{"t":"Vous aimez cette musique ?","k":"ヴゼメ セット ミュズィック？","n":"cette＝この","alt":[]}},"b":{"id":"0805b","ja":"はい、とても気に入っています。","e":{"t":"Yes, I like it a lot.","k":"","n":"","alt":[]},"d":{"t":"Ja, sie gefällt mir sehr.","k":"ヤー、ズィー ゲフェルト ミア ゼーア。","n":"gefallen＝気に入る。Musik は女性名詞なので sie で受ける","alt":[]},"f":{"t":"Oui, elle me plaît beaucoup.","k":"ウィ、エル ム プレ ボクー。","n":"plaire＝気に入る、beaucoup＝とても","alt":[]}},"x":["0903b","0602b"]}]},{"name":"体調","pairs":[{"a":{"id":"0901a","ja":"どうしましたか？","e":{"t":"What's wrong?","k":"","n":"","alt":[]},"d":{"t":"Was ist los?","k":"ヴァス イスト ロース？","n":"くだけた言い方にも、心配して聞くときにも使う","alt":[]},"f":{"t":"Qu’est-ce qui ne va pas ?","k":"ケス キ ヌ ヴァ パ？","n":"ne va pas＝うまくいっていない","alt":[]}},"b":{"id":"0901b","ja":"頭が痛いです。","e":{"t":"I have a headache.","k":"","n":"","alt":[]},"d":{"t":"Ich habe Kopfschmerzen.","k":"イヒ ハーベ コプフシュメルツェン。","n":"Kopf＝頭、Schmerzen＝痛み","alt":[]},"f":{"t":"J’ai mal à la tête.","k":"ジェ マル ア ラ テット。","n":"avoir mal à 〜＝〜が痛い、tête＝頭","alt":[]}},"x":["0103b","0604b"]},{"a":{"id":"0902a","ja":"熱はありますか？","e":{"t":"Do you have a fever?","k":"","n":"","alt":[]},"d":{"t":"Haben Sie Fieber?","k":"ハーベン ズィー フィーバー？","n":"Fieber＝熱","alt":[]},"f":{"t":"Vous avez de la fièvre ?","k":"ヴザヴェ ドゥ ラ フィエーヴル？","n":"fièvre＝熱","alt":[]}},"b":{"id":"0902b","ja":"はい、昨日からです。","e":{"t":"Yes, since yesterday.","k":"","n":"","alt":[]},"d":{"t":"Ja, seit gestern.","k":"ヤー、ザイト ゲスターン。","n":"seit＝〜以来","alt":[]},"f":{"t":"Oui, depuis hier.","k":"ウィ、ドゥピュイ イエール。","n":"depuis＝〜以来","alt":[]}},"x":["0702b","0405b"]},{"a":{"id":"0903a","ja":"この近くに薬局はありますか？","e":{"t":"Is there a pharmacy near here?","k":"","n":"","alt":[]},"d":{"t":"Gibt es hier in der Nähe eine Apotheke?","k":"ギープト エス ヒーア イン デア ネーエ アイネ アポテーケ？","n":"es gibt＝〜がある、in der Nähe＝近くに","alt":[]},"f":{"t":"Il y a une pharmacie près d’ici ?","k":"イリヤ ユヌ ファルマスィ プレ ディスィ？","n":"il y a＝〜がある、près d'ici＝この近くに","alt":[]}},"b":{"id":"0903b","ja":"はい、角に1軒あります。","e":{"t":"Yes, there's one on the corner.","k":"","n":"","alt":[]},"d":{"t":"Ja, an der Ecke ist eine.","k":"ヤー、アン デア エッケ イスト アイネ。","n":"Ecke＝角","alt":[]},"f":{"t":"Oui, il y en a une au coin.","k":"ウィ、イリヤナ ユヌ オ コワン。","n":"coin＝角、en＝それ（薬局）の中の","alt":[]}},"x":["0102b","0803b"]},{"a":{"id":"0904a","ja":"疲れているみたいだね。","e":{"t":"You look tired.","k":"","n":"","alt":[]},"d":{"t":"Du siehst müde aus.","k":"ドゥー ズィースト ミューデ アオス。","n":"aussehen＝〜のように見える。aus が最後に離れる","alt":[]},"f":{"t":"Tu as l’air fatigué.","k":"テュ ア レール ファティゲ。","n":"avoir l'air＝〜のように見える。相手が女性なら fatiguée とも書く（音は同じ）","alt":[]}},"b":{"id":"0904b","ja":"うん、あまり寝ていないんだ。","e":{"t":"Yes, I didn't sleep much.","k":"","n":"","alt":[]},"d":{"t":"Ja, ich habe nicht viel geschlafen.","k":"ヤー、イヒ ハーベ ニヒト フィール ゲシュラーフェン。","n":"nicht viel＝あまり〜ない","alt":[]},"f":{"t":"Oui, je n’ai pas beaucoup dormi.","k":"ウィ、ジュ ネ パ ボクー ドルミ。","n":"pas beaucoup＝あまり〜ない","alt":[]}},"x":["0502b","0605b"]},{"a":{"id":"0905a","ja":"お大事に。","e":{"t":"Get well soon.","k":"","n":"","alt":[]},"d":{"t":"Gute Besserung.","k":"グーテ ベッセルング。","n":"Besserung＝よくなること","alt":[]},"f":{"t":"Bon rétablissement.","k":"ボン レタブリスマン。","n":"rétablissement＝回復","alt":[]}},"b":{"id":"0905b","ja":"ありがとう。もう良くなってきました。","e":{"t":"Thanks. I already feel better.","k":"","n":"","alt":[]},"d":{"t":"Danke. Es geht mir schon besser.","k":"ダンケ。エス ゲート ミア ショーン ベッサー。","n":"schon＝もう、besser＝もっとよく","alt":[]},"f":{"t":"Merci. Je vais déjà mieux.","k":"メルスィ。ジュ ヴェ デジャ ミユー。","n":"déjà＝もう、mieux＝もっとよく","alt":[]}},"x":["0703b","0503b"]}]},{"name":"仕事・家族・住まい","pairs":[{"a":{"id":"1001a","ja":"お仕事は何をされていますか？","e":{"t":"What do you do for a living?","k":"","n":"for a living＝生計のために","alt":[]},"d":{"t":"Was machen Sie beruflich?","k":"ヴァス マッヘン ズィー ベルーフリヒ？","n":"beruflich＝仕事では","alt":[]},"f":{"t":"Qu’est-ce que vous faites dans la vie ?","k":"ケス ク ヴ フェット ダン ラ ヴィ？","n":"直訳は「人生で何をしていますか」。仕事をたずねる決まり文句","alt":[]}},"b":{"id":"1001b","ja":"会社で働いています。","e":{"t":"I work for a company.","k":"","n":"","alt":[]},"d":{"t":"Ich arbeite in einer Firma.","k":"イヒ アルバイテ イン アイナー フィルマ。","n":"arbeiten＝働く、Firma＝会社","alt":[]},"f":{"t":"Je travaille dans une entreprise.","k":"ジュ トラヴァイユ ダンズュナントルプリーズ。","n":"travailler＝働く、entreprise＝会社","alt":[]}},"x":["0104b","0705b"]},{"a":{"id":"1002a","ja":"ごきょうだいはいますか？","e":{"t":"Do you have any brothers or sisters?","k":"","n":"","alt":[]},"d":{"t":"Haben Sie Geschwister?","k":"ハーベン ズィー ゲシュヴィスター？","n":"Geschwister＝兄弟姉妹","alt":[]},"f":{"t":"Vous avez des frères et sœurs ?","k":"ヴザヴェ デ フレール エ スール？","n":"frère＝兄弟、sœur＝姉妹","alt":[]}},"b":{"id":"1002b","ja":"はい、姉が1人います。","e":{"t":"Yes, I have an older sister.","k":"","n":"","alt":[]},"d":{"t":"Ja, ich habe eine ältere Schwester.","k":"ヤー、イヒ ハーベ アイネ エルテレ シュヴェスター。","n":"älter＝年上の、Schwester＝姉妹","alt":[]},"f":{"t":"Oui, j’ai une grande sœur.","k":"ウィ、ジェ ユヌ グランド スール。","n":"grande sœur＝姉（妹は petite sœur）","alt":[]}},"x":["0902b","0401b"]},{"a":{"id":"1003a","ja":"どこに住んでいますか？","e":{"t":"Where do you live?","k":"","n":"","alt":[]},"d":{"t":"Wo wohnen Sie?","k":"ヴォー ヴォーネン ズィー？","n":"wohnen＝住む","alt":[]},"f":{"t":"Vous habitez où ?","k":"ヴザビテ ウ？","n":"habiter＝住む。où（どこ）を後ろに置くのは話し言葉","alt":[]}},"b":{"id":"1003b","ja":"小さな町に住んでいます。","e":{"t":"I live in a small town.","k":"","n":"","alt":[]},"d":{"t":"Ich wohne in einer kleinen Stadt.","k":"イヒ ヴォーネ イン アイナー クライネン シュタット。","n":"klein＝小さい、Stadt＝町","alt":[]},"f":{"t":"J’habite dans une petite ville.","k":"ジャビット ダンズュヌ プティット ヴィル。","n":"petit＝小さい、ville＝町","alt":[]}},"x":["0302b","0901b"]},{"a":{"id":"1004a","ja":"お仕事は気に入っていますか？","e":{"t":"Do you like your job?","k":"","n":"","alt":[]},"d":{"t":"Gefällt Ihnen Ihre Arbeit?","k":"ゲフェルト イーネン イーレ アルバイト？","n":"gefallen＝気に入る、Arbeit＝仕事","alt":[]},"f":{"t":"Votre travail vous plaît ?","k":"ヴォートル トラヴァイユ ヴ プレ？","n":"travail＝仕事、plaire＝気に入る","alt":[]}},"b":{"id":"1004b","ja":"はい、でも忙しいです。","e":{"t":"Yes, but I'm busy.","k":"","n":"","alt":[]},"d":{"t":"Ja, aber ich habe viel zu tun.","k":"ヤー、アーバー イヒ ハーベ フィール ツー トゥーン。","n":"viel zu tun＝することがたくさん","alt":[]},"f":{"t":"Oui, mais j’ai beaucoup de travail.","k":"ウィ、メ ジェ ボクー ドゥ トラヴァイユ。","n":"beaucoup de 〜＝たくさんの〜","alt":[]}},"x":["0604b","0202b"]},{"a":{"id":"1005a","ja":"なぜ{L}を勉強しているのですか？","e":{"t":"Why are you learning English?","k":"","n":"","alt":[]},"d":{"t":"Warum lernen Sie Deutsch?","k":"ヴァルム レルネン ズィー ドイチュ？","n":"warum＝なぜ、lernen＝学ぶ","alt":[]},"f":{"t":"Pourquoi apprenez-vous le français ?","k":"プルコワ アプルネ ヴ ル フランセ？","n":"pourquoi＝なぜ、apprendre＝学ぶ","alt":[]}},"b":{"id":"1005b","ja":"旅行が好きだからです。","e":{"t":"Because I like to travel.","k":"","n":"","alt":[]},"d":{"t":"Weil ich gern reise.","k":"ヴァイル イヒ ゲルン ライゼ。","n":"weil＝なぜなら。weil の文では動詞が最後にくる","alt":[]},"f":{"t":"Parce que j’aime voyager.","k":"パルス ク ジェム ヴォワイヤジェ。","n":"parce que＝なぜなら、voyager＝旅行する","alt":[]}},"x":["0405b","0601b"]}]}];
+var KEY="kaiwa-drill-v1";
+var L={e:{name:"英語",tag:"en-US",html:"en",good:/Samantha|Ava|Google US|Aria|Jenny/},d:{name:"ドイツ語",tag:"de-DE",html:"de",good:/Anna|Petra|Google|Katja/},f:{name:"フランス語",tag:"fr-FR",html:"fr",good:/Thomas|Audrey|Aurélie|Google|Denise/}};
+/* 正解するたびに次の段階へ進み、GAP[段階]日後にまた出る。間違えると段階1（翌日）に戻る */
+var GAP=[0,1,3,7,14,30,60];
+var NEW_PAIRS=3,MAX_REVIEW=20;
+
+var LINES=[],BY={};
+DATA.forEach(function(c,ci){c.pairs.forEach(function(p){["a","b"].forEach(function(s){
+  var x=p[s];x.c=ci;x.pair=p;x.side=s;LINES.push(x);BY[x.id]=x;});});});
+/* 画面では使わない。リポジトリの check/ が全問題を調べるときに読む、1言語1文ずつの一覧 */
+var ALL=[];["e","d","f"].forEach(function(l){LINES.forEach(function(x){
+  var o={id:l+x.id,t:L[l].name+" "+DATA[x.c].name,q:L[l].name+"で言う: "+ja(x,l),a:x[l].t,e:x[l].n||x.ja};
+  if(x.side==="b"){o.q=x.pair.a[l].t+" への返事";o.o=x.pair.x.map(function(i){return BY[i][l].t;});}
+  ALL.push(o);});});
+
+/* ===== 記録 ===== */
+function fresh(){return {v:1,lang:"e",slow:false,kana:true,voice:{},rec:{e:{},d:{},f:{}},days:{}};}
+var S=fresh();
+function merge(o){var f=fresh();if(!o||typeof o!=="object"||!o.rec)throw 0;
+  var s=Object.assign(f,o);s.rec=Object.assign({e:{},d:{},f:{}},o.rec);s.voice=o.voice||{};s.days=o.days||{};if(!L[s.lang])s.lang="e";return s;}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+try{var raw=localStorage.getItem(KEY);if(raw)S=merge(JSON.parse(raw));}catch(e){S=fresh();}
+function day(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000);}
+function rec(id){return S.rec[S.lang][id];}
+function count(){var k=day(),o=S.days[k]||(S.days[k]={});o[S.lang]=(o[S.lang]||0)+1;}
+
+/* ===== 道具 ===== */
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function ja(x,l){return x.ja.replace("{L}",L[l||S.lang].name);}
+function txt(x){return x[S.lang].t;}
+function press(on){return ' aria-pressed="'+(on?"true":"false")+'"';}
+
+/* ===== 読み上げ ===== */
+var TTS="speechSynthesis" in window&&"SpeechSynthesisUtterance" in window,utter=null,voiceReady=false;
+function voices(l){if(!TTS)return [];var p=L[l].tag.slice(0,2);
+  return speechSynthesis.getVoices().filter(function(v){return v.lang.replace("_","-").toLowerCase().slice(0,2)===p;});}
+function score(v,l){var n=0,t=v.lang.replace("_","-").toLowerCase();if(t===L[l].tag.toLowerCase())n+=4;if(L[l].good.test(v.name))n+=3;if(/natural|premium|enhanced|拡張|プレミアム/i.test(v.name))n+=2;
+  if(/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|fred|junior|kathy|ralph/i.test(v.name))n-=6;return n;}
+function voice(l){var vs=voices(l),w=S.voice[l];return vs.filter(function(v){return v.voiceURI===w;})[0]||vs.slice().sort(function(a,b){return score(b,l)-score(a,l);})[0]||null;}
+/* 声の一覧をまだ返していない端末では、使えるものとして扱う */
+function canSpeak(l){return TTS&&(!speechSynthesis.getVoices().length?!voiceReady:!!voices(l).length);}
+function say(t,l,slow,done){
+  l=l||S.lang;if(!TTS)return;
+  var u=new SpeechSynthesisUtterance(t.replace(/[„“”«»"]/g,"")),v=voice(l);
+  u.lang=v?v.lang.replace("_","-"):L[l].tag;if(v)u.voice=v;u.rate=slow?0.55:(S.slow?0.75:0.95);
+  if(done)u.onend=done;
+  utter=u;
+  if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(function(){if(utter===u)speechSynthesis.speak(u);},80);}
+  else speechSynthesis.speak(u);
+}
+function hush(){utter=null;if(TTS)speechSynthesis.cancel();}
+function warn(){var no=!canSpeak(S.lang),w=$("warn");w.hidden=!no;
+  if(no)w.textContent="この端末には"+L[S.lang].name+"の読み上げの声が見つかりません。端末の設定で"+L[S.lang].name+"の音声を追加するか、別のブラウザで開くと音が出ます。それまで、聞き取りの問題では文字を表示します。";}
+if(TTS){
+  var onv=function(){if(speechSynthesis.getVoices().length)voiceReady=true;warn();if(tab==="set"&&!ses)render();};
+  if(speechSynthesis.addEventListener)speechSynthesis.addEventListener("voiceschanged",onv);else speechSynthesis.onvoiceschanged=onv;
+  setTimeout(function(){voiceReady=true;warn();},2500);
+}
+
+/* ===== 出題の組み立て ===== */
+var KIND={listen:"聞き取り",order:"並べて作る",reply:"返事を選ぶ",speak:"声に出す"};
+function due(){var t=day();return LINES.filter(function(x){var r=rec(x.id);return r&&r.due<=t;}).sort(function(a,b){return rec(a.id).due-rec(b.id).due;});}
+function unseenPairs(){var o=[];DATA.forEach(function(c){c.pairs.forEach(function(p){if(!rec(p.a.id)||!rec(p.b.id))o.push(p);});});return o;}
+function kindFor(x){var s=rec(x.id).s;if(s===1||s===4)return "order";if(s===2)return x.side==="b"?"reply":"listen";return "speak";}
+function T(kind,x,main){return {k:kind,x:x,main:!!main};}
+function buildDaily(){
+  var q=due().slice(0,MAX_REVIEW).map(function(x){return T(kindFor(x),x,true);});
+  if(q.length<MAX_REVIEW){
+    var ps=unseenPairs().slice(0,NEW_PAIRS),tail=[];
+    ps.forEach(function(p){
+      q.push(T("learn",p.a),T("learn",p.b));
+      shuffle([p.a,p.b]).forEach(function(x){q.push(T("listen",x,!rec(x.id)));});
+      tail.push(T("order",p.a),T("order",p.b));
+    });
+    q=q.concat(shuffle(tail),ps.map(function(p){return T("reply",p.b);}));
+  }
+  return q;
+}
+function buildFree(kind,ci){
+  var a=LINES.filter(function(x){return (ci<0||x.c===ci)&&(kind!=="reply"||x.side==="b");});
+  return shuffle(a).slice(0,10).map(function(x){return T(kind,x);});
+}
+
+/* ===== 練習の進行 ===== */
+var tab="day",ses=null,st=null,free={k:"listen",c:-1},listC=0,all3=false;
+function start(q,isFree){ses={q:q,i:0,ok:0,n:0,miss:[],free:isFree,total:q.length};show();}
+function show(){
+  hush();
+  if(ses.i>=ses.q.length){st=null;render();return;}
+  var t=ses.q[ses.i],x=t.x;st={t:t,done:false,ok:null,pick:null,line:[],peek:false};
+  if(t.k==="listen"){
+    var pool=LINES.filter(function(y){return y!==x&&y.side===x.side;}),near=shuffle(pool.filter(function(y){return y.c===x.c;})).slice(0,2);
+    var far=shuffle(pool.filter(function(y){return near.indexOf(y)<0;}))[0];
+    st.o=shuffle([x,far].concat(near));
+  }
+  if(t.k==="reply")st.o=shuffle([x].concat(x.pair.x.map(function(id){return BY[id];})));
+  if(t.k==="order"){
+    var w=txt(x).split(" "),lower=w.map(function(s){return s.toLowerCase();}),ex=[];
+    shuffle(LINES).some(function(y){if(y.c===x.c)return false;
+      var c=txt(y).split(" ").slice(1,-1).filter(function(s){return /^[\p{L}]{4,}$/u.test(s)&&lower.indexOf(s.toLowerCase())<0&&ex.indexOf(s)<0;})[0];
+      if(c)ex.push(c);return ex.length>=(w.length<4?2:1);});
+    st.chips=shuffle(w.concat(ex));
+  }
+  render();window.scrollTo(0,0);
+  if(t.k==="learn"||t.k==="listen")say(txt(x));
+  if(t.k==="reply")say(txt(x.pair.a));
+}
+function mark(ok){
+  var t=st.t,x=t.x,m=S.rec[S.lang],r=m[x.id],d=day();
+  if(st.done)return;
+  st.done=true;st.ok=ok;count();
+  if(!t.retry){ses.n++;if(ok)ses.ok++;else ses.miss.push(x);}
+  if(!ses.free){
+    if(t.main&&ok){r=r||{s:0,due:d,n:0};r.s=Math.min(GAP.length-1,r.s+1);r.due=d+GAP[r.s];r.n++;m[x.id]=r;}
+    else if(!ok){r=r||{s:1,due:d+1,n:0};r.s=1;r.due=d+1;r.n++;m[x.id]=r;}
+  }
+  if(!ok){var again={k:t.k,x:x,main:false,retry:true};ses.q.splice(Math.min(ses.q.length,ses.i+4),0,again);ses.total=ses.q.length;}
+  save();render();
+  if(t.k!=="listen")say(txt(x));
+}
+
+/* ===== 画面 ===== */
+function nav(){
+  $("nav").hidden=!!ses;$("foot").hidden=!!ses;
+  $("langs").innerHTML=Object.keys(L).map(function(k){return '<button data-lang="'+k+'"'+press(S.lang===k)+'>'+L[k].name+'</button>';}).join("");
+  $("tabs").innerHTML=[["day","今日"],["free","形式別"],["list","例文"],["set","設定"]].map(function(t){return '<button data-tab="'+t[0]+'"'+press(tab===t[0])+'>'+t[1]+'</button>';}).join("");
+}
+function sent(x){var v=x[S.lang];return '<p class="big" lang="'+L[S.lang].html+'">'+esc(v.t)+'</p>'+(v.k&&S.kana?'<p class="kana">'+esc(v.k)+'</p>':'');}
+function memo(x){var n=x[S.lang].n;return n?'<p class="memo">'+esc(n)+'</p>':'';}
+var PLAY='<div class="play"><button data-a="play">もう一度聞く</button><button data-a="slow">ゆっくり聞く</button></div>';
+function sceneOpts(v,allToo){return (allToo?'<option value="-1">すべての場面</option>':'')+DATA.map(function(c,i){return '<option value="'+i+'"'+(i===v?" selected":"")+'>'+esc(c.name)+'</option>';}).join("");}
+
+function home(){
+  var n=due().length,u=unseenPairs(),k=Object.keys(S.rec[S.lang]).filter(function(i){return BY[i];}).length,d=(S.days[day()]||{})[S.lang]||0;
+  var rv=Math.min(n,MAX_REVIEW),nw=rv<MAX_REVIEW?Math.min(NEW_PAIRS,u.length)*2:0,h='<div class="card">';
+  h+='<p class="ask">'+(rv?'復習 '+rv+'文'+(nw?'と、':''):'')+(nw?'新しい文 '+nw+'文':'')+(!rv&&!nw?'今日の復習はありません。':'')+'</p>';
+  if(rv||nw){h+='<button class="main" data-a="daily">始める</button>';if(nw)h+='<p class="small" style="margin-top:10px">新しい文は、会話の1往復ずつ覚えます。</p>';}
+  else{var nx=Math.min.apply(null,LINES.map(function(x){return rec(x.id).due;}))-day();h+='<p class="small">次の復習は'+nx+'日後です。「形式別」では、いつでも練習できます。</p>';}
+  h+='</div><div class="card"><p style="margin:0">始めた文 '+k+' / '+LINES.length+'</p><div class="bar"><i style="width:'+(k*100/LINES.length)+'%"></i></div><p class="small" style="margin:0">今日答えた数 '+d+'問。覚えた文は、1日後、3日後、7日後と間をあけてまた出ます。間違えた文は翌日に出ます。</p></div>';
+  return h;
+}
+function freeView(){
+  return '<div class="card"><p class="ask">練習の形式</p><div class="opts">'+Object.keys(KIND).map(function(k){
+    var d={listen:"音を聞いて意味を選ぶ",order:"単語を並べて文を作る",reply:"相手の言葉に合う返事を選ぶ",speak:"日本語を見て声に出す"}[k];
+    return '<button data-kind="'+k+'"'+press(free.k===k)+(free.k===k?' style="border-color:var(--acc);background:var(--accbg)"':'')+'><b>'+KIND[k]+'</b><br><span class="small">'+d+'</span></button>';}).join("")+
+    '</div><p><select id="freeC" aria-label="場面" style="width:100%">'+sceneOpts(free.c,true)+'</select></p><button class="main" data-a="free">10問始める</button><p class="small" style="margin:10px 0 0">ここでの結果は、復習の予定には影響しません。</p></div>';
+}
+function listView(){
+  var c=DATA[listC],ls=all3?["e","d","f"]:[S.lang],h='<div class="card"><p><select id="listC" aria-label="場面" style="width:100%">'+sceneOpts(listC)+'</select></p><div class="play"><button data-a="playall">続けて聞く</button><button data-a="all3"'+press(all3)+'>'+(all3?L[S.lang].name+'だけ':'3言語を並べる')+'</button></div>';
+  c.pairs.forEach(function(p){["a","b"].forEach(function(s){var x=p[s];
+    ls.forEach(function(l,i){var v=x[l];
+      h+='<div class="row'+(s==="b"?" b":"")+'"'+(i||s==="b"?' style="border-top-style:dotted"':'')+'><div>'+(i?'':'<p class="small">'+esc(ja(x,all3?null:l))+'</p>')+'<p class="t" lang="'+L[l].html+'">'+esc(v.t)+'</p>'+(v.k&&S.kana?'<p class="small">'+esc(v.k)+'</p>':'')+(!all3&&v.n?'<p class="small">'+esc(v.n)+'</p>':'')+'</div><button data-say="'+x.id+'" data-l="'+l+'" aria-label="'+esc(v.t)+' を聞く">聞く</button></div>';});});});
+  return h+'</div>';
+}
+function setView(){
+  var h='<div class="card set"><label>カタカナの読みを出す<input type="checkbox" id="kana"'+(S.kana?" checked":"")+'></label><label>いつもゆっくり読む<input type="checkbox" id="slow"'+(S.slow?" checked":"")+'></label>',vs=voices(S.lang),v=voice(S.lang);
+  if(vs.length)h+='<label>'+L[S.lang].name+'の声<select id="voice">'+vs.map(function(o){return '<option value="'+esc(o.voiceURI)+'"'+(o===v?" selected":"")+'>'+esc(o.name)+'</option>';}).join("")+'</select></label>';
+  h+='<button data-a="test">声を試す</button></div><div class="card"><details><summary>記録のバックアップ</summary><p class="small">「記録を書き出す」で出た文字を保存しておくと、別の端末でも「記録を戻す」で続きから使えます。</p><textarea id="box" aria-label="記録の文字"></textarea><div class="play" style="margin-top:8px"><button data-a="out">記録を書き出す</button><button data-a="in">記録を戻す</button></div><p class="small" id="msg" role="status"></p><button data-a="clear" style="color:var(--ng)">記録を消す</button></details></div>';
+  return h;
+}
+function sesView(){
+  var h='<div class="top"><span class="small">'+L[S.lang].name+'　'+Math.min(ses.i+1,ses.q.length)+' / '+ses.q.length+'</span><button data-a="quit">やめる</button></div><div class="bar"><i style="width:'+(ses.i*100/ses.q.length)+'%"></i></div>';
+  if(!st){
+    h+='<div class="card"><p class="big">おつかれさまでした</p><p>'+ses.n+'問中 '+ses.ok+'問正解</p>';
+    if(ses.miss.length)h+='<p class="ask">間違えた文</p>'+ses.miss.filter(function(x,i,a){return a.indexOf(x)===i;}).map(function(x){return '<div class="row"><div><p class="small">'+esc(ja(x))+'</p><p class="t" lang="'+L[S.lang].html+'">'+esc(txt(x))+'</p></div><button data-say="'+x.id+'" data-l="'+S.lang+'">聞く</button></div>';}).join("");
+    return h+'<button class="main" data-a="quit" style="margin-top:12px">最初の画面へ</button></div>';
+  }
+  var t=st.t,x=t.x,la=' lang="'+L[S.lang].html+'"',mute=!canSpeak(S.lang);
+  h+='<div class="card"><p class="small">'+(t.retry?'もう一度　':'')+(t.k==="learn"?'新しい文':KIND[t.k])+'　'+esc(DATA[x.c].name)+'</p>';
+  if(t.k==="learn")return h+(x.side==="b"?'<p class="small">「'+esc(ja(x.pair.a))+'」への返事</p>':'')+sent(x)+'<p class="ja">'+esc(ja(x))+'</p>'+memo(x)+PLAY+'<p class="small">音をまねして、2〜3回声に出してから次へ進みましょう。</p><button class="main" data-a="next">次へ</button></div>';
+  if(t.k==="listen"){
+    h+='<p class="ask">どういう意味ですか？</p>'+PLAY;
+    if(!st.done)h+=(st.peek||mute)?'<p class="big"'+la+'>'+esc(txt(x))+'</p>':'<p><button data-a="peek">文字を見る</button></p>';
+    h+='<div class="opts">'+st.o.map(function(o,i){return '<button data-i="'+i+'"'+cls(o,i,x)+'>'+esc(ja(o))+'</button>';}).join("")+'</div>';
+  }
+  if(t.k==="reply"){
+    h+='<p class="ask">相手の言葉に合う返事はどれですか？</p><p class="big"'+la+'>'+esc(txt(x.pair.a))+'</p>'+(st.done?'<p class="small">'+esc(ja(x.pair.a))+'</p>':'')+(st.done?'':PLAY);
+    h+='<div class="opts">'+st.o.map(function(o,i){return '<button data-i="'+i+'"'+cls(o,i,x)+la+'>'+esc(txt(o))+(st.done?'<br><span class="small" lang="ja">'+esc(ja(o))+'</span>':'')+'</button>';}).join("")+'</div>';
+  }
+  if(t.k==="order"){
+    h+='<p class="ja"><b>'+esc(ja(x))+'</b></p><div class="line" aria-label="作った文">'+st.line.map(function(c,i){return '<button class="chip" data-un="'+i+'"'+la+(st.done?" disabled":"")+'>'+esc(st.chips[c])+'</button>';}).join("")+'</div>';
+    if(!st.done)h+='<div class="pool">'+st.chips.map(function(c,i){return '<button class="chip'+(st.line.indexOf(i)>=0?" used":"")+'" data-ch="'+i+'"'+la+'>'+esc(c)+'</button>';}).join("")+'</div><p class="small">使わない単語も混ざっています。</p><button class="main" data-a="check"'+(st.line.length?"":" disabled")+'>答え合わせ</button> <button data-a="giveup" style="width:100%;margin-top:8px">わからない</button>';
+  }
+  if(t.k==="speak"){
+    h+=(x.side==="b"?'<p class="small">相手: <span'+la+'>'+esc(txt(x.pair.a))+'</span></p>':'')+'<p class="ja"><b>'+esc(ja(x))+'</b></p>';
+    if(!st.peek)h+='<p>'+L[S.lang].name+'で声に出して言ってから、答えを見てください。</p><button class="main" data-a="reveal">答えを見る</button>';
+    else if(!st.done)h+=sent(x)+memo(x)+PLAY+'<p class="ask">言えましたか？</p><div class="play"><button data-a="said">言えた</button><button data-a="unsaid">言えなかった</button></div>';
+  }
+  if(st.done){
+    h+='<div class="res '+(st.ok?"ok":"ng")+'" role="status"><p class="r">'+(t.k==="speak"?(st.ok?"言えました":"あとでもう一度出します"):(st.ok?"正解":"不正解。あとでもう一度出します"))+'</p>'+sent(x)+(t.k==="listen"?'<p class="ja">'+esc(ja(x))+'</p>':'')+memo(x)+(t.k==="listen"?'':PLAY)+'<button class="main" data-a="next">次へ</button></div>';
+  }
+  return h+'</div>';
+}
+function cls(o,i,x){return st.done?' disabled class="'+(o===x?"good":(st.pick===i?"bad":""))+'"':'';}
+function render(){
+  nav();warn();
+  $("main").innerHTML=ses?sesView():tab==="day"?home():tab==="free"?freeView():tab==="list"?listView():setView();
+}
+
+/* ===== 操作 ===== */
+var clr=false,run=0;
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b||b.disabled)return;
+  var d=b.dataset,a=d.a;
+  if(a!=="playall")run++;
+  if(d.lang){hush();S.lang=d.lang;save();render();return;}
+  if(d.tab){hush();tab=d.tab;clr=false;render();return;}
+  if(d.kind){free.k=d.kind;render();return;}
+  if(d.say){say(BY[d.say][d.l].t,d.l);return;}
+  if(d.i!==undefined&&st){st.pick=+d.i;mark(st.o[st.pick]===st.t.x);return;}
+  if(d.ch!==undefined){st.line.push(+d.ch);render();return;}
+  if(d.un!==undefined){st.line.splice(+d.un,1);render();return;}
+  if(a==="daily")start(buildDaily(),false);
+  else if(a==="free")start(buildFree(free.k,free.c),true);
+  else if(a==="quit"){hush();ses=null;st=null;render();window.scrollTo(0,0);}
+  else if(a==="next"){ses.i++;show();}
+  else if(a==="play"||a==="slow"){var x=st.t.x;say(txt(st.t.k==="reply"&&!st.done?x.pair.a:x),null,a==="slow");}
+  else if(a==="peek"){st.peek=true;render();}
+  else if(a==="reveal"){st.peek=true;render();say(txt(st.t.x));}
+  else if(a==="said"||a==="unsaid")mark(a==="said");
+  else if(a==="giveup")mark(false);
+  else if(a==="check"){var v=st.t.x[S.lang],s=st.line.map(function(c){return st.chips[c];}).join(" ");mark(s===v.t||v.alt.indexOf(s)>=0);}
+  else if(a==="all3"){all3=!all3;render();}
+  else if(a==="playall"){var my=++run,q=[];DATA[listC].pairs.forEach(function(p){q.push(p.a,p.b);});
+    hush();(function go(i){if(my!==run||i>=q.length)return;say(txt(q[i]),null,false,function(){setTimeout(function(){go(i+1);},500);});})(0);}
+  else if(a==="test")say(txt(LINES[0]));
+  else if(a==="out"){$("box").value=JSON.stringify(S);$("box").select();$("msg").textContent="枠の文字を全部コピーして保存してください。";}
+  else if(a==="in"){try{S=merge(JSON.parse($("box").value));save();render();$("msg").closest("details").open=true;$("msg").textContent="記録を戻しました。";}catch(err){$("msg").textContent="読み込めませんでした。書き出した文字を全部貼り付けてください。";}}
+  else if(a==="clear"){if(!clr){clr=true;b.textContent="もう一度押すと、3言語の記録が全部消えます";return;}clr=false;S=fresh();save();render();}
+});
+document.addEventListener("change",function(e){var t=e.target;
+  if(t.id==="freeC")free.c=+t.value;
+  else if(t.id==="listC"){run++;hush();listC=+t.value;render();}
+  else if(t.id==="kana"){S.kana=t.checked;save();}
+  else if(t.id==="slow"){S.slow=t.checked;save();}
+  else if(t.id==="voice"){S.voice[S.lang]=t.value;save();say(txt(LINES[0]));}
+});
+render();
+</script>
+</body>
+</html>
