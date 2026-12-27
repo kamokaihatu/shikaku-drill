@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>金属アーク溶接等作業主任者 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>金属アーク溶接等作業主任者 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の54問のうち31問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの23問は、公的な資料での確認がまだです。この問題集は学科の予習や復習のためのもので、講習や特別教育の代わりにはなりません。溶接の安全の問題は、アーク溶接等の特別教育の問題集と共通です。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="hyume-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","選任と職務","金属アーク溶接等作業主任者は、どの者から選ぶか",["技能講習を修了した者","特別教育を修了した者","免許を受けた者","職長教育を修了した者"],"作業主任者には、免許が必要なものと、技能講習でよいものがある。これは技能講習のほう。"],
+["q002","選任と職務","同じ場所の1つの作業で、金属アーク溶接等作業主任者を2人以上選んだとき、事業者がすることは",["それぞれの職務の分担を定める","年長の者だけに職務を行わせる","労働基準監督署長の許可を受ける","片方の選任を取り消す"],"だれが何を受け持つかを、はっきりさせておく。"],
+["q003","選任と職務","金属アーク溶接等作業主任者を選んだとき、作業場で周知するものは",["氏名と、行わせる事項","住所と、電話番号","年齢と、経験の年数","賃金と、勤務の時間"],"見やすい箇所に掲示するなどして、関係労働者に知らせる。"],
+["q004","選任と職務","金属アーク溶接等作業主任者の技能講習修了証をなくし、これからもその仕事に就くとき、再交付はどこに申し込むか（業務を続けている場合）",["修了証を交付した登録教習機関","住所地の市町村役場","勤め先の健康保険組合","最寄りの警察署"],"氏名が変わったときの書替えも、同じ登録教習機関に申し込む。"],
+["q005","選任と職務","金属アーク溶接等作業主任者が、受け持てる作業は",["溶接ヒュームに関わる作業だけ","すべての特定化学物質の作業","有機溶剤を使う塗装の作業","石綿の除去の作業"],"講習の科目を、金属アーク溶接等作業に限っているため。"],
+["q006","選任と職務","金属アーク溶接等作業主任者の職務に、当たらないものは",["溶接の代金を決める","作業の方法を決め、労働者を指揮する","全体換気装置などを点検する","保護具の使用状況を監視する"],"ヒュームに汚染されず、吸い込まないようにする。"],
+["q007","選任と職務","金属アーク溶接等作業主任者が、全体換気装置などを点検する間隔は",["1か月を超えない期間ごと","1週間を超えない期間ごと","6か月を超えない期間ごと","1年を超えない期間ごと"],"健康障害を予防するための装置を点検する。"],
+["q008","選任と職務","金属アーク溶接等作業に、含まれないものは",["はんだごてによる、はんだ付け","アーク溶接","アークを使う溶断","アークを使うガウジング"],"溶接ヒュームを製造し、取り扱う作業が対象。"],
+["q009","溶接ヒュームの措置","溶接ヒュームが発生する金属アーク溶接を、屋内で行うときに必要な措置は",["全体換気装置による換気など","窓を全部閉める","酸素を室内に吹き込む","冷房を強くする"],"同じか、それ以上の効果のある措置でもよい。"],
+["q010","溶接ヒュームの措置","金属アーク溶接等を継続して行う屋内作業場で、呼吸用保護具を選ぶ元になるものは",["空気中の溶接ヒュームの濃度","作業者の身長と体重と年齢","溶接棒の1本あたりの値段","作業場の床の面積と天井の色"],"作業方法を新しくするときや変えるときに測定する。"],
+["q011","溶接ヒュームの措置","金属アーク溶接等で、面体のある呼吸用保護具が適切に装着されているか、確認するのは",["1年以内ごとに1回","5年以内ごとに1回","3年以内ごとに1回","入社時の1回だけ"],"継続して行う屋内作業場での決まり。フィットテストという。"],
+["q012","溶接ヒュームの措置","金属アーク溶接等を行う屋内作業場の床などの掃除は",["水洗などで、毎日1回以上","乾いたほうきで、月に1回","圧縮空気で飛ばし、週に1回","年末の大掃除で、年に1回"],"真空掃除機などを使い、ヒュームを舞い上がらせない。"],
+["q013","溶接ヒュームの措置","亜鉛めっきした鋼材の溶接で、ヒュームを吸って起きやすいのは",["金属熱","減圧症","熱けいれん","凍傷"],"数時間後に、発熱や寒けが出る。"],
+["q014","溶接ヒュームの措置","溶接の方法を新しくするとき、測定で、試料採取機器を着ける所は",["溶接をする労働者の体","作業場の天井","換気扇の外側","溶接機の内部"],"個人ばく露測定という。"],
+["q015","溶接ヒュームの措置","溶接ヒュームの濃度を測るのは、どんなときか",["溶接の方法を新しくするとき","毎日の作業が終わったとき","事務所を引っ越すとき","3か月以内ごとに1回"],"継続して行う屋内作業場が対象。"],
+["q016","溶接ヒュームの措置","溶接ヒュームの濃度の測定の結果に応じて、とる措置は",["換気装置の風量を増やす","照明を暗くする","作業の時間を延ばす","溶接棒を湿らせる"],"措置の後、もう一度測って、効果を確かめる。"],
+["q017","溶接ヒュームの措置","溶接ヒュームの濃度の測定の記録は、いつまで保存するか",["その方法をやめてから3年","測定の日から数えて1か月","工事が終わる日まで","労働者が辞める日まで"],"測定の日時、方法、結果などを記録する。"],
+["q018","溶接ヒュームの措置","呼吸用保護具の装着の確認（フィットテスト）の記録は、何年間保存するか",["3年間","1年間","5年間","30年間"],"1年以内ごとに1回、定期に行う。"],
+["q019","溶接ヒュームの措置","金属アーク溶接を行う屋内作業場で、全体換気装置を設けたとき、局所排気装置は",["設けなくてもよい","必ず設ける","2台設ける","設けてはならない"],"溶接ヒュームを減らすため、全体換気か同等以上の措置をとる。"],
+["q020","溶接ヒュームの措置","溶接ヒュームなど第2類物質の作業場で、禁止されるものは",["喫煙と飲食","会話","水分の補給を別室で行うこと","手洗い"],"見やすい箇所に表示するなどして禁止する。"],
+["q021","溶接ヒュームの措置","呼吸用保護具は、どれだけの数を備えるか",["同時に働く人数以上","同時に働く人数の半分","作業場に1つ","3人に1つ"],"いつも有効で、清潔に保つ。"],
+["q022","溶接ヒュームの措置","溶接ヒュームなど第2類物質を常に扱う作業で、作業場以外の場所に設けるものは",["休憩室","宿泊所","食料の倉庫","娯楽室"],"粉状のものでは、入口で付着した物を取り除く措置もとる。"],
+["q023","溶接ヒュームの措置","第2類物質を扱う作業のために、設けるものに当たらないものは",["仮眠のための寝台","洗眼の設備","うがいの設備","更衣の設備"],"洗濯のための設備も必要。"],
+["q024","健康への影響","溶接ヒュームに含まれるマンガンで、起こるおそれのある慢性の障害は",["神経の障害","虫歯","近視","骨折"],"手の震えや、歩きにくさなどの症状が出る。"],
+["q025","健康への影響","溶接ヒュームは、発がん性について、国際がん研究機関（IARC）でどう分類されているか",["ヒトに発がん性がある","発がん性はない","分類されていない","動物だけに発がん性がある"],"グループ1に分類される。"],
+["q026","健康への影響","金属熱の症状として、正しいものは",["数時間後に、発熱や悪寒が出る","直ちに失明する","10年後に骨が折れる","指が白くなる"],"亜鉛などのヒュームを吸った後に起こり、多くは1日ほどで治まる。"],
+["q027","健康への影響","溶接ヒュームを長年吸い込むと、肺に起こる病気は",["じん肺","白内障","減圧症","騒音性難聴"],"アーク溶接の作業も、じん肺法の粉じん作業に当たる場合がある。"],
+["q028","健康への影響","狭い所で炭酸ガスアーク溶接をするとき、注意する有害なガスは",["一酸化炭素","ヘリウム","水蒸気","水素だけ"],"炭酸ガスが高温で分解して生じる。"],
+["q029","健康への影響","アークの紫外線で、空気中の酸素からできる刺激性のガスは",["オゾン","メタン","プロパン","アンモニア"],"アルミニウムの溶接などで多く出る。"],
+["q030","健康への影響","塩素系の有機溶剤で洗った部品を、乾かないうちに溶接すると、生じるおそれのある有毒なガスは",["ホスゲン","ヘリウム","アルゴン","窒素"],"紫外線や熱で分解して生じる。"],
+["q031","健康への影響","ヒュームの粒子の大きさは、およそどれくらいか",["1μm以下が多い","10μm以上が多い","100μm以上が多い","1mm以上が多い"],"とても細かいので、肺の奥まで届く。"],
+["q032","保護具と換気","溶接ヒュームに使う呼吸用保護具で、適切なものは",["防じんマスクか、電動ファン付き","花粉用の布マスク","防毒マスクの吸収缶だけ","ぬれたタオル"],"国家検定に合格したものを使う。"],
+["q033","保護具と換気","防じんマスクの型式で、「RL3」の「R」が示すものは",["取替え式","使い捨て式","電動ファン付き","送気式"],"「D」は使い捨て式。数字が大きいほど、捕集の効率が高い。"],
+["q034","保護具と換気","指定防護係数が10のマスクを着けると、面体の中の有害物の濃度は、外の何分の1以下になると見込むか",["10分の1","2分の1","100分の1","1000分の1"],"正しく装着した場合の目安の値。"],
+["q035","保護具と換気","作業場のマンガンの濃度が0.25mg/m³のとき、必要な要求防護係数は（基準の0.05mg/m³で割る）",["5","0.2","2","50"],"0.25÷0.05＝5。これより大きい指定防護係数のマスクを選ぶ。"],
+["q036","保護具と換気","マスクを着けるたびに、自分で漏れを確かめることを何というか",["シールチェック","ストレスチェック","パッチテスト","クロスチェック"],"フィットチェックともいう。吸気口をふさいで吸い、吸い付くかを見る。"],
+["q037","保護具と換気","防じんマスクの面体と顔の間に、入れてはならないものは",["タオルや、長いひげ","排気弁","しめひも","ろ過材"],"すき間ができて、ヒュームが入る。"],
+["q038","保護具と換気","溶接の作業での、立ち位置として正しいものは",["風上に立ち、煙を避ける","風下に立ち、煙を浴びる","煙の真上に顔を出す","どこでもよい"],"ヒュームが、呼吸する所を通らないようにする。"],
+["q039","保護具と換気","炭酸ガスアーク溶接で、溶接部に強い風が当たると",["空気が入り、気孔ができる","溶接部の強さが増す","ヒュームが全く出なくなる","電圧が0になる"],"換気の風は、溶接部で強くなり過ぎないようにする。"],
+["q040","保護具と換気","溶接の煙を、発生する所の近くで吸い込むフードの利点は",["広がる前に取り除ける","溶接の電流が増える","電気代がかからなくなる","保護具の点検がいらなくなる"],"ヒューム吸引トーチや、移動式のフードもある。"],
+["q041","溶接の安全","溶接棒ホルダーに必要な性能は",["絶縁効力と耐熱性","防水性と軽さ","磁力と弾力","透明さと柔らかさ"],"自動溶接を除く、アーク溶接等の作業で使うもの。"],
+["q042","溶接の安全","自動電撃防止装置を使わなければならない高さは、墜落のおそれのある場所で何m以上か",["2m","1m","5m","10m"],"鉄骨など導電性の高い接地物に触れるおそれがある場所での、交流アーク溶接。"],
+["q043","溶接の安全","高さにかかわらず、自動電撃防止装置を使わなければならない場所は",["導電体に囲まれた狭いボイラーの胴の内部","木の床が広く張られた乾いた作業場","屋外の、草の生えた広い平らな場所","照明の明るい、工場の広い通路の上"],"船の二重底の内部なども同じ。"],
+["q044","溶接の安全","自動電撃防止装置の働きは",["休止中に出力側の電圧を下げる","アークの光を弱くして目を守る","溶接の電流を自動で2倍にする","溶接棒を自動で前へ送り出す"],"ホルダーの交換時などの感電を防ぐ。"],
+["q045","溶接の安全","ホルダーや自動電撃防止装置は、いつ点検するか",["その日の使用を開始する前","1年を超えない期間ごと","1か月を超えない期間ごと","使用中に壊れて止まったとき"],"ホルダーは絶縁防護部分とケーブル接続部の損傷を、装置は作動状態を見る。"],
+["q046","溶接の安全","感電の危険が大きくなるのは、体がどんな状態のときか",["汗でぬれている","乾いた手袋をしている","絶縁靴をはいている","乾いた木の台に乗っている"],"ぬれると皮膚の抵抗が下がる。"],
+["q047","溶接の安全","感電した人を見つけたとき、最初にすることは",["電源を切る","素手で引き離す","水をかける","そのまま様子を見る"],"切れないときは、乾いた木など絶縁物を使って離す。"],
+["q048","溶接の安全","アーク溶接など、強烈な光線を発散する場所は、どうするか",["区画する","照明を消す","鏡で囲む","だれでも見えるようにする"],"作業上やむを得ないときを除く。適当な保護具も備える。"],
+["q049","溶接の安全","アークの光で起きる、目の急性の障害は",["電気性眼炎","緑内障","色覚の異常","近視"],"紫外線が原因。数時間後に、目の痛みや涙が出る。"],
+["q050","溶接の安全","アーク溶接で目を守るため、溶接面に付けるものは",["遮光プレート","透明なガラスだけ","赤いセロハン","拡大レンズ"],"溶接の電流に合った遮光度の番号を選ぶ。"],
+["q051","溶接の安全","換気の悪い場所で溶接するとき、換気のために使ってはならないものは",["酸素","空気","送風機","排風機"],"酸素が濃いと、衣服などが激しく燃える。"],
+["q052","溶接の安全","ドラムかんを溶接する前に、必要なことは",["油類や危険物を取り除く","ふたを固く閉める","中に油を足す","外側を塗装する"],"残った蒸気に引火して、爆発することがある。"],
+["q053","溶接の安全","多量の燃えやすい物があり、火災のおそれのある場所で、アークを発することは",["禁止されている","短時間なら自由","雨の日なら自由","保護眼鏡があれば自由"],"点火源になるおそれのある機械や火気を使ってはならない。"],
+["q054","溶接の安全","タンクの内部で、炭酸ガスを使う溶接を行うとき、換気で保つ酸素の濃度は",["18%以上","10%以上","15%以上","5%以上"],"換気か、空気呼吸器等の使用の、どちらかの措置を講じる。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【金属アーク溶接等作業主任者ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

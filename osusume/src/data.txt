@@ -45,6 +45,7 @@ kikenko|gas|3|150|2|試|d:kagaku+e:col/o4:kiken1~kiken6;kiken2~kiken4;kiken3;kik
 boiler2|gas,biru|2|60|3|試|-|試験はだれでも受けられます。免許には、実技講習か実務の経験と、18歳以上であることが必要です。
 boilertori|gas,biru|1|14|1|講|-|技能講習です。小規模なボイラーだけを取り扱えます。年齢の条件は、講習を行う機関の案内で確かめてください。
 atsuryoku|gas,anzen|2|14|1|講|-|技能講習です。年齢の条件は、講習を行う機関の案内で確かめてください。
+kagakuatsu|gas,anzen|2|24|1|講|?|技能講習です。化学設備の取扱いの経験が5年以上必要です。
 boiler1|gas,biru|3|120|1|試|o:boiler2,boilertoku/o:enekannetsu+?/?|2級ボイラー技士の免許がある人などが受けられます。
 boilertoku|gas|4|250|0|試|o:boiler1/o:enekannetsu+?/?|1級ボイラー技士の免許がある人などが受けられます。
 boilerseibi|gas|2|50|0|試|-|試験はだれでも受けられます。免許には、整備の実務などの経験が必要です。
@@ -72,6 +73,8 @@ kougaisui|kankyo|3|200|2|試|-|
 kougaitai|kankyo|3|200|2|試|-|
 kougaisouon|kankyo|3|120|1|試|-|
 kougaidx|kankyo|3|120|0|試|-|
+kougaifunjin|kankyo|2|80|1|試|-|特定粉じんと一般粉じんの、2つの区分があります。
+shuki|kankyo|2|80|1|試|a18|試験は18歳から受けられます。筆記の試験のほかに、嗅覚の検査があります。
 tokukan|kankyo|2|10|2|講|-|講習で取るほか、看護師などの資格や、学歴と実務の経験で認められる場合もあります。
 keiryokan|kankyo|5|500|1|試|-|試験はだれでも受けられます。登録には、実務か講習が必要です。
 keiryoippan|kankyo|4|350|0|試|-|試験はだれでも受けられます。登録には、実務か講習が必要です。
@@ -176,6 +179,7 @@ shokucho|anzen,kenchiku,doboku|1|14|2|講|-|2日ほどの教育で、試験は�
 sanketsu|anzen,mizu,doboku|2|18|2|講|-|3日ほどの技能講習です。受講は18歳以上としている機関が多いです。
 yuki|anzen,kankyo|2|14|2|講|-|2日ほどの技能講習です。受講は18歳以上としている機関が多いです。
 tokka|anzen,kankyo|2|14|2|講|-|2日ほどの技能講習です。受講は18歳以上としている機関が多いです。
+hyume|anzen,juki|1|8|1|講|-|技能講習です。溶接ヒュームに関わる作業に限った講習です。年齢の条件は、講習を行う機関の案内で確かめてください。
 ishiwata|anzen,kenchiku|2|12|2|講|-|2日ほどの技能講習です。受講は18歳以上としている機関が多いです。
 ishiwatatoku|anzen,kenchiku|1|5|1|講|-|1日の特別教育です。
 sagyokankyo2|kankyo,anzen|3|250|1|試|e:col+d:R+x:eisei1/e:hs+d:R+x:eisei3/e:col+x:eisei3/e:hs+x:eisei5/x:eisei8/?|学歴と学科に応じた、労働衛生の実務が必要です。学歴を問わない場合は8年以上です。合格後に講習もあります。

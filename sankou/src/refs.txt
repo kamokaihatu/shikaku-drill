@@ -133,7 +133,8 @@ kougaisui
 kougaitai
 kougaisouon
 kougaidx
-公害防止管理者（粉じん）;公害防止主任管理者
+kougaifunjin
+公害防止主任管理者
 @日本下水道事業団|公式 https://www.jswa.go.jp/kentei/shikengaiyo.html|過去問 https://www.jswa.go.jp/kentei/pdf/r8mondai_seito.pdf
 gesui3
 下水道技術検定1種;下水道技術検定2種;下水道管理技術認定試験（管路施設）
@@ -165,7 +166,7 @@ hoshasen2|過去問 https://www.nustec.or.jp/syunin/syunin05.html
 @環境省（狩猟免許は各都道府県）|案内 https://www.env.go.jp/nature/choju/effort/effort8/hunter/license.html
 syuryo
 @におい・かおり環境協会|案内 https://orea.or.jp/hanteishi/shiken/|教材 https://orea.or.jp/category/text/jukensankousyo/
-臭気判定士
+shuki
 @日本産業廃棄物処理振興センター|案内 https://www.jwnet.or.jp/workshop/assets/files/2026_tokuseki_schedule.pdf
 tokukan
 @日本生態系協会|公式 https://www.biotop-kanrishi.org/|過去問（会員用） https://www.biotop-kanrishi.org/biokan_05.htm
@@ -259,6 +260,7 @@ tailgate
 sanketsu|教材 https://shop.jisha.or.jp/products/23423
 yuki|教材 https://shop.jisha.or.jp/products/23442
 tokka|教材 https://shop.jisha.or.jp/products/23441
+hyume
 jiyama
 zuidou
 fukkou
@@ -279,10 +281,11 @@ namari
 gasyousetsu
 boilertori
 atsuryoku
+kagakuatsu
 kaitaiki
 kisokouji
 >安全衛生
-コンクリート破砕器作業主任者;化学設備関係第1種圧力容器取扱作業主任者;金属アーク溶接等作業主任者
+コンクリート破砕器作業主任者
 @東京都の例（試験は都道府県ごと）|過去問 https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken
 dokugeki
 @不動産適正取引推進機構|公式 https://www.retio.or.jp/|過去問 https://www.retio.or.jp/exam/past_ques_ans/other/
