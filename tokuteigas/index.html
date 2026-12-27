@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>特定高圧ガス取扱主任者（講習） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>特定高圧ガス取扱主任者（講習） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の43問のうち33問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの10問は、公的な資料での確認がまだです。この問題集は講習の予習や復習のためのもので、講習の代わりにはなりません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="tokuteigas-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","特定高圧ガスと届出","特定高圧ガス取扱主任者は、どこに選任するか",["特定高圧ガス消費者の事業所ごと","高圧ガスの販売所ごと","都道府県ごと","高圧ガスの容器の製造所ごと"],"消費する事業者が、事業所ごとに選任する。"],
+["q002","特定高圧ガスと届出","特定高圧ガスに含まれないものは",["圧縮窒素","圧縮水素","液化酸素","液化塩素"],"ほかに、圧縮天然ガス、液化アンモニア、液化石油ガス、特殊高圧ガスがある。"],
+["q003","特定高圧ガスと届出","数量にかかわらず特定高圧ガスになる「特別の注意を要するもの」に、当たるものは",["モノシラン","プロパン","酸素","アンモニア"],"ホスフィン、アルシン、ジボランなど7種類がある。"],
+["q004","特定高圧ガスと届出","特別の注意を要する7種類のガスに、含まれないものは",["塩素","アルシン","ジボラン","セレン化水素"],"モノシラン、ホスフィン、モノゲルマン、ジシランも含まれる。塩素は、貯蔵の量で決まる。"],
+["q005","特定高圧ガスと届出","圧縮水素を消費するとき、特定高圧ガス消費者になる貯蔵能力は、容積で何m³以上か",["300m³","100m³","1000m³","3000m³"],"圧縮天然ガスも同じ300m³。"],
+["q006","特定高圧ガスと届出","液化酸素を消費するとき、特定高圧ガス消費者になる貯蔵能力は、質量で何kg以上か",["3000kg","300kg","1000kg","10000kg"],"液化アンモニアも3000kg。"],
+["q007","特定高圧ガスと届出","液化塩素を消費するとき、特定高圧ガス消費者になる貯蔵能力は、質量で何kg以上か",["1000kg","100kg","3000kg","10000kg"],"毒性が強く、ほかの液化ガスより少ない量で対象になる。"],
+["q008","特定高圧ガスと届出","特定高圧ガスの数量の基準が、質量3000kg以上と定められているガスは",["液化アンモニア","液化塩素","圧縮水素","圧縮天然ガス"],"液化塩素は1000kg、圧縮水素と圧縮天然ガスは容積300m³が基準。"],
+["q009","特定高圧ガスと届出","特定高圧ガスの消費の届出は、消費開始の日の何日前までに行うか",["20日","7日","14日","30日"],"都道府県知事に、施設や消費の方法を書いた書面を添えて届け出る。"],
+["q010","特定高圧ガスと届出","特定高圧ガスの消費の届出の相手は",["都道府県知事","経済産業大臣","消防署長","労働基準監督署長"],"事業所ごとに届け出る。"],
+["q011","特定高圧ガスと届出","貯蔵能力が少なくても、特定高圧ガス消費者になるのは",["ほかの事業所から、導管で供給を受ける者","容器を1本だけ買う者","ガスを運ぶだけの者","家庭で使う者"],"事業所の外から、導管で受け入れる場合も対象。"],
+["q012","取扱主任者","取扱主任者の仕事は",["特定高圧ガスの消費に係る保安の業務の管理","高圧ガスの販売の管理","高圧ガスの製造の許可","容器の刻印の検査"],"誠実に職務を行う義務がある。"],
+["q013","取扱主任者","取扱主任者を選任したとき、行うことは",["都道府県知事に届け出る","警察署に届け出る","市町村の広報に載せる","届出はいらない"],"解任したときも届け出る。"],
+["q014","取扱主任者","実務の経験だけで取扱主任者になるには、製造や消費の経験が何年以上いるか",["1年","2年","3年","5年"],"特殊高圧ガスは特殊高圧ガスの、そのほかは同じ種類のガスの経験がいる。"],
+["q015","取扱主任者","取扱主任者に選任できる人は",["協会が行う、取扱いの講習を修了した人","第二種販売主任者免状だけを持つ人","危険物取扱者の免状だけを持つ人","普通自動車免許だけを持つ人"],"大学や高専で理学か工学を修めた人、甲種化学責任者などの免状を持つ人も選べる。"],
+["q016","取扱主任者","高校で工業の課程を修めた人が選ばれるには、経験が何か月以上いるか",["6か月","1か月","3か月","24か月"],"特定高圧ガスの製造か消費の経験。"],
+["q017","取扱主任者","免状によって取扱主任者になれるものは",["第一種販売主任者免状","第二種販売主任者免状","第三種冷凍機械責任者免状","液化石油ガス設備士免状"],"甲種、乙種、丙種の化学責任者免状なども含まれる。"],
+["q018","取扱主任者","取扱主任者が、保安のためにする指示に対して、消費に従事する人は",["従わなければならない","従うかどうかを選べる","会社の許可があれば従う","書面がなければ従わなくてよい"],"保安を確保するための指示。"],
+["q019","消費の設備の基準","特殊高圧ガスの貯蔵設備等と、火気を使う場所との距離は、原則何m以上か",["8m","2m","5m","15m"],"流動防止措置や、火気を消す連動装置で代えることもできる。"],
+["q020","消費の設備の基準","特定高圧ガスの消費の事業所で、外から見やすいように掲げるものは",["警戒標","料金表","社旗","従業員の名簿"],"境界線も明示する。"],
+["q021","消費の設備の基準","可燃性ガスの消費設備を置く部屋の構造は",["漏れたガスが滞留しない","外の空気がまったく入らない","窓も換気口もない","天井の隅にガスがたまる"],"換気口や換気の装置を設ける。"],
+["q022","消費の設備の基準","貯蔵設備等の耐圧試験は、水などの液体を使うとき、常用の圧力の何倍以上か（第二種特定設備を除く）",["1.5倍","1.1倍","1.25倍","2倍"],"空気や窒素などの気体を使うときは1.25倍以上。"],
+["q023","消費の設備の基準","貯蔵設備等に設けるもので、圧力が上がり過ぎたとき、許容圧力以下に戻すものは",["安全装置","圧力計","逆止弁","流量計"],"安全弁や破裂板などがある。"],
+["q024","消費の設備の基準","特殊高圧ガスの安全弁に付ける放出管の、開口部の位置は",["除害設備内か、排気ダクト内","人の通る通路の上","部屋の床の近く","事務室の窓の外"],"毒性などが強いので、そのまま外に出さない。"],
+["q025","消費の設備の基準","特殊高圧ガスやアンモニア、塩素の減圧設備と、反応の設備との間の配管に設けるものは",["逆流防止装置","温度計だけ","のぞき窓","ごみ取りの網だけ"],"反応の設備から、ガスが逆に流れるのを防ぐ。"],
+["q026","消費の設備の基準","特殊高圧ガスの消費設備を、不活性ガスで置き換えられる構造にする理由は",["中に残ったガスを安全に除くため","ガスを濃くするため","設備を重くするため","ガスの色を変えるため"],"内部を真空にできる構造でもよい。"],
+["q027","消費の設備の基準","モノシランやホスフィンの排気ダクトを、定期的に点検する理由は",["生成物がたまることがあるため","ダクトの色が変わるため","空気が冷えるため","ダクトが伸びるため"],"たまっていたら、速やかに取り除く。"],
+["q028","消費の設備の基準","互いに反応する特殊高圧ガスの、排気ダクトの系統は",["別にする","1つにまとめる","途中でつなぐ","ダクトを使わない"],"混ざって、災害が起きるのを防ぐ。"],
+["q029","消費の設備の基準","消費設備の貯槽の支柱の決まりで、正しいものは",["同一の基礎に緊結する","それぞれ別の基礎に置く","基礎に固定しない","砂の上に置く"],"不同沈下で、ひずみが生じるのを防ぐ（一定の大きさ以上の貯槽）。"],
+["q030","危険時の措置と火気","消費施設が危険な状態になったとき、所有者や占有者は",["直ちに応急の措置をとる","翌日に措置を考える","知事の指示を待つ","そのまま使い続ける"],"省令で定める、災害の発生を防ぐための措置をとる。"],
+["q031","危険時の措置と火気","消費施設が危険な状態になったときの措置に、当たらないものは",["多くの人を集めて見学させる","消費の作業を中止する","設備内のガスを安全な場所へ移す","作業に必要な人のほかは退避させる"],"必要なら、付近の住民にも退避を警告する。"],
+["q032","危険時の措置と火気","高圧ガスの危険な状態を発見した人が、届け出る相手に含まれないものは",["郵便局","都道府県知事","警察官","消防吏員"],"消防団員や海上保安官でもよい。直ちに届け出る。"],
+["q033","危険時の措置と火気","特定高圧ガスを消費する事業所で、火気を取り扱えない場所を決めるのは",["特定高圧ガス消費者","近所の住民","消防団長","ガスの運転手"],"指定された場所では、だれも火気を取り扱ってはならない。"],
+["q034","ガスの性質","モノシランの、特に危険な性質は",["空気中で自然に燃え出すことがある","水に入れると、固まって沈む","燃えないが、空気よりとても重い","強いにおいで、必ず漏れが分かる"],"漏れると、火の気がなくても発火することがある。"],
+["q035","ガスの性質","アルシンの性質として、正しいものは",["毒性が非常に強く、可燃性である","無害で、燃えない","酸素と同じ働きをする","空気より軽く、無毒である"],"血液の赤血球を壊す。"],
+["q036","ガスの性質","塩素の性質として、正しいものは",["空気より重く、毒性の強い黄緑色の気体","空気より軽く、無色で無毒の気体","よく燃える、無臭の気体","水と反応せず、鉄を侵さない"],"水分があると、金属を強く腐食させる。"],
+["q037","ガスの性質","アンモニアが漏れたとき、適切な除害の方法は",["大量の水に吸収させる","火をつけて燃やす","油をまく","風下で待つ"],"水によく溶ける。銅や銅合金を侵すので、材料にも注意する。"],
+["q038","ガスの性質","液化酸素の設備に、使ってはならないものは",["油脂の付いた部品","禁油の圧力計","脱脂した配管","清浄な工具"],"酸素があると、油脂は激しく燃える。"],
+["q039","ガスの性質","水素の性質として、正しいものは",["空気より軽く、爆発範囲が広い","空気より重く、床にたまる","燃えると、煙が多く出る","酸素がなくても燃える"],"炎が見えにくく、空気中の爆発範囲は4〜75％。"],
+["q040","ガスの性質","LPガスが漏れたときの、ガスのたまり方は",["空気より重く、低い所にたまる","空気より軽く、天井にたまる","空気とは混ざらず、消える","すぐに液体に戻る"],"プロパンは、空気の約1.5倍の重さ。"],
+["q041","ガスの性質","容器から液化ガスを急に出したとき、弁や容器に霜が付く理由は",["蒸発するとき、周りから熱を奪うため","外の空気が、中に漏れているため","中のガスが、少しずつ燃えるため","容器の塗装が、古くなったため"],"冷えると圧力が下がり、ガスの出方も減る。"],
+["q042","ガスの性質","充塡容器を加熱するとき、適切な方法は",["40℃以下の温湯などを使う","バーナーで直接あぶる","熱湯をかける","電熱器の上に置く"],"直火で加熱すると、圧力が上がり破裂するおそれがある。"],
+["q043","ガスの性質","特殊高圧ガスを扱う場所の、ガス漏れ検知警報設備の目的は",["漏れを早く見つけて知らせる","ガスの使用量を計算する","部屋の温度を上げる","ガスの純度を高める"],"警報が鳴ったら、供給を止めて避難や除害を行う。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【特定高圧ガス取扱主任者（講習）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

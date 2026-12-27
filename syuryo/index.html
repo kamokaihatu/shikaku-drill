@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>狩猟免許（網猟・わな猟・銃猟） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>狩猟免許（網猟・わな猟・銃猟） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の58問のうち49問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの9問は、公的な資料での確認がまだです。4種類の免許の共通の内容を中心にした問題集です。猟期や禁止の区域は毎年変わることがあるので、都道府県の案内で確かめてください。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="syuryo-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","狩猟のしくみ","法律でいう「狩猟」とは、何によって狩猟鳥獣を捕獲などすることか",["法定猟法","自由猟法","危険猟法","素手での捕獲"],"銃器、網、わなで、省令で定めるものを使う猟法など。"],
+["q002","狩猟のしくみ","法律でいう「鳥獣」は、鳥類とどれに属する野生動物か",["哺乳類","は虫類","両生類","魚類"],"飼っている動物は野生動物ではない。"],
+["q003","狩猟のしくみ","法律でいう鳥獣の「管理」とは",["生息数や生息地を、適正な水準や範囲に減らすこと","生息数や生息地を、できるだけ増やすこと","けがをした鳥獣を、動物園で飼うこと","外国の鳥獣を、国内に放すこと"],"「保護」は、増やす、広げる、または維持すること。"],
+["q004","狩猟のしくみ","狩猟鳥獣に含まれないものは",["鳥類のひな","イノシシ","ニホンジカ","マガモ"],"鳥類のひなは、狩猟鳥獣の定義から除かれている。"],
+["q005","狩猟のしくみ","集中的かつ広域的に管理を図る必要があるとして、定められた鳥獣を何というか",["指定管理鳥獣","希少鳥獣","天然記念物","家畜"],"希少鳥獣以外の鳥獣から定められる。"],
+["q006","狩猟のしくみ","北海道以外で、狩猟鳥獣を捕獲できる期間は、原則として（猟区を除く）",["11月15日から翌年2月15日まで","10月1日から翌年1月31日まで","9月15日から翌年4月15日まで","12月1日から翌年3月31日まで"],"都道府県が期間を延長することもあるので、毎年確かめる。"],
+["q007","狩猟のしくみ","北海道で、狩猟鳥獣を捕獲できる期間は、原則として（猟区を除く）",["10月1日から翌年1月31日まで","11月15日から翌年2月15日まで","9月15日から翌年4月15日まで","12月1日から翌年3月31日まで"],"北海道以外は、11月15日から翌年2月15日まで。"],
+["q008","狩猟のしくみ","狩猟によらず、鳥獣による被害を防ぐ目的などで捕獲するときに必要なものは",["環境大臣か都道府県知事の許可","市町村の住民票","自動車の運転免許","土地の売買の契約"],"狩猟とは別の、許可による捕獲のしくみ。"],
+["q009","狩猟のしくみ","狩猟鳥獣の数が大きく減ったとき、増やすために知事が指定する区域は",["休猟区","猟区","銃猟制限区域","指定管理区域"],"存続期間は3年を超えない。"],
+["q010","狩猟のしくみ","許可を受けずに狩猟ができない区域は",["鳥獣保護区","狩猟可能区域","区域の指定のない山林","猟区の設定のない河原"],"鳥獣保護区や休猟区などは、狩猟可能区域から除かれている。"],
+["q011","免許と登録","狩猟免許の種類は、いくつあるか",["4つ","2つ","3つ","6つ"],"網猟、わな猟、第一種銃猟、第二種銃猟。"],
+["q012","免許と登録","狩猟免許を与えるのは",["都道府県知事","環境大臣","警察署長","市町村長"],"銃の所持の許可は別で、公安委員会から受ける。"],
+["q013","免許と登録","わなを使う猟をするのに必要な免許は",["わな猟免許","網猟免許","第一種銃猟免許","第二種銃猟免許"],"猟法の種類ごとに免許がいる。"],
+["q014","免許と登録","わな猟免許と網猟免許を受けられるのは、何歳からか",["18歳","15歳","20歳","25歳"],"銃猟免許は20歳から。"],
+["q015","免許と登録","第一種と第二種の銃猟免許を受けられるのは、何歳からか",["20歳","16歳","18歳","25歳"],"網猟とわな猟は18歳から。"],
+["q016","免許と登録","狩猟免許の有効期間の末日は、試験を受けた日から3年を経過した日の属する年の、いつか",["9月14日","3月31日","11月15日","12月31日"],"更新した後の有効期間は3年。"],
+["q017","免許と登録","狩猟免許の更新のとき、行われる試験は",["適性試験","知識試験","技能試験","筆記の論文試験"],"視力や聴力、運動能力などを確かめる。"],
+["q018","免許と登録","狩猟免許の更新を受けなかったときは",["免許が効力を失う","自動で1年延びる","罰金を払えば続く","銃猟だけができる"],"災害などのやむを得ない理由があるときは、試験の一部の免除がある。"],
+["q019","免許と登録","知識試験の合格の基準は、何％以上の成績か",["70％","50％","60％","80％"],"法令、猟具、鳥獣、保護と管理の知識が問われる。"],
+["q020","免許と登録","狩猟免許試験で、技能試験の前に行うものは",["適性試験と知識試験","面接と作文","実猟と射撃大会","銃の分解と組立"],"前の試験に合格しないと、技能試験は受けられない。"],
+["q021","免許と登録","免許を持つ人が、実際に狩猟をする前に受けなければならないものは",["狩猟をする都道府県の登録","住所地の市町村の登録","環境大臣の登録","警察署の登録"],"免許だけでは狩猟はできない。都道府県ごとに狩猟者登録をする。"],
+["q022","免許と登録","狩猟者登録の効力が及ぶ範囲は",["登録した免許の種類と場所","全国のすべての場所","住所地の市町村だけ","本人の土地だけ"],"ほかの県で狩猟をするには、その県の登録もいる。"],
+["q023","免許と登録","狩猟者登録が拒否される場合に当たるものは",["損害賠償の要件を備えていないとき","年齢が60歳を超えているとき","前の年に獲物がなかったとき","同じ日に2人が申請したとき"],"事故に備えた損害保険などの要件がある。"],
+["q024","免許と登録","狩猟をするとき、携帯しなければならないものは",["狩猟者登録証","狩猟免状の写しだけ","住民票","猟具の領収書"],"警察官や、国、地方公共団体の職員などから求められたら見せる。"],
+["q025","免許と登録","狩猟者記章は、どうするか",["衣服か帽子の見やすい所に着ける","車の中に置いておく","家の玄関に掲げる","猟具の箱に入れておく"],"登録のときに、登録証とともに交付される。"],
+["q026","免許と登録","わなや網で狩猟をするとき、猟具ごとに表示するものは",["住所と氏名など","猟具の価格","獲物の予想の数","仲間の人数"],"知事名、登録年度、登録番号も表示する。"],
+["q027","免許と登録","わなに付ける標識の、文字の大きさは縦横それぞれ何cm以上か",["1.0cm","0.3cm","0.5cm","3.0cm"],"金属製かプラスチック製の標識に書く。"],
+["q028","免許と登録","狩猟の結果の報告は、登録の有効期間が満了した日から何日以内か",["30日","7日","14日","90日"],"登録した都道府県知事に報告する。"],
+["q029","免許と登録","狩猟者登録の有効期間が満了したときは",["登録証や記章を返納する","記念に持っておく","次の年に使い回す","他の人にゆずる"],"登録した都道府県知事に返納する。"],
+["q030","守ること・してはいけないこと","銃猟をしてはならない時間は",["日出前と日没後","午前中","正午から午後3時まで","雨の日の昼間"],"暗いと、矢先の安全を確かめられない。"],
+["q031","守ること・してはいけないこと","銃猟が禁止されている場所は",["住居が集合している地域","人のいない山林","狩猟可能区域の林道から離れた沢","海岸の無人の岩場"],"駅や広場など、多くの人が集まる場所も禁止。"],
+["q032","守ること・してはいけないこと","弾が届くおそれのある方向に人や建物、乗物があるとき、銃猟は",["してはならない","1発だけならよい","声をかければよい","距離を目で測ればよい"],"飼っている動物に向けて撃つことも禁止。"],
+["q033","守ること・してはいけないこと","危険猟法として禁止されているものは",["劇薬や毒薬を使う猟法","はこわなを使う猟法","むそう網を使う猟法","空気銃を使う猟法"],"爆発物、据銃、陥穽なども危険猟法に当たる。"],
+["q034","守ること・してはいけないこと","1人が同時に使えるわなの数は、いくつまでか",["30","10","20","50"],"31以上のわなを同時に使う猟法は禁止。"],
+["q035","守ること・してはいけないこと","くくりわなで、イノシシを捕獲するとき、輪の直径が何cmを超えるものは禁止か",["12cm","6cm","20cm","30cm"],"都道府県が基準をゆるめる場合もある。締付け防止金具も要る。"],
+["q036","守ること・してはいけないこと","イノシシやニホンジカを捕獲するくくりわなに、付けなければならないものは",["よりもどしと締付け防止金具","鈴とリボン","発信機と電灯","とげの付いた針金"],"ワイヤーの直径は4mm以上とする。"],
+["q037","守ること・してはいけないこと","イノシシ用のくくりわなの、ワイヤーの直径は何mm以上か",["4mm","1mm","2mm","8mm"],"切れて、獲物が反撃するのを防ぐ。"],
+["q038","守ること・してはいけないこと","わなを使って捕獲することが、禁止されている狩猟鳥獣は",["ツキノワグマ","イノシシ","ニホンジカ","アライグマ"],"鳥類とヒグマも、わなで捕獲してはならない。"],
+["q039","守ること・してはいけないこと","鳥類を、わなで捕獲することは",["禁止されている","はこわなだけよい","昼だけよい","スズメだけよい"],"鳥類は、網や銃を使う猟法による。"],
+["q040","守ること・してはいけないこと","空気散弾銃を使う猟法は",["禁止されている","第一種銃猟免許があればよい","カモ類だけに使える","冬だけ使える"],"構造や使い方が、保護に支障を及ぼすとして禁止されている。"],
+["q041","守ること・してはいけないこと","自動車から銃器を使う猟法は、いつ禁止されるか",["運行中の自動車","停車している時だけ","昼の運転中だけ","2人で乗るとき"],"飛行中の飛行機や、5ノット以上で走るモーターボートからも禁止。"],
+["q042","守ること・してはいけないこと","わな猟免許で使える「わな」に、含まれないものは",["むそう網","くくりわな","はこわな","囲いわな"],"むそう網は、網猟免許で使う猟具。はこおとしも、わなに含まれる。"],
+["q043","守ること・してはいけないこと","網猟免許で使える網に、含まれないものは",["刺し網","むそう網","はり網","つき網"],"なげ網も、法令で定められた網に含まれる。刺し網は漁の道具。"],
+["q044","守ること・してはいけないこと","カモ類（マガモやカルガモなど）の、1日当たりの捕獲の上限は、合計して何羽か（網を使わないとき）",["5羽","1羽","10羽","20羽"],"網を使う場合は、期間ごとに200羽まで。"],
+["q045","守ること・してはいけないこと","キジバトの、1日当たりの捕獲の上限は何羽か",["10羽","2羽","5羽","30羽"],"ヤマドリとキジは、合計2羽まで。"],
+["q046","守ること・してはいけないこと","ヤマドリとキジの、1日当たりの捕獲の上限は、合計して何羽か",["2羽","5羽","10羽","20羽"],"雌の捕獲は、全国で禁止の期間が続いている（放鳥獣猟区は別）。"],
+["q047","守ること・してはいけないこと","作物のある土地で、狩猟をするときに、あらかじめ得るものは",["土地の占有者の承諾","隣の町の許可","環境大臣の承諾","警察署長の承諾"],"垣や柵で囲まれた土地も同じ。"],
+["q048","守ること・してはいけないこと","捕獲した鳥獣を、その場所に放置することは",["原則として禁止","小さければ自由","山の中なら自由","食べられなければ自由"],"持ち帰るか、適切に埋めるなどする。"],
+["q049","守ること・してはいけないこと","狩猟鳥獣でない鳥獣を、許可なく捕獲した人への罰則は",["1年以下の拘禁刑または100万円以下の罰金","10万円以下の過料だけ","3年以下の拘禁刑または300万円以下の罰金","罰則はない"],"捕獲する前に、種類を見分けることが大切。"],
+["q050","猟具と安全","はこわなの、しくみとして正しいのは",["餌で誘い、中に入ると扉が落ちて閉まる","足をワイヤーでくくって止める","重い物を落として押しつぶす","高い所から網を落とす"],"くくりわなは、足などをワイヤーでくくる。"],
+["q051","猟具と安全","わなを仕掛けたあとの、基本の決まりは",["毎日見回る","1週間に1回見る","1か月放っておく","獲物の声がしたら見る"],"人やペットの事故と、獲物の苦しみを減らす。"],
+["q052","猟具と安全","くくりわなにかかったイノシシに近づくとき、最も危ないのは",["斜面の下側から近づくこと","離れた所から様子を見ること","2人以上で行くこと","ワイヤーの状態を確かめること"],"突進されるおそれがある。斜面の上側から近づく。"],
+["q053","猟具と安全","銃を持って休憩するとき、必ず行うことは",["弾を抜き、銃口を安全な方向に向ける","弾を込めたまま、木に立てかける","引き金に指をかけたまま持つ","安全装置だけをかけ、弾は抜かない"],"安全装置は故障することもあるので、弾を抜く。"],
+["q054","猟具と安全","獲物を見つけても、撃ってはいけないのは",["獲物の後ろに、弾を止める土手がないとき","獲物が立ち止まって、横を向いているとき","風が弱く、木の葉が動いていないとき","獲物までの距離が近く、よく見えるとき"],"弾が遠くまで飛び、人に当たるおそれがある。"],
+["q055","猟具と安全","狩猟中の服装で、適切なものは",["オレンジ色など、目立つ色の服と帽子","枯れ葉に似た、茶色の服だけ","白い手袋と白いタオル","動物の毛皮の帽子"],"獲物と見間違えられる事故を防ぐ。"],
+["q056","猟具と安全","死んだイノシシの体を見つけたとき、適切な行動は",["触らずに、自治体に知らせる","持ち帰って食べる","川に流す","犬に与える"],"豚熱などの病気が広がるのを防ぐ。"],
+["q057","猟具と安全","ニホンジカの足跡の特徴は",["2つのひづめの跡が並ぶ","5本の指の跡が出る","水かきの跡が付く","足跡が残らない"],"イノシシは、ひづめの後ろに副蹄の跡が付きやすい。"],
+["q058","猟具と安全","イノシシが、泥を体に付ける場所を何というか",["ヌタ場","けもの道","巣箱","水飲み場"],"足跡などとともに、いる場所を知る手がかりになる。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【狩猟免許（網猟・わな猟・銃猟）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

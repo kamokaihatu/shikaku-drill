@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>揚貨装置運転士 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>揚貨装置運転士 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の99問のうち59問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの40問は、公的な資料での確認がまだです。電気と力学の問題は、クレーン・デリック運転士の問題集と共通です。学科のほかに、実技試験もあります。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="ageni-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","揚貨装置","揚貨装置運転士の免許が必要なのは、制限荷重が何t以上の揚貨装置の運転か",["5t","1t","3t","10t"],"5t未満は特別教育の対象。"],
+["q002","揚貨装置","制限荷重が5t未満の揚貨装置の運転に必要なものは",["特別教育","技能講習だけ","特になし","船長の免許"],"5t以上は、揚貨装置運転士の免許がいる。"],
+["q003","揚貨装置","揚貨装置は、どこに備え付けられた機械か",["船舶","岸壁","トラック","倉庫の天井"],"港の岸に置かれたクレーンとは、別の扱いになる。"],
+["q004","揚貨装置","デリックブーム式の揚貨装置で、ブームの角度を変えるための索（ロープ）は",["トッピングリフト","カーゴフォール","ガイ","モッコ"],"カーゴフォール（荷役索）は、荷を上げ下げする。"],
+["q005","揚貨装置","デリックブームを左右に振ったり、位置を固定したりする索は",["ガイ","カーゴフォール","トッピングリフト","スリング"],"ブームの先端に取り付け、甲板に張る。"],
+["q006","揚貨装置","2本のブームを固定し、2本の荷役索を1つのフックにつないで、荷を横に動かす方法は",["けんか巻き","ぶり回し","共づり","引込み"],"2本の索のなす角度が大きくなると、索の張力が急に大きくなる。"],
+["q007","揚貨装置","けんか巻きで、荷を高く上げ過ぎてはいけない理由は",["2本の索の角度が開き、張力が大きくなる","2本の索がゆるみ、荷が回り始める","船の重心が下がり、揺れが止まる","ウインチが軽くなり、速く回る"],"2本の索のなす角度は、大きくなり過ぎないようにする。"],
+["q008","揚貨装置","船の甲板に置き、旋回するジブで荷をつる揚貨装置は",["デッキクレーン","橋形クレーン","ケーブルクレーン","スタッカークレーン"],"運転士は、旋回体の運転室で操作することが多い。"],
+["q009","揚貨装置","船倉の荷を出し入れする、甲板の開口部を何というか",["ハッチ","マスト","ビルジ","キール"],"開口部の周りの囲いは、ハッチコーミングという。"],
+["q010","揚貨装置","油圧式のウインチで、荷の落下を防ぐために大切なことは",["作動油の漏れや量、ブレーキを点検する","作動油を減らしておく","安全弁を固く締め切る","荷をつったまま油を替える"],"油圧が抜けると、荷を支えられなくなるおそれがある。"],
+["q011","荷役の安全と法令","揚貨装置に、制限荷重を超える荷重をかけることは",["禁止されている","少しならよい","1回だけならよい","船長が認めればよい"],"制限荷重を守る。"],
+["q012","荷役の安全と法令","揚貨装置で荷の巻上げを始める前に、行うことは",["作動状態の点検","荷の計量だけ","船の清掃","運転士の交代"],"異常がないことを確かめてから使う。"],
+["q013","荷役の安全と法令","揚貨装置の合図について、正しいものは",["揚貨装置ごとに、合図を行う者を指名する","手の空いた人が合図をする","運転士が自分で合図をする","合図は船ごとに1人でよい"],"一定の合図を定め、作業者はそれに従う。"],
+["q014","荷役の安全と法令","揚貨装置の運転者が、荷をつったまま作業位置を離れることは",["禁止されている","5分以内ならよい","合図者がいればよい","荷が軽ければよい"],"事業者にも、運転者にも禁止の規定がある。"],
+["q015","荷役の安全と法令","揚貨装置の玉掛けに使う、ワイヤロープの安全係数は",["6以上","3以上","4以上","10以上"],"切断荷重を、かかる荷重の最大の値で割る。"],
+["q016","荷役の安全と法令","揚貨装置の玉掛けに使う、フックやシャックルの安全係数は",["5以上","2以上","3以上","10以上"],"ワイヤロープは6以上。"],
+["q017","荷役の安全と法令","揚貨装置の玉掛けに使えないワイヤロープは、直径の減少が公称径の何％を超えるものか",["7％","3％","5％","15％"],"1よりの間で、素線の10％以上が切れたものも使えない。"],
+["q018","荷役の安全と法令","揚貨装置の玉掛けに使えない鎖は、伸びが製造時の長さの何％を超えるものか",["5％","1％","10％","20％"],"リンクの断面の直径の減少は、10％を超えると使えない。"],
+["q019","荷役の安全と法令","玉掛けに使うスリングの点検は、いつ行うか",["その日の作業を始める前","1か月ごと","航海が終わった後","1年ごと"],"異常があれば、直ちに補修するか取り替える。"],
+["q020","荷役の安全と法令","エンドレスでない玉掛け用ワイヤロープの両端に、必要なものは",["フック、シャックル、リングかアイ","結び目と、色の付いた目印のテープ","ゴムのキャップと、ひも","太いくぎか、ボルトとナット"],"アイは、アイスプライスや圧縮どめなどによる。"],
+["q021","荷役の安全と法令","船倉への通行設備が必要なのは、ばく露甲板から船倉の底まで何mを超えるときか",["1.5m","0.5m","3m","5m"],"船に設備があれば、それを使う。"],
+["q022","荷役の安全と法令","通行設備を使う人に、つった荷が当たるおそれがあるときは",["通行を禁止する","急いで通らせる","笛を吹いて通らせる","運転士の判断に任せる"],"表示などの方法で禁止する。"],
+["q023","荷役の安全と法令","ハッチボードの開閉の作業中、立入りを禁止する場所は",["落下の危険がある下方の場所","船の操だ室","岸壁の事務所","船の食堂"],"ハッチビームの取付けや取り外しのときも同じ。"],
+["q024","荷役の安全と法令","1つの船倉の中で、同時に異なる層で作業を行うことは",["原則として禁止","自由にできる","夜だけできる","2層までなら自由"],"防網など、荷の落下を防ぐ設備があるときは例外。"],
+["q025","荷役の安全と法令","ハッチの直下にない船倉の荷を巻き上げるとき、先に行うことは",["荷をハッチの直下に移す","斜めにそのまま引き上げる","荷を分解して捨てる","ハッチを閉める"],"巻出索を使うなどして移す。"],
+["q026","荷役の安全と法令","巻出索で荷を引いているとき、立入りを禁止する所は",["索の内角側","索の外角側だけ","船の外側","岸壁の全体"],"索やみぞ車が外れると、内側に飛んでくる。"],
+["q027","荷役の安全と法令","ドラム缶をフック付きスリングで巻き上げるとき、使うものは",["荷が外れない構造のスリング","開いたままのフック","細い繊維のひも","針金の輪"],"ドラムスリングなど、専用のものを使う。"],
+["q028","荷役の安全と法令","綿花などのベール包装の荷を巻き上げるとき、フックをかけてはならない所は",["包装の帯鉄やロープ","専用のスリング","荷の下に通したワイヤ","パレットの桁"],"帯鉄が切れると、荷が落ちる。"],
+["q029","荷役の安全と法令","港湾荷役作業で、着用させなければならない保護具は",["保護帽","救命艇","防じん眼鏡だけ","耳栓だけ"],"物体の飛来や落下に備える。"],
+["q030","荷役の安全と法令","船倉の荷を巻き上げる前に、固定の状態を点検するものは",["ハッチビームなど","船のいかり","運転席の椅子","岸壁の車止め"],"確実に固定されていることを、確かめてから作業する。"],
+["q031","荷役の安全と法令","港湾荷役作業を始める前に、荷の中にあるか調べるものは",["急性中毒を起こす物や危険物","価格の高い物","送り先の違う物","古い物"],"荷の種類と性質を知らせ、漏れへの備えもする。"],
+["q032","荷役の安全と法令","船内荷役作業主任者は、どの者から選ぶか",["技能講習を修了した者","特別教育を修了した者","揚貨装置運転士に限る","船員に限る"],"作業の方法を決め、直接指揮する。"],
+["q033","荷役の安全と法令","クレーン・デリック運転士の免許を持つ人は、揚貨装置運転士の学科試験で",["一部の科目の免除を受けられる","すべての科目を免除される","受験できない","実技だけ免除される"],"力学や、原動機と電気の科目が対象になる。"],
+["q034","原動機と電気","電動機の同期速度を求める式は。fは周波数、pは極数",["120f/p","60f×p","p/120f","120p/f"],"4極50Hzなら1,500rpm。実際はすべりの分だけ遅くなる。"],
+["q035","原動機と電気","電流5A、抵抗20Ωのとき、電圧は",["100V","4V","25V","0.25V"],"オームの法則V=IR。電力は100×5=500W。"],
+["q036","原動機と電気","トロリ線からクレーンに電気を取り入れる装置は",["集電装置","電磁接触器","整流器","抵抗器"],"ホイール式やシュー式がある。"],
+["q037","原動機と電気","感電の危険を最も左右するものは",["体を流れる電流の大きさと時間、経路","電線の色","電動機の大きさ","室温だけ"],"ぬれた手は抵抗が小さくなり、危険が増す。"],
+["q038","原動機と電気","電動機の働きは",["電気エネルギーを機械力に変える","機械力を電気エネルギーに変える","交流を直流に変える","電圧を上げ下げする"],"機械力から電気を作るのは発電機。"],
+["q039","原動機と電気","三相誘導電動機の同期速度は、極数が少ないほど",["速くなる","遅くなる","変わらない","0になる"],"120×周波数÷極数なので、極数が少ないほど速い。"],
+["q040","原動機と電気","60Hz、6極の三相誘導電動機の同期速度は",["毎分1,200回転","毎分600回転","毎分900回転","毎分1,800回転"],"120×60÷6=1,200。"],
+["q041","原動機と電気","50Hz、8極の三相誘導電動機の同期速度は",["毎分750回転","毎分400回転","毎分1,000回転","毎分1,500回転"],"120×50÷8=750。"],
+["q042","原動機と電気","三相誘導電動機の回転子の速さは、同期速度に比べて",["すべりの分だけ遅い","すべりの分だけ速い","つねに同じ","つねに半分"],"全負荷でのすべりは、2〜5%くらいが多い。"],
+["q043","原動機と電気","旋回体への給電に使う、回転しながら電気を伝える装置は",["スリップリング","トロリ線","コンデンサ","ヒューズ"],"円い環に集電子が接触し、旋回しても電気が途切れない。"],
+["q044","原動機と電気","停電したとき、運転士がまず行うことは",["制御器を停止の位置に戻し、主電源を切る","そのまま待ち、復旧後すぐに動かす","荷の下に人を集める","ブレーキを外して荷を落とす"],"電気が戻ったときに、急に動くのを防ぐ。"],
+["q045","原動機と電気","電動機が回らず、うなりだけがするとき、考えられる原因は",["三相のうち1線が断線している","電圧が正常である","荷をつっていない","油が新しい"],"単相の状態では始動できず、電動機が焼けることがある。"],
+["q046","原動機と電気","10Ωと15Ωの抵抗を直列につなぐと、合成抵抗は",["25Ω","6Ω","12.5Ω","150Ω"],"直列は足し算。"],
+["q047","原動機と電気","10Ωと15Ωの抵抗を並列につなぐと、合成抵抗は",["6Ω","25Ω","12.5Ω","5Ω"],"10×15÷(10+15)=6Ω。"],
+["q049","原動機と電気","100Vで5Aの電流が流れるときの電力は",["500W","20W","105W","2,500W"],"電力=電圧×電流。"],
+["q050","原動機と電気","絶縁抵抗を測るのに使う計器は",["メガー（絶縁抵抗計）","電流計","クランプメーター","周波数計"],"電線や機器の絶縁の良し悪しを調べる。"],
+["q051","原動機と電気","感電の防止のための接地で正しいものは",["接地抵抗は小さいほどよい","接地抵抗は大きいほどよい","接地線は細いほどよい","機械の外側は接地しない"],"漏電したとき、電流が人より大地へ流れやすくなる。"],
+["q052","原動機と電気","次のうち、絶縁体は",["雲母","鋳鉄","塩水","アルミニウム"],"ほかに磁器、空気、ゴムなど。"],
+["q053","力学","力の三要素は",["大きさ・向き・作用点","大きさ・速さ・時間","質量・体積・比重","長さ・幅・高さ"],"矢印の長さで大きさ、矢の向きで力の向き、始点で作用点を表す。"],
+["q054","力学","2つの力が1点に働くとき、合力を求める方法は",["力の平行四辺形の対角線","2つの力の大きさの単純な足し算","大きい方の力だけを見る","2つの力の掛け算"],"1つの力を、2つの分力に分けることもできる。"],
+["q055","力学","同じ向きに50Nと30Nの力が働くとき、合力は",["80N","20N","40N","1,500N"],"同じ向きなら足す。反対向きなら、差の20Nが大きい方の向きに働く。"],
+["q056","力学","直角に働く30Nと40Nの力の合力は",["50N","70N","35N","10N"],"30²+40²=2,500。その平方根で50N。"],
+["q057","力学","支点から2mの所に30kgのおもりがある。反対側の3mの所でつり合うおもりは",["20kg","45kg","30kg","15kg"],"30×2=60。60÷3=20kg。"],
+["q058","力学","支点から0.5mの所の質量60kgの荷を、反対側2mの所を押してつり合わせる力は。重力加速度は9.8m/s²とする",["147N","15N","294N","588N"],"60×9.8×0.5=294N·m。294÷2=147N。"],
+["q059","力学","てこで同じ荷を持ち上げるとき、力を小さくするには",["支点から力をかける所までを長くする","支点から力をかける所までを短くする","荷を支点から遠ざける","てこの棒を重くする"],"力のモーメントは、力の大きさ×腕の長さ。"],
+["q060","力学","質量と重さの違いで正しいものは",["質量は場所が変わっても変わらない","質量の単位はNである","重さは場所が変わっても変わらない","質量は重力の大きさである"],"重さは物に働く重力で、質量×重力加速度。単位はN。"],
+["q061","力学","質量500kgの荷に働く重力は。重力加速度は9.8m/s²とする",["4.9kN","0.5kN","49kN","510kN"],"500×9.8=4,900N。"],
+["q062","力学","比重とは",["同じ体積の4℃の純水の質量との比","1m³当たりの重さ（N）","物の強さと軽さの比","空気に対する重さの割合"],"水の比重は1で、1m³の質量はおよそ1t。"],
+["q063","力学","体積0.2m³の鋼の質量は。鋼の比重は7.8とする",["1.56t","0.39t","3.9t","15.6t"],"0.2×7.8=1.56t。"],
+["q064","力学","体積0.5m³のアルミニウムの質量は。比重は2.7とする",["1.35t","0.27t","2.7t","5.4t"],"0.5×2.7=1.35t。"],
+["q065","力学","体積2m³のコンクリートの質量は。比重は2.3とする",["4.6t","1.15t","2.3t","9.2t"],"2×2.3=4.6t。"],
+["q066","力学","次のうち、比重がいちばん大きいものは",["鉛","鋼","銅","アルミニウム"],"鉛は約11.4、銅は約8.9、鋼は約7.8、アルミニウムは約2.7。"],
+["q067","力学","立方体の各辺の長さを2倍にすると、体積は",["8倍","2倍","4倍","6倍"],"同じ材料なら、質量も8倍になる。"],
+["q068","力学","同じ材料の立方体で、各辺を4倍にすると、質量は",["64倍","4倍","12倍","16倍"],"4×4×4=64。体積に比例する。"],
+["q069","力学","円錐の体積を求める式は",["底面積×高さ÷3","底面積×高さ","底面積×高さ÷2","底面積×高さ×4÷3"],"円柱の3分の1になる。"],
+["q070","力学","物体の重心について正しいものは",["1つの物体に1つだけある","物体の置き方で位置が変わる","必ず物体の内側にある","物体の形に関係なく表面にある"],"輪のような形では、重心が物体の外にくることもある。"],
+["q071","力学","床に置いた物体が倒れにくいのは",["重心が低く、底面が広いとき","重心が高く、底面が広いとき","重心が低く、底面が狭いとき","重心が高く、底面が狭いとき"],"重心からの鉛直線が底面を外れると倒れる。"],
+["q072","力学","傾けた物体の、重心を通る鉛直線が底面の内側にあるとき、手を離すと",["元に戻ろうとする","そのまま倒れる","浮き上がる","傾いたまま必ず止まる"],"重力が、元に戻そうとするモーメントとして働く。"],
+["q073","力学","10秒間に25m動く荷の速さは",["2.5m/s","0.4m/s","15m/s","250m/s"],"速さ=距離÷時間。25÷10=2.5m/s。"],
+["q075","力学","東へ3m、北へ4m、同時に動いた荷の、始点から終点までの直線の距離は",["5m","1m","7m","12m"],"3²+4²=25。その平方根で5m。"],
+["q076","力学","荷を急につり上げたり、急に止めたりすると、ロープにかかる力は",["荷の重さより大きくなる","荷の重さより必ず小さくなる","荷の重さと変わらない","0になる"],"慣性のために、静かにつるときより大きな力が働く。"],
+["q077","力学","慣性とは",["今の運動の状態を続けようとする性質","回る物が中心に引かれる性質","温度が一定になろうとする性質","重い物ほど速く落ちる性質"],"止まっている物は止まり続け、動いている物は動き続けようとする。"],
+["q078","力学","円運動をしている荷に働く遠心力は、回る速さが速くなると",["大きくなる","小さくなる","変わらない","なくなる"],"荷の質量が大きいほど、遠心力も大きくなる。"],
+["q079","力学","最大静止摩擦力の大きさを決めるものは",["垂直力と、接触面の状態","接触する面積だけ","物体の体積だけ","物体の色と温度"],"最大静止摩擦力=静止摩擦係数×垂直力。接触面積には関係しない。"],
+["q080","力学","同じ面での摩擦力の大きさで正しいものは",["運動摩擦力は最大静止摩擦力より小さい","運動摩擦力は最大静止摩擦力より大きい","転がり摩擦力は滑り摩擦力より大きい","運動摩擦力は0である"],"動き出すと、必要な力は小さくなる。転がり摩擦はさらに小さい。"],
+["q081","力学","物を引き伸ばすように働く荷重は",["引張荷重","圧縮荷重","せん断荷重","ねじり荷重"],"荷をつっているワイヤロープには、主に引張荷重がかかる。"],
+["q082","力学","はさみで切るように、材料を横にずらす向きに働く荷重は",["せん断荷重","引張荷重","圧縮荷重","曲げ荷重"],"2枚の鋼板をつなぐボルトなどに働く。"],
+["q083","力学","フックに主にかかる荷重の組合せは",["引張荷重と曲げ荷重","圧縮荷重とねじり荷重","せん断荷重だけ","ねじり荷重だけ"],"曲がった形なので、荷をつると曲げも働く。"],
+["q084","力学","向きは同じで、大きさが時間とともに変わる荷重は",["片振り荷重","両振り荷重","静荷重","集中荷重"],"ロープや巻上げ装置の軸受などにかかる。両振りは、向きも変わる荷重。"],
+["q085","力学","極めて短い時間に、急に加わる荷重は",["衝撃荷重","静荷重","分布荷重","片振り荷重"],"緩んだロープでいきなり荷をつったときなどに起こる。"],
+["q086","力学","繰り返し荷重を受けて、静荷重より小さな荷重で材料が壊れることを",["疲労破壊","弾性変形","クリープ","座屈"],"繰り返しの回数が多いほど、壊れやすくなる。"],
+["q087","力学","引張応力の求め方は",["引張荷重を断面積で割る","引張荷重に断面積を掛ける","断面積を引張荷重で割る","引張荷重を表面積で割る"],"単位はN/mm²。同じ荷重なら、細いほど応力は大きい。"],
+["q088","力学","断面積200mm²の丸棒に、6kNの引張荷重がかかるときの引張応力は",["30N/mm²","3N/mm²","12N/mm²","300N/mm²"],"6,000÷200=30N/mm²。"],
+["q089","力学","長さ2mの棒が1mm伸びたとき、ひずみは",["0.0005","0.002","0.5","2"],"伸び÷元の長さ=1÷2,000=0.0005。"],
+["q090","力学","荷重を取り除くと、元の形に戻る性質は",["弾性","塑性","慣性","粘性"],"荷重が大きくなりすぎると、元に戻らない塑性変形が残る。"],
+["q091","力学","2本のロープで質量3tの荷をつり角度60度でつるとき、1本の張力はおよそ。張力係数は1.16、重力加速度は9.8m/s²とする",["17kN","15kN","21kN","34kN"],"3×9.8÷2×1.16=17.1kN。"],
+["q092","力学","2本のロープで質量4tの荷をつり角度90度でつるとき、1本の張力はおよそ。張力係数は1.41、重力加速度は9.8m/s²とする",["28kN","20kN","23kN","55kN"],"4×9.8÷2×1.41=27.6kN。"],
+["q093","力学","2本づりで、つり角度が120度のとき、1本のロープの張力は、垂直につったときの",["2倍","1.2倍","1.5倍","3倍"],"1÷cos60度=2。1本に荷の全部の重さがかかる。"],
+["q094","力学","定滑車1個で、質量30kgの荷をつり上げる力は。摩擦は考えず、重力加速度は9.8m/s²とする",["294N","147N","30N","588N"],"定滑車は力の向きを変えるだけなので、30×9.8=294N。"],
+["q095","力学","動滑車1個で、質量100kgの荷をつり上げる力は。滑車の質量と摩擦は考えず、重力加速度は9.8m/s²とする",["490N","245N","980N","1,960N"],"100×9.8÷2=490N。"],
+["q096","力学","動滑車を使い、荷を4本のロープで支えるとき、荷を2m上げるのに引くロープの長さは",["8m","2m","4m","16m"],"力は4分の1でよいが、引く長さは4倍になる。"],
+["q097","力学","100Nの力が、支点から2mの所に直角に働くときの力のモーメントは",["200N·m","50N·m","102N·m","20N·m"],"モーメント=力×腕の長さ。"],
+["q098","力学","質量6tの荷を2本のロープで、つり角度60度でつるとき、1本にかかる張力はおよそ",["34kN","29kN","59kN","42kN"],"6×9.8÷2×1.16≒34kN。つり角度が大きいほど張力は増える。"],
+["q099","力学","鋼の角材で、縦1m、横1m、高さ0.5mの質量は。鋼の比重を7.8とする",["3.9t","7.8t","0.39t","15.6t"],"体積0.5m³×7.8=3.9t。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【揚貨装置運転士ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

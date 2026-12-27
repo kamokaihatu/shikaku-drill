@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>特別管理産業廃棄物管理責任者（講習） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>特別管理産業廃棄物管理責任者（講習） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の38問のうち30問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの8問は、公的な資料での確認がまだです。この問題集は講習の予習や復習のためのもので、講習の代わりにはなりません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="tokukan-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","特別管理産業廃棄物とは","特別管理産業廃棄物とは、産業廃棄物のうち、どのようなものか",["爆発性、毒性、感染性などがあるもの","1回に出る量が特に多いもの","再生して資源に使えるもの","外国から輸入された廃棄物"],"人の健康や生活環境に被害を生ずるおそれがある性状のもので、政令で定める。"],
+["q002","特別管理産業廃棄物とは","特別管理産業廃棄物になる廃酸は、pHがいくつ以下のものか",["2.0","1.0","4.0","5.8"],"廃アルカリは12.5以上。"],
+["q003","特別管理産業廃棄物とは","特別管理産業廃棄物になる廃アルカリは、pHがいくつ以上のものか",["12.5","8.6","10.0","14.0"],"廃酸は2.0以下。"],
+["q004","特別管理産業廃棄物とは","特別管理産業廃棄物の「廃油」に含まれるものは",["揮発油類、灯油類、軽油類","タールピッチ類","重油類","食用の油"],"燃えにくいものとして、タールピッチ類などは除かれる。"],
+["q005","特別管理産業廃棄物とは","特別管理産業廃棄物に含まれるものは",["感染性産業廃棄物","事務所の紙くず","コンクリートの破片（汚染のないもの）","木くず（汚染のないもの）"],"病院などで出る、感染のおそれのあるもの。"],
+["q006","特別管理産業廃棄物とは","特定有害産業廃棄物に含まれるものは",["廃ポリ塩化ビフェニル（PCB）等","家庭の生ごみ","汚染のないガラスくず","汚染のない金属くず"],"廃石綿等なども含まれる。"],
+["q007","特別管理産業廃棄物とは","廃棄物の定義から、除かれているものは",["放射性物質とそれに汚染された物","燃え殻","汚泥","動物の死体"],"固形状か液状の、汚物または不要物をいう。"],
+["q008","管理責任者","特別管理産業廃棄物管理責任者を置かなければならないのは",["特別管理産業廃棄物を生ずる事業場ごと","会社ごとに1人","市町村ごとに1人","処分場だけ"],"設置している事業者が置く。自ら管理責任者となる場合は別。"],
+["q009","管理責任者","感染性産業廃棄物を出す事業場の、管理責任者になれる人は",["看護師","調理師","建築士","電気工事士"],"医師、歯科医師、薬剤師、獣医師、保健師、助産師なども含まれる。"],
+["q010","管理責任者","感染性のものの管理責任者になれる資格に、当たらないものは",["理学療法士","臨床検査技師","歯科衛生士","薬剤師"],"省令で定められた資格や、学歴などによる。"],
+["q011","管理責任者","環境衛生指導員の職の経験で、管理責任者になれるのは、何年以上か",["2年","1年","5年","10年"],"感染性のものでも、それ以外のものでも同じ。"],
+["q012","管理責任者","管理責任者の仕事として、適切でないものは",["許可のない業者を、安さで選ぶ","排出の状況を把握する","処理の計画を立てる","保管の状況を確かめる"],"委託の契約や、管理票の確認なども行う。"],
+["q013","保管","保管の場所の掲示板の大きさは、縦と横がそれぞれ何cm以上か",["60cm","30cm","45cm","90cm"],"見やすい箇所に設ける。"],
+["q014","保管","保管の場所の掲示板に、表示しなくてよいものは",["購入した費用","廃棄物の種類","管理者の氏名と連絡先","保管の場所である旨"],"容器を使わずに屋外で保管するときは、最高の高さも表示する。"],
+["q015","保管","保管の場所の周囲に、設けるものは",["囲い","花壇","売店","駐輪場"],"荷重がかかる囲いは、それに耐えるものにする。"],
+["q016","保管","汚水が生ずるおそれのある保管の場所で、底の面はどうするか",["水を通さない材料で覆う","砂利を敷く","土のままにする","穴を開けておく"],"排水溝なども設け、地下水の汚染を防ぐ。"],
+["q017","保管","感染性廃棄物の、鋭利なもの（注射針など）を入れる容器は",["突き刺しに強く、密閉できるもの","薄いポリ袋","紙の封筒","ふたのない段ボール箱"],"針刺しの事故と、飛び散りを防ぐ。"],
+["q018","保管","感染性廃棄物の容器に付ける、国際的な標識は",["バイオハザードマーク","リサイクルマーク","エコマーク","放射能標識"],"色で、入っているものの性状を区別する方法がある。"],
+["q019","保管","種類の違う特別管理産業廃棄物を、混ぜて保管することは",["危険があるので、分けて保管する","場所が節約できるので、勧められる","量が少なければ、必ず混ぜる","液体と固体は、必ず混ぜる"],"反応してガスや熱が出ることもある。仕切りを設けるなどする。"],
+["q020","委託と管理票","運搬や処分を他人に任せるとき、委託する相手は",["許可を受けた特別管理産業廃棄物処理業者","価格が最も安い、近所の会社","許可のない運送会社","社員の知り合い"],"運搬は収集運搬業者、処分は処分業者に、それぞれ委託する。"],
+["q021","委託と管理票","委託の前に、処理業者に文書で知らせるものは",["種類、数量、性状など","会社の売上","社員の名簿","工場の設計図"],"取り扱う際に注意すべき事項も、文書で知らせる。"],
+["q022","委託と管理票","特別管理産業廃棄物の収集運搬業の許可を出すのは",["都道府県知事","環境大臣","市町村の消防長","労働基準監督署長"],"政令で定める市では、市長が行う。"],
+["q023","委託と管理票","管理票（マニフェスト）は、いつ渡すか",["廃棄物の引渡しと同時","年度末にまとめて","処分が終わった後","請求書が届いた日"],"運搬を任せた者に交付する。"],
+["q024","委託と管理票","管理票を交付する単位として、正しいものは",["種類ごと、運搬先ごと","会社ごとに1枚","1年に1枚","車1台ごとに必ず2枚"],"数量や受託者の氏名が、記載と合うかも確かめる。"],
+["q025","委託と管理票","交付した管理票の写しを、保存する期間は",["5年","1年","3年","10年"],"送付を受けた写しも5年。"],
+["q026","委託と管理票","運搬業者が、運搬を終えてから管理票の写しを送る期限は",["10日以内","3日以内","30日以内","90日以内"],"処分業者も、処分を終えた日から10日以内。"],
+["q027","委託と管理票","特別管理産業廃棄物の管理票で、運搬や処分の終了の写しが届かないと措置が必要なのは、交付から何日か",["60日","30日","90日","180日"],"特別管理以外の産業廃棄物は90日。"],
+["q028","委託と管理票","最終処分が終わった旨の写しが届かないと措置が必要なのは、交付から何日か",["180日","60日","90日","365日"],"特別管理産業廃棄物も、そのほかの産業廃棄物も同じ。"],
+["q029","委託と管理票","写しが期限までに届かないとき、都道府県知事への報告は、期間が過ぎてから何日以内か",["30日","7日","60日","90日"],"処理の状況を調べ、必要な措置もとる。"],
+["q030","委託と管理票","管理票の交付の状況の報告書は、毎年いつまでに出すか",["6月30日","3月31日","9月30日","12月31日"],"3月31日以前の1年間の分を、都道府県知事に出す。"],
+["q031","委託と管理票","電子マニフェストが義務になるのは、特別管理産業廃棄物（PCBを除く）の前々年度の発生量が、年何t以上の事業場か",["50t","10t","100t","500t"],"情報処理センターを通して、登録や報告を行う。"],
+["q032","委託と管理票","建設工事で出る廃棄物の、排出事業者は、原則だれか",["元請業者","下請業者","発注者","運搬業者"],"数次の請負でも、元請業者を事業者とする。"],
+["q033","罰則と実務","許可のない業者に処理を委託した事業者への罰則は",["5年以下の拘禁刑か1000万円以下の罰金、または両方","50万円以下の過料だけで、拘禁刑はない","1年以下の拘禁刑か50万円以下の罰金、または両方","処理業者だけが罰せられ、事業者に罰則はない"],"無許可で処理業を営んだ者と同じ重さ。"],
+["q034","罰則と実務","廃棄物をみだりに捨てることは",["だれでも禁止されている","自分の土地なら自由","少しだけなら自由","夜なら自由"],"不法投棄には重い罰則がある。"],
+["q035","罰則と実務","石綿を含む吹付け材を除去したとき、出る廃棄物の扱いは",["廃石綿等として、特別管理産業廃棄物になる","普通のコンクリートくずになる","家庭ごみになる","金属くずになる"],"飛び散りやすいため、固型化や、耐水性の材料で二重に包むなどする。"],
+["q036","罰則と実務","石綿を含むスレート板（飛び散りにくいもの）は、一般に何として扱うか",["石綿含有産業廃棄物","特別管理産業廃棄物の廃石綿等","感染性産業廃棄物","一般廃棄物"],"普通の産業廃棄物だが、破砕を避けるなど、特別な決まりがある。"],
+["q037","罰則と実務","古い変圧器を廃棄するとき、特に確かめるものは",["PCBを含むかどうか","塗装の色","製造した国","重さの端数"],"製造の年月や銘板、絶縁油の分析で確かめる。"],
+["q038","罰則と実務","強い酸の廃液とシアンを含む廃液を混ぜると、発生するおそれがある気体は",["シアン化水素","窒素","酸素","水素だけ"],"毒性が非常に強い。混ぜてはならない。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【特別管理産業廃棄物管理責任者（講習）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>
