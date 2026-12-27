@@ -91,10 +91,10 @@ gamma
 特別ボイラー溶接士;普通ボイラー溶接士;高圧室内作業主任者;林業架線作業主任者;揚貨装置運転士;発破技士
 @安全衛生技術試験協会（コンサルタント）|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/cskohyo
 roudouanzen
-労働衛生コンサルタント
+eiseicon
 @安全衛生技術試験協会（作業環境測定士）|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/emkohyo/
 sagyokankyo2
-第1種作業環境測定士
+sagyokankyo1
 @高圧ガス保安協会|公式 https://www.khk.or.jp/|過去問 https://shiken.khk.or.jp/shiken.html|教材 https://www.khk.or.jp/public_information/public_introduction/publications/text.html
 reito1
 reito2

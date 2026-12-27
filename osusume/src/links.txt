@@ -19,6 +19,7 @@
 ^ concrete concshunin
 ^ sokuryoho sokuryoshi
 ^ eisei2 eisei1
+^ sagyokankyo2 sagyokankyo1
 ^ bijihou3 bijihou2
 ^ chizai3 chizai2
 ^ boki3 boki2 boki1
@@ -99,7 +100,7 @@ x kikenko kiken1 kiken2 kiken3 kiken5 kiken6
 > teiatsu > denko2 | 電気工事そのものができる国家資格に進めます。
 > ishiwatatoku > ishiwata | 作業する人から、作業を指揮する主任者に進めます。
 > ishiwata > sekimen | 石綿作業主任者は、調査者の講習の受講資格になります。
-> eisei1,eisei2 > mental2,roudouanzen,sagyokankyo2 | 職場の健康と安全の知識を、さらに広げられます。
+> eisei1,eisei2 > roudouanzen,eiseicon,sagyokankyo2 | 職場の健康と安全の知識を、さらに広げられます。
 > yuki,tokka > dokugeki,eisei1 | 化学物質と健康の知識が重なります。
 > dokugeki > kikenko,kiken4 | 化学の知識が重なります。
 > concrete > concshindan | コンクリート技士は、診断士の受験資格の1つです（診断士の講習も必要）。

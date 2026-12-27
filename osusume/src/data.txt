@@ -156,8 +156,10 @@ tokka|anzen,kankyo|2|14|2|講|-|2日ほどの技能講習です。受講は18歳
 ishiwata|anzen,kenchiku|2|12|2|講|-|2日ほどの技能講習です。受講は18歳以上としている機関が多いです。
 ishiwatatoku|anzen,kenchiku|1|5|1|講|-|1日の特別教育です。
 sagyokankyo2|kankyo,anzen|3|250|1|試|e:col+d:R+x:eisei1/e:hs+d:R+x:eisei3/e:col+x:eisei3/e:hs+x:eisei5/x:eisei8/?|学歴と学科に応じた、労働衛生の実務が必要です。学歴を問わない場合は8年以上です。合格後に講習もあります。
+sagyokankyo1|kankyo,anzen|4|400|1|試|e:col+d:R+x:eisei1/e:hs+d:R+x:eisei3/e:col+x:eisei3/e:hs+x:eisei5/x:eisei8/?|学歴と学科に応じた、労働衛生の実務が必要です。学歴を問わない場合は8年以上です。合格後に講習もあります。
 hoshasen2|kankyo,iryo|4|200|1|試|-|試験はだれでも受けられます。免状には、合格後の講習が必要です。
 roudouanzen|anzen|4|300|1|試|e:univ+d:R+x:anzen5/e:col+d:R+x:anzen7/e:hs+d:R+x:anzen10/o:doboku1,kenseko1/o:kenchikushi1/?|理系の学歴と安全の実務（大学は5年、短大と高専は7年、高校は10年以上）か、1級の土木か建築の施工管理技士などの資格が必要です。安全の実務は、安全管理の計画や教育などの仕事です。数え方は試験協会に確かめてください。
+eiseicon|anzen|4|300|1|試|e:univ+d:R+x:eisei5/e:col+d:R+x:eisei7/e:hs+d:R+x:eisei10/o:kenchikushi1/?|理系の学歴と労働衛生の実務（大学は5年、短大と高専は7年、高校は10年以上）か、医師、薬剤師、1級建築士などの資格が必要です。衛生管理者の仕事を10年以上した人なども受けられます。数え方は試験協会に確かめてください。
 takken|fudosan,horitsu|3|300|3|試|-|試験はだれでも受けられます。登録には、2年以上の実務か講習が必要です。
 kangyo|fudosan|3|300|2|試|-|
 mankan|fudosan|4|500|2|試|-|
