@@ -8,6 +8,7 @@ tokushu|denki,biru|2|15|1|講|o:denko1,denko2/?|ネオン工事と非常用予�
 denko1|denki,biru|3|150|3|試|-|試験はだれでも受けられます。免状をもらうには、合格のほかに電気工事の実務が3年以上必要です。
 denken3|denki,biru|4|700|3|試|-|4科目あり、科目ごとの合格を持ち越せます。
 denken2|denki|5|1000|1|試|-|一次と二次があります。
+denken1|denki|5|1500|1|試|-|一次と二次があります。
 denkiseko2|denki|2|100|2|試|a17|一次検定は、年度末の時点で17歳以上なら受けられます。二次検定には実務経験が必要です。
 denkiseko1|denki|3|250|3|試|a19|一次検定は、年度末の時点で19歳以上なら受けられます。二次検定には実務経験が必要です。
 tsushinseko2|musen|2|100|1|試|a17|一次検定は、年度末の時点で17歳以上なら受けられます。二次検定には実務経験が必要です。
@@ -90,6 +91,7 @@ tenken|shobo,biru|2|30|1|講|o:denko1,denko2,denken2,denken3,kankoji1,kankoji2,k
 bouka|shobo,biru|1|12|2|講|-|2日ほどの講習で取れます。
 bousaikanri|shobo,biru|1|8|1|講|-|大きな建物で、防火管理者とあわせて選ばれることの多い資格です。防火管理者の資格も必要なため、2つをあわせた講習もあります。
 boukatenken|shobo,biru|2|30|1|講|?|講習を受けて取ります。消防設備士や防火管理者などの実務の経験が条件です。くわしい条件は、講習の案内で確かめてください。
+bousaitenken|shobo,biru|2|30|1|講|?|講習を受けて取ります。防災管理者や消防設備士などの実務の経験が条件です。くわしい条件は、講習の案内で確かめてください。
 bousaishi|shobo|1|30|2|試|-|試験の前に、防災士の研修を受ける必要があります。救急救命講習も必要です。
 shobo#otsu6|shobo,biru|2|60|3|試|-|消火器の整備や点検ができます。|消防設備士 乙種第6類
 shobo#otsu4|shobo,denki|2|80|2|試|-|自動火災報知設備などの整備や点検ができます。|消防設備士 乙種第4類
@@ -135,6 +137,7 @@ idocrane|juki|3|100|2|試|-|実技試験か、教習所での実技教習があ�
 ageni|juki|3|60|0|試|-|試験はだれでも受けられます。学科のほかに実技試験もあります。免許は18歳からです。
 sensui|juki,shumi|2|40|1|試|-|筆記だけの試験です。免許は18歳からです。
 boileryousetsu|gas|3|60|0|試|?|溶接の作業の経験が1年以上必要です。学科のほかに実技試験もあります。
+tokuboiler|gas|4|80|0|試|?|普通ボイラー溶接士の免許を受けた後、溶接の経験が1年以上必要です。学科のほかに実技試験もあります。
 kouatsushitsu|anzen,doboku|3|60|0|試|-|試験は筆記だけです。免許をもらうには、合格のほかに高圧室内業務の経験が2年以上必要です。
 xsen|kankyo,anzen,iryo|3|100|1|試|-|免許は18歳からです。
 gamma|kankyo,anzen|3|100|0|試|-|免許は18歳からです。
@@ -191,6 +194,7 @@ ishiwatatoku|anzen,kenchiku|1|5|1|講|-|1日の特別教育です。
 sagyokankyo2|kankyo,anzen|3|250|1|試|e:col+d:R+x:eisei1/e:hs+d:R+x:eisei3/e:col+x:eisei3/e:hs+x:eisei5/x:eisei8/?|学歴と学科に応じた、労働衛生の実務が必要です。学歴を問わない場合は8年以上です。合格後に講習もあります。
 sagyokankyo1|kankyo,anzen|4|400|1|試|e:col+d:R+x:eisei1/e:hs+d:R+x:eisei3/e:col+x:eisei3/e:hs+x:eisei5/x:eisei8/?|学歴と学科に応じた、労働衛生の実務が必要です。学歴を問わない場合は8年以上です。合格後に講習もあります。
 hoshasen2|kankyo,iryo|4|200|1|試|-|試験はだれでも受けられます。免状には、合格後の講習が必要です。
+hoshasen1|kankyo,iryo|4|300|1|試|-|試験はだれでも受けられます。免状には、合格後の講習が必要です。
 roudouanzen|anzen|4|300|1|試|e:univ+d:R+x:anzen5/e:col+d:R+x:anzen7/e:hs+d:R+x:anzen10/o:doboku1,kenseko1/o:kenchikushi1/?|理系の学歴と安全の実務（大学は5年、短大と高専は7年、高校は10年以上）か、1級の土木か建築の施工管理技士などの資格が必要です。安全の実務は、安全管理の計画や教育などの仕事です。数え方は試験協会に確かめてください。
 eiseicon|anzen|4|300|1|試|e:univ+d:R+x:eisei5/e:col+d:R+x:eisei7/e:hs+d:R+x:eisei10/o:kenchikushi1/?|理系の学歴と労働衛生の実務（大学は5年、短大と高専は7年、高校は10年以上）か、医師、薬剤師、1級建築士などの資格が必要です。衛生管理者の仕事を10年以上した人なども受けられます。数え方は試験協会に確かめてください。
 takken|fudosan,horitsu|3|300|3|試|-|試験はだれでも受けられます。登録には、2年以上の実務か講習が必要です。

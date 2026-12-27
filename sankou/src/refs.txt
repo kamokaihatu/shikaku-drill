@@ -8,7 +8,7 @@ denko2|過去問 https://www.shiken.or.jp/construction/second/qa/
 denken3|過去問 https://www.shiken.or.jp/chief/third/qa/
 denken2|過去問 https://www.shiken.or.jp/chief/second/qa/
 >電気・通信
-第1種電気主任技術者（電験1種）|過去問 https://www.shiken.or.jp/chief/first/qa/
+denken1|過去問 https://www.shiken.or.jp/chief/first/qa/
 @建設業振興基金（施工管理）|公式 https://www.fcip-shiken.jp/|過去問 https://www.fcip-shiken.jp/about/kako.html
 denkiseko1
 denkiseko2
@@ -76,7 +76,7 @@ kikenhei|過去問 https://www.shoubo-shiken.or.jp/kikenbutsu/exercise.html
 @日本消防設備安全センター|公式 https://www.fesc.or.jp/
 tenken|案内 https://www.fesc.or.jp/jukou/other/pdf/setsubi.pdf
 boukatenken|案内 https://www.fesc.or.jp/jukou/boka/kousyu/tebiki1.html
-防災管理点検資格者|案内 https://www.fesc.or.jp/jukou/bokakanri/kousyu/tebiki1.html
+bousaitenken|案内 https://www.fesc.or.jp/jukou/bokakanri/kousyu/tebiki1.html
 @日本防火・防災協会|公式 https://www.n-bouka.or.jp/about/|案内 https://www.bouka-bousai.jp/hp/lec_info/guide_faq.html
 bouka
 bousaikanri
@@ -99,7 +99,8 @@ xsen
 gasyo
 gamma
 >安全衛生
-特別ボイラー溶接士;発破技士
+tokuboiler
+発破技士
 @安全衛生技術試験協会（コンサルタント）|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/cskohyo
 roudouanzen
 eiseicon
@@ -165,7 +166,7 @@ fukuju2|教材 https://kentei.tokyo-cci.or.jp/fukushi/support/official-text.html
 原子炉主任技術者;核燃料取扱主任者
 @原子力安全技術センター|公式 https://www.nustec.or.jp/syunin/syunin01.html
 hoshasen2|過去問 https://www.nustec.or.jp/syunin/syunin05.html
-第1種放射線取扱主任者|過去問 https://www.nustec.or.jp/syunin/syunin05.html
+hoshasen1|過去問 https://www.nustec.or.jp/syunin/syunin05.html
 @環境省|過去問 https://www.env.go.jp/water/dojo/kikan/exam/r08_result.html
 土壌汚染調査技術管理者
 @環境省（狩猟免許は各都道府県）|案内 https://www.env.go.jp/nature/choju/effort/effort8/hunter/license.html
