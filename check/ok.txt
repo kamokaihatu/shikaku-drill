@@ -36,3 +36,7 @@ sagyokankyo1|q082|hint|作業環境評価基準のとおり、定量下限の値
 boilertori|q019|hint|高くなるか低くなるかを問う問題
 rikumu2|q050|gotou|2の6乗=64の説明で、正解は6ビットで正しい
 rikumu2|q059|gotou|2の8乗=256の説明で、正解は8ビットで正しい
+kaitoku1|q184|gotou|2の6乗=64の説明で、正解は6ビットで正しい
+kaitsu4|q175|gotou|2の6乗=64の説明で、正解は6ビットで正しい
+koutsu|q193|gotou|2の6乗=64の説明で、正解は6ビットで正しい
+hoshasen1|q182|gotou|距離の2乗で4倍、4分×4=16分で正しい
