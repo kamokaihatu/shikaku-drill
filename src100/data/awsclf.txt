@@ -4,6 +4,11 @@ q002~需要の増減に合わせて、リソースを自動で増減できる性
 q003~AWS Well-Architected Frameworkの柱に含まれないものは|マーケティング|セキュリティ|信頼性|コスト最適化|ほかに運用上の優秀性、パフォーマンス効率、持続可能性。
 q004~複数のアベイラビリティーゾーンに配置する主な目的は|可用性を高める|料金を0にする|言語を変える|通信を暗号化する|1つのAZの障害でも、続けて動く。
 q005~リージョンの説明で正しいものは|複数のAZからなる、地理的な場所|1台のサーバー|1つのデータセンターの部屋|利用者のパソコン|法令、遅延、料金、使えるサービスを考えて選ぶ。
+q033~クラウドで、使った分だけ支払い、大量の利用でまとまった単価の安さを受けられる利点は|規模の経済|規模の不経済|固定費の増加|専有の強制|多くの顧客の利用をまとめるので、単価が下がる。
+q034~Well-Architectedの柱のうち、障害から復旧し、需要に応じられるようにするものは|信頼性|コスト最適化|持続可能性|運用上の優秀性|柱は、運用、セキュリティ、信頼性、性能効率、コスト、持続可能性の6つ。
+q035~既存のアプリを、ほとんど変えずにクラウドへ移す方法は|リホスト（リフトアンドシフト）|リファクタリング|リタイア|リパーチェス|クラウド向けに作り直すのがリファクタリング。
+q036~AWSクラウド導入フレームワーク（CAF）の観点に含まれるものは|ビジネス、人材、ガバナンス|仕入れ、製造、配送|広告、営業、接客|設計、施工、検査|ほかに、プラットフォーム、セキュリティ、オペレーション。
+q037~利用者の近くに置かれ、コンテンツの配信などに使われる拠点は|エッジロケーション|アベイラビリティーゾーン|リージョン|データベースインスタンス|CloudFrontやRoute 53で使われる。
 #セキュリティとコンプライアンス
 q006~責任共有モデルで、AWSが責任を持つものは|データセンターの物理的な安全|顧客のデータの暗号化の設定|IAMのユーザーの管理|EC2のゲストOSの更新|AWSは「クラウドのセキュリティ」、顧客は「クラウド内のセキュリティ」。
 q007~EC2のゲストOSに修正を当てる責任を持つのは|顧客|AWS|OSの開発者だけ|リージョンの政府|RDSやLambdaなどのマネージドなものは、AWSが行う。
@@ -15,6 +20,16 @@ q012~AWSのコンプライアンスの報告書を、入手できるサービス
 q013~DDoS攻撃から守るサービスは|AWS Shield|Amazon Macie|AWS KMS|Amazon Cognito|Standardは追加の料金なしで使える。
 q014~S3の中の個人情報などを、機械学習で見つけるサービスは|Amazon Macie|Amazon GuardDuty|AWS WAF|AWS Shield|GuardDutyは、脅威の検知。
 q015~暗号化の鍵を作り、管理するサービスは|AWS KMS|Amazon SQS|AWS Glue|Amazon EBS|多くのサービスの暗号化と連携する。
+q038~IAMで、最初に従うべき考え方は|必要な権限だけを与える（最小権限）|全員に管理者の権限を与える|アクセスキーを共有する|パスワードを全員で同じにする|足りなければ、後から足す。
+q039~IAMで、多くのユーザーに同じ権限をまとめて与えるために使うものは|IAMグループ|IAMロール|リージョン|セキュリティグループ|ポリシーを付けると、中のユーザー全員に効く。
+q040~IAMの権限の内容を、JSONで書いたものは|IAMポリシー|IAMユーザー|アクセスキー|MFAデバイス|許可（Allow）と拒否（Deny）を書く。明示的な拒否が優先される。
+q041~EC2インスタンスの、仮想のファイアウォールとして働くものは|セキュリティグループ|ルートテーブル|インターネットゲートウェイ|IAMグループ|サブネット単位で働くのは、ネットワークACL。
+q042~セキュリティグループの特徴は|許可のルールだけを書き、戻りの通信は自動で許される|拒否のルールだけを書き、戻りの通信も書く必要がある|サブネットの全体に働き、番号の順に調べる|1つのリージョンに1つしか作れない|ネットワークACLは、許可と拒否の両方を書き、戻りの通信のルールも必要。
+q043~Webアプリへの、SQLインジェクションなどの攻撃を防ぐサービスは|AWS WAF|Amazon Inspector|AWS Artifact|AWS Budgets|CloudFrontやロードバランサーと組み合わせて使う。
+q044~ログなどを分析し、怪しい動きを継続して見つける、脅威検出のサービスは|Amazon GuardDuty|AWS KMS|AWS Shield|AWS Certificate Manager|EC2などの、ソフトのぜい弱性を調べるのはAmazon Inspector。
+q045~データベースのパスワードなどを保管し、自動で更新できるサービスは|AWS Secrets Manager|Amazon Macie|AWS CloudTrail|Amazon Detective|プログラムに、直接パスワードを書かずに済む。
+q046~リソースの設定の変更の履歴を記録し、決まりに合うかを調べるサービスは|AWS Config|Amazon CloudWatch|AWS CloudTrail|AWS Shield|「だれが操作したか」の記録はCloudTrail。
+q047~責任共有モデルで、S3に置いたデータの分類と、アクセスの設定に責任を持つのは|顧客|AWS|両方が半分ずつ|第三者の監査法人|サービスの種類が変わっても、データの管理は顧客の責任。
 #コンピューティング・ストレージ・データベース
 q016~サーバーを管理せずに、コードを実行できるサービスは|AWS Lambda|Amazon EC2|Amazon EBS|Amazon VPC|実行した時間と回数で課金される。
 q017~コンテナを、サーバーの管理なしで動かすものは|AWS Fargate|Amazon Route 53|AWS Snowball|Amazon Athena|ECSやEKSと一緒に使う。
@@ -23,6 +38,15 @@ q019~めったに使わないデータを、最も安く長く保存するS3の�
 q020~S3の、標準のストレージクラスのデータの耐久性の設計は|99.999999999%|99.9%|95%|99.99%だけ|イレブンナイン。複数のAZに保存される。
 q021~マネージドなリレーショナルデータベースは|Amazon RDS|Amazon DynamoDB|Amazon ElastiCache|Amazon S3|DynamoDBはキーバリュー型のNoSQL。
 q022~データウェアハウスのサービスは|Amazon Redshift|Amazon Aurora|Amazon Neptune|AWS DMS|大量のデータの分析に使う。
+q048~EC2の台数を、負荷に応じて自動で増減するサービスは|EC2 Auto Scaling|Amazon EBS|AWS Direct Connect|Amazon Route 53|壊れたインスタンスを、置き換える働きもある。
+q049~通信を、複数のEC2などに振り分けるサービスは|Elastic Load Balancing|Elastic IP|Amazon EFS|AWS Snowball|複数のAZに分けて、可用性を高める。
+q050~EC2に付けて使う、ブロックストレージは|Amazon EBS|Amazon S3|Amazon EFS|AWS Storage Gateway|同じAZの中のインスタンスに付ける。
+q051~複数のEC2から同時に使える、Linux向けのファイルストレージは|Amazon EFS|Amazon EBS|インスタンスストア|S3 Glacier|容量は自動で増減する。
+q052~キーと値の形の、サーバーレスのNoSQLデータベースは|Amazon DynamoDB|Amazon RDS|Amazon Redshift|Amazon Neptune|どの規模でも、ミリ秒の応答を目指して作られている。
+q053~MySQLやPostgreSQLと互換性のある、AWSが作った関係型データベースは|Amazon Aurora|Amazon DynamoDB|Amazon ElastiCache|Amazon Athena|データのコピーを、3つのAZに持つ。
+q054~データをメモリに置き、読み取りを速くするキャッシュのサービスは|Amazon ElastiCache|Amazon Redshift|AWS Backup|Amazon EBS|データベースへの負荷を減らせる。
+q055~S3のデータを、古くなったら安いクラスに自動で移す設定は|ライフサイクルルール|バケットポリシー|バージョニング|暗号化|誤って消したデータを戻せるようにするのがバージョニング。
+q056~コードを渡すだけで、サーバーや負荷分散などの環境を用意するサービスは|AWS Elastic Beanstalk|Amazon VPC|AWS Organizations|Amazon Inspector|作られたEC2などを、後から自分で調整できる。
 #ネットワーク・統合・AI
 q023~AWSの中に、論理的に分けた自分専用のネットワークを作るものは|Amazon VPC|Amazon CloudFront|AWS Direct Connect|Amazon SNS|サブネット、ルートテーブル、ゲートウェイなどを設定する。
 q024~世界中のエッジから、コンテンツを速く配信するものは|Amazon CloudFront|Amazon Route 53|AWS VPN|Elastic Load Balancing|CDN。Route 53はDNSのサービス。
@@ -30,8 +54,21 @@ q025~オンプレミスとAWSを、専用線でつなぐものは|AWS Direct Con
 q026~アプリの部品の間を、メッセージのキューで疎結合にするものは|Amazon SQS|Amazon EC2|AWS IAM|Amazon EBS|SNSは、発行と購読による通知。
 q027~インフラを、コード（テンプレート）で作るサービスは|AWS CloudFormation|AWS CodeCommit|Amazon Connect|AWS Trusted Advisor|同じ環境を、何度でも再現できる。
 q028~生成AIの基盤モデルを、APIで使えるサービスは|Amazon Bedrock|Amazon Polly|Amazon Lex|Amazon Rekognition|Pollyは音声の合成、Lexは対話、Rekognitionは画像の分析。
+q057~DNSのサービスは|Amazon Route 53|Amazon CloudFront|AWS Transit Gateway|Amazon API Gateway|ドメイン名の登録や、状態に応じた振り分けもできる。
+q058~VPCを、インターネットにつなぐために必要なものは|インターネットゲートウェイ|セキュリティグループ|AWS Artifact|IAMロール|プライベートサブネットから外へ出るだけなら、NATゲートウェイを使う。
+q059~1つのメッセージを、多くの受け手（メールや関数など）に一斉に送るサービスは|Amazon SNS|Amazon SQS|AWS Batch|AWS Glue|キューにためて、受け手が取りに来るのはSQS。
+q060~AWSのリソースの、指標の監視とアラームのサービスは|Amazon CloudWatch|AWS CloudTrail|AWS Config|AWS CodeBuild|CPUの使用率などを見て、通知や自動の対応ができる。
+q061~画像や動画から、物や顔を見つけるAIのサービスは|Amazon Rekognition|Amazon Polly|Amazon Lex|Amazon Translate|Pollyは文字を音声に、Lexは会話のボット、Translateは翻訳。
+q062~機械学習のモデルを、作り、学習させ、動かすためのサービスは|Amazon SageMaker AI|Amazon Athena|AWS Step Functions|Amazon Kendra|データの準備から公開までを、1つの場所で行える。
+q063~S3に置いたデータに、サーバーなしでSQLの問合せをするサービスは|Amazon Athena|Amazon RDS|Amazon EMR|Amazon Kinesis|読み取ったデータの量に応じて、料金がかかる。
+q064~大量のデータを、流れてくるそばから集めて処理するサービスは|Amazon Kinesis|Amazon S3 Glacier|AWS Snowball|AWS Backup|クリックの記録や、センサーのデータなどに使う。
 #料金とサポート
 q029~1年や3年の利用を約束し、割引を受けるEC2の購入方法は|リザーブドインスタンスやSavings Plans|オンデマンド|使った秒数だけを、契約なしで後払いする方法|専有ホストだけ|スポットは、余った容量を大幅に安く使えるが、中断されることがある。
 q030~将来の料金を、事前に見積もる道具は|AWS Pricing Calculator|AWS Cost Explorer|AWS Budgets|AWS Config|Cost Explorerは過去の分析、Budgetsは予算の超過の通知。
 q031~複数のアカウントを、まとめて管理し、一括の請求にするサービスは|AWS Organizations|AWS Artifact|Amazon Inspector|AWS Batch|ボリューム割引も合算できる。
 q032~コスト、性能、安全などの推奨の改善を示すサービスは|AWS Trusted Advisor|AWS CloudShell|Amazon Kinesis|AWS Amplify|使えるチェックの項目は、サポートのプランで違う。
+q065~中断されることがある代わりに、大きく割引されるEC2の購入方法は|スポットインスタンス|オンデマンドインスタンス|リザーブドインスタンス|専有ホスト|途中で止まっても困らない処理に向く。
+q066~決めた予算を超えそうなとき、通知を受けるためのサービスは|AWS Budgets|AWS Cost Explorer|AWS Pricing Calculator|AWS Marketplace|過去の費用を、グラフで分析するのがCost Explorer。
+q067~一般に、AWSへのデータの転送で、料金がかからないものは|インターネットからAWSへの受信|AWSからインターネットへの大量の送信|リージョンの間の送信|別の国のリージョンへの複製|外へ出すデータには、料金がかかるのが基本。
+q068~第三者のソフトウェアを探して買い、AWSで使える場所は|AWS Marketplace|AWS Artifact|AWS re:Post|AWS Health Dashboard|料金は、AWSの請求とまとめて払える。
+q069~自分のリソースに影響する、AWSの障害や予定された変更を知らせるものは|AWS Health Dashboard|AWS Budgets|AWS Organizations|Amazon Inspector|利用しているサービスに合わせた情報が出る。

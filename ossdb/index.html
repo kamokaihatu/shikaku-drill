@@ -99,7 +99,7 @@ h1{font-size:16px;margin:2px 0 0;font-weight:700}
 <textarea id="box" placeholder=""></textarea>
 <div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
 
-<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の67問のうち32問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの35問は、公的な資料での確認がまだです。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
 </div>
 
 <script>
@@ -111,6 +111,10 @@ var QR=[
 ["q002","PostgreSQLの一般知識","トランザクションのACIDの「I」は",["独立性（分離性）","一貫性","原子性","永続性"],"Atomicity、Consistency、Isolation、Durability。"],
 ["q003","PostgreSQLの一般知識","SQLの分類で、GRANTとREVOKEは",["DCL","DDL","DML","TCL"],"CREATEなどはDDL、SELECTやINSERTなどはDML。"],
 ["q004","PostgreSQLの一般知識","第1正規形の条件は",["繰り返しの項目がなく、各列が単一の値を持つ","推移的関数従属がない","部分関数従属がない","すべての列が主キーで、外部キーが1つもない"],"第2は部分、第3は推移的な従属をなくす。"],
+["q033","PostgreSQLの一般知識","PostgreSQLのライセンスの特徴は",["無償で使え、改変や商用の利用もできる","商用の利用は有償になる","改変したソースの公開が必ず必要になる","個人の利用だけができる"],"著作権の表示などを残せばよい、ゆるやかなライセンス。"],
+["q034","PostgreSQLの一般知識","1つのマスターから、読み取り用の複製を作る、PostgreSQLの標準の仕組みは",["ストリーミングレプリケーション","VACUUM","テーブル空間","トリガ"],"WALを送り続けて、複製の側で反映する。"],
+["q035","PostgreSQLの一般知識","PostgreSQL 16で「SELECT 7 / 2;」の結果は",["3","3.5","4","エラーになる"],"整数どうしの割り算は、小数を切り捨てる。"],
+["q036","PostgreSQLの一般知識","PostgreSQLの版の番号で、「16.3」から「16.4」への更新は",["不具合の修正が中心の、マイナーリリース","新しい機能が入る、メジャーリリース","互換性がなくなる更新","別の製品への移行"],"データの作り直しは、ふつう要らない。"],
 ["q005","運用管理","データベースクラスタを初期化するコマンドは",["initdb","createdb","pg_ctl start","psql"],"データディレクトリを作る。"],
 ["q006","運用管理","サーバーを、起動や停止するコマンドは",["pg_ctl","pg_dump","createuser","vacuumdb"],"停止のモードには、smart、fast、immediateがある。既定はfast。"],
 ["q007","運用管理","データベースに接続して、SQLを対話的に実行するコマンドは",["psql","initdb","pg_restore","pg_ctl"],"メタコマンドは、バックスラッシュで始まる。"],
@@ -127,6 +131,19 @@ var QR=[
 ["q018","運用管理","問合せの計画のために、統計の情報を集めるコマンドは",["ANALYZE","REINDEX","TRUNCATE","CLUSTER"],"自動バキュームでも、実行される。"],
 ["q019","運用管理","新しいデータベースを作るとき、標準で複製されるテンプレートは",["template1","template0","postgres","public"],"template0は、変更しない元の状態のもの。"],
 ["q020","運用管理","新しいユーザー（ロール）を作るSQLは",["CREATE ROLE","ADD USER","NEW ROLE","INSERT USER"],"CREATE USERは、LOGINの権限が付いたロールを作る。"],
+["q037","運用管理","psqlで、表tの列や制約を表示するメタコマンドは",["\\d t","\\l","\\q","\\du"],"\\lはデータベース、\\duはロールの一覧、\\qは終了。"],
+["q038","運用管理","psqlで、データベースの一覧を表示するメタコマンドは",["\\l","\\dt","\\dn","\\c"],"\\dnはスキーマの一覧、\\cは接続先の切り替え。"],
+["q039","運用管理","今の設定の値を表示するSQLは",["SHOW work_mem;","DISPLAY work_mem;","PRINT work_mem;","DESCRIBE work_mem;"],"変えるときはSET。"],
+["q040","運用管理","サーバーを再起動しないと、変更が反映されない設定は",["shared_buffers","work_mem","log_min_duration_statement","search_path"],"pg_settingsのcontextがpostmasterのもの。"],
+["q041","運用管理","クラスタの中のすべてのデータベースと、ロールをまとめてバックアップするコマンドは",["pg_dumpall","pg_dump","pg_restore","pg_isready"],"pg_dumpでは、ロールの情報は取れない。"],
+["q042","運用管理","サーバーを動かしたまま、データベースクラスタのファイルをまるごと取るコマンドは",["pg_basebackup","pg_dump","createdb","vacuumdb"],"PITRやレプリケーションの元になる。"],
+["q043","運用管理","表へのSELECTの権限を、利用者bobに与えるSQLは",["GRANT SELECT ON t TO bob;","REVOKE SELECT ON t FROM bob;","ALTER USER bob SELECT t;","GRANT t TO bob SELECT;"],"取り消すのがREVOKE。"],
+["q044","運用管理","今、つながっている接続と、実行中の問合せを見るビューは",["pg_stat_activity","pg_tables","pg_roles","pg_indexes"],"長く動いている問合せを探すのに使う。"],
+["q045","運用管理","問合せの、実行の計画と実際の時間を調べる書き方は",["EXPLAIN ANALYZE SELECT …","ANALYZE SELECT …","VACUUM SELECT …","SHOW PLAN SELECT …"],"ANALYZEを付けると、実際に問合せが実行される。"],
+["q046","運用管理","不要な領域の回収と、統計の更新を、自動で行う仕組みは",["自動バキューム（autovacuum）","チェックポインタ","WALライタ","アーカイバ"],"既定で有効になっている。"],
+["q047","運用管理","pg_hba.confの認証の方法で、パスワードを使い、今すすめられるものは",["scram-sha-256","trust","password","reject"],"trustは、確認なしで接続を許してしまう。"],
+["q048","運用管理","pg_ctl stop の、既定の停止のモードは",["fast","smart","immediate","slow"],"つながっている処理を取り消して、正しく止める。"],
+["q049","運用管理","変更を、データファイルより先に記録するログは",["WAL","サーバーログ","スロークエリログ","監査ログ"],"障害のとき、このログを使って復旧する。"],
 ["q021","開発・SQL","表のすべての行を、速く削除し、VACUUMが要らないものは",["TRUNCATE","DELETE","DROP COLUMN","UPDATE"],"DELETEは、条件を付けられる。DROP TABLEは、表そのものを消す。"],
 ["q022","開発・SQL","列の値が一意で、NULLも許さない制約は",["PRIMARY KEY","UNIQUE","CHECK","FOREIGN KEY"],"UNIQUEは、NULLを許す。"],
 ["q023","開発・SQL","別の表に存在する値だけを許す制約は",["外部キー制約","検査制約","非NULL制約","一意性制約"],"REFERENCESで指定する。"],
@@ -138,7 +155,25 @@ var QR=[
 ["q029","開発・SQL","連番を自動で作る、データベースのオブジェクトは",["シーケンス","ビュー","トリガ","スキーマ"],"SERIAL型やIDENTITY列で使われる。nextvalで次の値を得る。"],
 ["q030","開発・SQL","表への操作をきっかけに、自動で処理を動かすものは",["トリガ","ビュー","インデックス","カーソル"],"トリガ関数を先に作る。"],
 ["q031","開発・SQL","トランザクションの変更を、取り消すコマンドは",["ROLLBACK","COMMIT","SAVEPOINT","BEGIN"],"SAVEPOINTを使うと、途中までの取消しができる。"],
-["q032","開発・SQL","PostgreSQLの、既定のトランザクションの分離レベルは",["READ COMMITTED","SERIALIZABLE","REPEATABLE READ","READ UNCOMMITTED"],"コミット済みのデータだけを読む。"]
+["q032","開発・SQL","PostgreSQLの、既定のトランザクションの分離レベルは",["READ COMMITTED","SERIALIZABLE","REPEATABLE READ","READ UNCOMMITTED"],"コミット済みのデータだけを読む。"],
+["q050","開発・SQL","文字列をつなぐ、PostgreSQLの演算子は",["｜｜（縦棒2つ）","＋（足し算の記号）","＆（アンド）","．（ピリオド）"],"「'a'」と「'b'」をつなぐと「ab」になる。"],
+["q051","開発・SQL","重複する行を除いて、列cityの値を取り出すSQLは",["SELECT DISTINCT city FROM t","SELECT UNIQUE(city) t","SELECT city FROM t ORDER BY 1","SELECT ALL city FROM t"],"DISTINCTは、選んだ列の組合せで重複を調べる。"],
+["q052","開発・SQL","値が10、20、NULLの列cに対する、COUNT(c)とCOUNT(*)の結果は",["2と3","3と3","2と2","3と2"],"COUNT(列)は、NULLを数えない。"],
+["q053","開発・SQL","値が10、20、NULLの列cに対する、AVG(c)の結果は",["15","10","NULL","エラーになる"],"NULLの行は、計算に含めない。"],
+["q054","開発・SQL","値が入っていない列どうしを、「=」で比べたときの結果は",["NULL","true","false","エラーになる"],"「分からない値」どうしなので、比べても分からない。調べるにはIS NULLを使う。"],
+["q055","開発・SQL","2つの問合せの結果を、重複を除かずにつなげるものは",["UNION ALL","UNION","INTERSECT","EXCEPT"],"UNIONは重複を除く。INTERSECTは共通の行、EXCEPTは差。"],
+["q056","開発・SQL","表tの列priceを、すべて1.1倍にするSQLは",["UPDATE t SET price = price * 1.1;","ALTER t price = price * 1.1;","INSERT t SET price * 1.1;","SET t.price = price * 1.1;"],"WHEREを付けないと、すべての行が変わる。"],
+["q057","開発・SQL","表に列を加えるSQLは",["ALTER TABLE t ADD COLUMN memo text;","UPDATE TABLE t ADD memo text;","INSERT COLUMN memo INTO t;","CREATE COLUMN memo ON t;"],"消すときはDROP COLUMN。"],
+["q058","開発・SQL","既定の昇順のORDER BYで、NULLの行が並ぶ位置は",["最後","最初","決まっていない","表示されない"],"NULLS FIRSTと書くと、最初になる。"],
+["q059","開発・SQL","グループごとの順位を付ける、ウィンドウ関数の書き方は",["RANK() OVER (PARTITION BY dept ORDER BY sal DESC)","RANK(dept, sal)","GROUP BY dept RANK sal","ORDER BY RANK(sal)"],"行をまとめずに、各行に結果を付けられる。"],
+["q060","開発・SQL","WHEREで、別の問合せの結果に含まれるかを調べる書き方は",["id IN (SELECT id FROM s)","id = (ALL s)","id LIKE (SELECT id)","id BETWEEN s"],"サブクエリ（副問合せ）という。"],
+["q061","開発・SQL","よく使うSELECTに名前を付け、表のように使えるようにするものは",["ビュー","シーケンス","インデックス","スキーマ"],"ふつうのビューは、データそのものを持たない。"],
+["q062","開発・SQL","値の範囲を決めて、合わないデータを拒む制約は",["CHECK (price >= 0)","DEFAULT 0","NOT NULL","UNIQUE (price)"],"条件が偽になる行は登録できない。NULLの行は通る。"],
+["q063","開発・SQL","一意でないと困る列に付け、NULLは許す制約は",["UNIQUE","PRIMARY KEY","NOT NULL","FOREIGN KEY"],"既定では、NULLの行は何行あってもよい。"],
+["q064","開発・SQL","日付に7日を足す書き方で、正しいものは",["DATE '2027-01-01' + 7","'2027-01-01' + '7'","DATE '2027-01-01' & 7","ADD('2027-01-01', 7)"],"日付に整数を足すと、日数として計算される。"],
+["q065","開発・SQL","キーが重なったとき、エラーにせず更新するINSERTの書き方は",["ON CONFLICT (id) DO UPDATE SET …","IF EXISTS UPDATE …","ON ERROR RESUME …","OR REPLACE VALUES …"],"何もしないときはDO NOTHING。"],
+["q066","開発・SQL","トランザクションの途中の、戻れる位置を作るものは",["SAVEPOINT","COMMIT","BEGIN","LOCK"],"ROLLBACK TO で、その位置まで戻る。"],
+["q067","開発・SQL","索引（インデックス）を作るとき、特に指定しないと使われる方式は",["B-tree","Hash","GIN","BRIN"],"等しい値の検索と、範囲の検索に使える。"]
 ];
 
 /* ===== 問題リストの組み立て ===== */

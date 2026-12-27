@@ -4,6 +4,11 @@ q002~HTTPのメソッドで、データの取得に使い、サーバーの状�
 q003~HTTPSで、通信の暗号化に使われるものは|TLS|FTP|SMTP|ARP|盗聴や改ざん、なりすましを防ぐ。
 q004~Cookieの属性で、JavaScriptからの読み取りを禁じるものは|HttpOnly|Secure|Path|Max-Age|SecureはHTTPSのときだけ送る。SameSiteは、別サイトからの送信を制限する。
 q005~他人のサイトに、悪意のあるスクリプトを埋め込む攻撃は|クロスサイトスクリプティング（XSS）|SQLインジェクション|DoS攻撃|総当たり攻撃|出力のときのエスケープなどで防ぐ。
+q033~HTTPのステータスコード301の意味は|恒久的な移動（リダイレクト）|一時的な移動|要求の誤り|サーバの内部の誤り|一時的な移動は302や307。
+q034~サーバの内部で誤りが起きたことを示すステータスコードは|500|403|200|304|403はアクセスの禁止、304は変更なし（キャッシュを使ってよい）。
+q035~HTTPのメソッドのうち、同じ要求を何度送っても、結果が同じになる（冪等）と決められていないものは|POST|GET|PUT|DELETE|POSTを再送すると、二重に登録されることがある。
+q036~ブラウザのキャッシュの扱いを指示するHTTPヘッダは|Cache-Control|Content-Type|User-Agent|Accept-Language|「no-store」を指定すると、保存しない。
+q037~外から読み込むスクリプトが改ざんされていないかを、ハッシュ値で確かめる属性は|integrity|async|defer|charset|サブリソース完全性（SRI）という。
 #HTML要素
 q006~HTML文書の最初に書く宣言は|<!DOCTYPE html>|<html5>|<?xml?>|<meta name="html" version="5">|標準モードで表示させる。
 q007~文字コードをUTF-8に指定する正しい書き方は|<meta charset="utf-8">|<charset utf-8>|<meta code="utf-8">|<encoding="utf-8">|headの中の、できるだけ早い位置に書く。
@@ -17,6 +22,20 @@ q014~labelを入力欄に関連付けるには、forに何を指定するか|入
 q015~画面の幅などに合わせて、違う画像を出し分ける要素は|picture|figure|canvas|map|source要素とともに使う。srcset属性も使える。
 q016~video要素で、再生の操作の部品を表示する属性は|controls|autoplay|loop|muted|自動再生は、mutedがないと止められることが多い。
 q017~script要素で、HTMLの解析を止めずに読み込み、解析の後に順番どおり実行する属性は|defer|async|type|nonce|asyncは、読み込み終わり次第、実行する。
+q038~文書の主な内容を表し、表示されるものは1ページに1つだけ置く要素は|main|section|div|aside|hidden属性の付いたものを除き、2つ以上を置かない。
+q039~本文と関係の薄い、補足の内容を表す要素は|aside|main|header|figure|広告や、関連するリンクなどに使う。
+q040~図と、その説明をまとめる要素の組は|figureとfigcaption|imgとalt|tableとcaption|dlとdt|表の見出しの説明にはcaptionを使う。
+q041~順番に意味のある一覧を表す要素は|ol|ul|dl|li|手順などに使う。順番に意味がないときはul。
+q042~強調のアクセントを表す要素は|em|strong|b|i|strongは、重要さや緊急さを表す。
+q043~日付や時刻を、機械が読める形でも示す要素は|time|span|mark|meter|datetime属性に「2027-01-04」のように書く。
+q044~開いたり閉じたりできる、詳細の表示を作る要素は|detailsとsummary|dialogとform|optgroupとoption|headとbody|スクリプトなしで動く。
+q045~新しいタブで開くリンクに付ける、target属性の値は|_blank|_self|_parent|_top|今のブラウザでは、rel="noopener"と同じ扱いになる。
+q046~input要素のtype属性で、メールアドレスの形を確かめるものは|email|text|tel|search|スマートフォンでは、入力に合うキーボードが出る。
+q047~input要素に、入力の候補の一覧を付ける要素は|datalist|select|textarea|fieldset|list属性に、datalistのidを指定する。
+q048~フォームで、ファイルを送るときのenctypeの値は|multipart/form-data|application/x-www-form-urlencoded|text/plain|application/json|methodはpostにする。
+q049~表で、見出しのセルを表す要素は|th|td|tr|thead|scope属性で、列と行のどちらの見出しかを示す。
+q050~画像の読み込みを、画面に近づくまで遅らせる指定は|loading="lazy"|decoding="sync"|hidden|preload="auto"|最初の表示が速くなる。
+q051~独自のデータを、要素に持たせる属性の書き方は|data-で始まる名前|x-で始まる名前|my_で始まる名前|数字で始まる名前|JavaScriptからは、datasetで読める。
 #CSS
 q018~詳細度が最も高いセレクタは|#menu|.menu|nav|*|ID、クラス、要素の順。インラインのstyleは、さらに優先される。
 q019~子要素（直下）だけを選ぶ書き方は|ul > li|ul li|ul + li|ul ~ li|空白は子孫、+は直後の兄弟、~は後の兄弟。
@@ -27,6 +46,19 @@ q023~画面幅が600px以下のときに適用する書き方は|@media (max-wid
 q024~ルート要素の文字の大きさを基準にする単位は|rem|em|px|vh|emは、その要素（または親）の文字の大きさが基準。
 q025~position: absoluteの要素の、位置の基準は|static以外のpositionを持つ、最も近い祖先|ページの一番下にある、最後のブロック要素|直前の兄弟要素|自分の元の位置|自分の元の位置が基準なのは、relative。
 q026~リンクにマウスを重ねたときの、擬似クラスは|:hover|:active|:visited|::before|::beforeは擬似要素で、内容の前に加える。
+q052~#a .b p の詳細度を（ID、クラス、要素）で表すと|(1, 1, 1)|(0, 2, 1)|(1, 0, 2)|(3, 0, 0)|左から順に比べる。
+q053~幅200px、左右のパディング10pxずつ、左右のボーダー5pxずつで、box-sizingがcontent-boxのとき、ボーダーまで含めた幅は|230px|200px|215px|170px|200＋20＋10。
+q054~ルート要素の文字が16pxのとき、1.5remは|24px|16px|15px|17.5px|16×1.5。
+q055~親要素の文字が20pxのとき、子要素のfont-size: 0.8emは|16px|12.8px|20.8px|8px|font-sizeのemは、親要素の文字の大きさが基準。
+q056~Flexboxで、交差軸の方向の配置を決めるプロパティは|align-items|justify-content|flex-grow|order|主軸が横なら、縦の方向のそろえ方になる。
+q057~Flexboxで、入りきらない要素を折り返す指定は|flex-wrap: wrap|flex-direction: row|white-space: nowrap|overflow: hidden|既定では、折り返さずに縮める。
+q058~スクロールしても、画面の決まった位置に固定する値は|position: fixed|position: relative|position: static|float: left|途中まで流れて、端で止まるのがsticky。
+q059~「p + a」のセレクタが選ぶものは|pのすぐ後ろにある、同じ親のa|pの中にあるすべてのa|pの直下の子のa|pより前にあるa|後ろにあるすべての兄弟を選ぶのは「p ~ a」。
+q060~偶数番目の行だけに色を付ける擬似クラスは|:nth-child(even)|:first-child|:hover|::before|奇数番目はodd。
+q061~要素の前に、内容を作って加える擬似要素は|::before|:focus|:checked|::selection|contentプロパティを指定しないと、表示されない。
+q062~要素を表示せず、場所も空けない指定は|display: none|visibility: hidden|opacity: 0|z-index: -1|visibility: hiddenでは、場所は残る。
+q063~CSSの変数（カスタムプロパティ）を使う書き方は|var(--main)|$main|@main|calc(main)|「--main: #06c;」のように、2つのハイフンで始まる名前で決める。
+q064~2つの状態の間を、なめらかに変化させるプロパティは|transition|transform|display|content|キーフレームを使う動きはanimation。
 #レスポンシブ・API
 q027~スマートフォンで、幅を端末に合わせるためのmeta要素の名前は|viewport|description|robots|refresh|content="width=device-width, initial-scale=1"。
 q028~ブラウザに、キーと値を、期限なしで保存するものは|localStorage|sessionStorage|Cookie|IndexedDBだけ|sessionStorageは、タブを閉じると消える。
@@ -34,3 +66,11 @@ q029~サーバーとの、双方向の通信を続けるAPIは|WebSocket|Fetch|G
 q030~画面の裏側で、重い計算を並行して動かすものは|Web Workers|Canvas|Web Storage|File API|DOMを直接操作できない。
 q031~オフラインでの動作や、プッシュ通知の基盤になるものは|Service Worker|Drag and Drop|MathML|WebGL|PWAの中心となる技術。
 q032~検索エンジンに、ページを登録させないためのmetaの指定は|name="robots" content="noindex"|name="viewport"|charset="noindex"|name="author"|リンクをたどらせない指定は、nofollow。
+q065~画面が狭いスマートフォン向けを先に作り、広い画面の指定を足す方法は|モバイルファースト|デスクトップファースト|プログレッシブJPEG|リセットCSS|min-widthのメディアクエリを使う。
+q066~ブラウザのタブを閉じると消える、キーと値の保存場所は|sessionStorage|localStorage|IndexedDB|Cache API|localStorageは、閉じても残る。
+q067~ブラウザの中に、大量の構造のあるデータを保存するAPIは|IndexedDB|sessionStorage|Canvas|Geolocation|検索用の索引を持てる。
+q068~Webサイトをホーム画面に追加できるように、名前やアイコンなどを書くJSONのファイルは|Webアプリマニフェスト|サイトマップ|robots.txt|キャッシュマニフェスト|link要素のrel="manifest"で指定する。
+q069~スクリプトで、画素の単位の図形を描く要素は|canvas|svg|picture|video|SVGは、図形を要素として持ち、拡大してもぼやけない。
+q070~利用者の現在地を得るAPIは|Geolocation API|History API|File API|Fullscreen API|利用者の許可が必要。
+q071~JavaScriptで、サーバから非同期にデータを得る、今の標準の関数は|fetch()|alert()|parseInt()|setTimeout()|Promiseを返す。
+q072~サーバからブラウザへ、一方向に続けて知らせを送るAPIは|Server-Sent Events|WebSocket|Web Workers|Drag and Drop|ブラウザではEventSourceを使う。双方向ならWebSocket。
