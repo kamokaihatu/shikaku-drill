@@ -13,6 +13,26 @@ q011~sedで、各行のすべてのfooをbarに置き換える指定は|s/foo/ba
 q012~重複する行を取り除くuniqを使う前に、普通行う処理は|sortで並べ替える|wcで数える|trで消す|headで切る|uniqは、隣り合う重複だけをまとめる。
 q013~dirをgzipで圧縮してまとめるコマンドは|tar czf dir.tar.gz dir|tar xzf dir.tar.gz|tar tzf dir.tar.gz|gzip -d dir|cは作成、xは展開、tは一覧、zはgzip、fはファイル名の指定。
 q014~viで、保存せずに強制的に終わるコマンドは|:q!|:wq|:w|ZZ|:wqとZZは保存して終わる。
+q031~現在いるディレクトリの絶対パスを表示するコマンドは|pwd|cd|ls -d|whoami|cdは移動、whoamiは自分のユーザー名を表示する。
+q032~途中の親ディレクトリもまとめて作る指定は|mkdir -p a/b/c|mkdir -r a/b/c|mkdir a/b/c|mkdir -m a/b/c|すでにあってもエラーにならない。
+q033~ディレクトリを、中身ごとコピーする指定は|cp -r dir1 dir2|cp dir1 dir2|cp -i dir1 dir2|mv dir1 dir2|-iは、上書きの前に確かめる指定。
+q034~ファイルfの行の数だけを表示するコマンドは|wc -l f|wc -w f|wc -c f|nl f|-wは単語の数、-cはバイトの数。
+q035~ファイルfの先頭の5行を表示するコマンドは|head -n 5 f|tail -n 5 f|cat -n 5 f|cut -n 5 f|tailは末尾から表示する。
+q036~権限が640のファイルを、ls -lで見たときの表示は|-rw-r-----|-rw-r--r--|-rwxr-----|-r--rw----|6はrw、4はr、0は権限なし。
+q037~umaskが027のとき、新しく作るディレクトリの権限は|750|640|777|027|777から、グループのw、その他のrwxを除く。
+q038~ファイルの所有者をtaro、グループをstaffに変えるコマンドは|chown taro:staff file|chmod taro:staff file|chgrp taro staff file|usermod taro:staff file|chmodは権限を変えるコマンド。
+q039~ハードリンクについて、正しいものは|元のファイルと、同じiノード番号を持つ|別のファイルシステムにも作れる|元のファイルを消すと、内容も読めなくなる|ディレクトリに、だれでも作れる|シンボリックリンクは、違うiノードを持つ。
+q040~コマンドの出力を、既存のファイルの末尾に追加する記号は|>>|>|<|<<|「>」では、ファイルが上書きされる。
+q041~コマンドの結果を、画面に出しながらファイルにも書くコマンドは|tee|tr|xargs|paste|「ls ｜ tee list.txt」のように使う。
+q042~「cmd1 && cmd2」の動作は|cmd1が成功したときだけ、cmd2を実行する|cmd1が失敗したときだけ、cmd2を実行する|結果によらず、順に実行する|2つを同時に実行する|失敗したときだけ実行するのは「｜｜」。
+q043~直前のコマンドの終了ステータスを表示するものは|echo $?|echo $$|echo $0|echo $#|成功なら0、失敗なら0以外になる。
+q044~正規表現で、行の先頭が「a」の行を探すコマンドは|grep '^a' f|grep 'a$' f|grep '*a' f|grep -v 'a' f|$は行の末尾。-vは、合わない行を表示する。
+q045~小文字を大文字に変えるコマンドは|tr 'a-z' 'A-Z'|sort -u|cut -c1|wc -L|標準入力から読むので、「<」やパイプで渡す。
+q046~数値として、大きい順に並べるコマンドは|sort -nr f|sort f|sort -u f|sort -k f|指定がないと、文字として並べるので、10が9より前に来る。
+q047~viのコマンドモードで、1行を消すキーは|dd|yy|p|x|yyは行のコピー、pは貼り付け、xは1文字を消す。
+q048~環境変数として、子のプロセスにも引き継がせるコマンドは|export VAR=値|VAR=値|unset VAR|alias VAR=値|exportしない変数は、そのシェルの中だけで使える。
+q049~シングルクォートで囲んだ '$HOME' をechoで表示すると|$HOME と、そのまま表示される|ホームディレクトリのパスが表示される|空の行が表示される|エラーになる|ダブルクォートなら、変数の値に置き換わる。
+q050~FHSで、システムの設定ファイルを置くディレクトリは|/etc|/var|/usr/bin|/proc|/varには、ログなど変わるデータを置く。
 #プロセスとシステム
 q015~プロセスに終了を求める標準のシグナルは|SIGTERM（15）|SIGKILL（9）|SIGHUP（1）|SIGSTOP（19）|killの既定。応答しないときSIGKILLを使う。
 q016~バックグラウンドでコマンドを動かすとき、末尾に付けるものは|&|;|&&|!|&&は、前が成功したとき次を実行する。
@@ -20,11 +40,24 @@ q017~優先度を下げて（niceの値10）コマンドを動かすものは|ni
 q018~systemdで、サービスを起動時に自動で始まるようにするコマンドは|systemctl enable サービス|systemctl start サービス|systemctl status サービス|systemctl reload サービス|startは、今すぐ始めるだけ。enable --nowで両方できる。
 q019~カーネルのメッセージを表示するコマンドは|dmesg|uname|lsmod|free|lsmodは読み込まれたモジュール、unameはカーネルの版などを示す。
 q020~UEFIのシステムで、起動に使うブートローダなどを置く領域は|EFIシステムパーティション|スワップ領域|MBRのパーティションテーブル|/home|FAT系のファイルシステムで、普通/boot/efiにマウントする。
+q051~すべてのプロセスを、詳しく表示するコマンドは|ps aux|jobs|free|uptime|jobsは、そのシェルから動かしたジョブだけを表示する。
+q052~後始末をさせず、強制的にプロセスを終わらせるシグナルの番号は|9（SIGKILL）|15（SIGTERM）|1（SIGHUP）|2（SIGINT）|まず15を送り、だめなときの最後の手段にする。
+q053~メモリの使用量を表示するコマンドは|free|df|du|fdisk|dfはファイルシステム、duはディレクトリの使用量。
+q054~systemdで、サービスの今の状態を見るコマンドは|systemctl status サービス|systemctl enable サービス|systemctl mask サービス|systemctl reload サービス|ログを詳しく見るには、journalctl -u サービス。
+q055~systemdで、文字だけのログイン画面のマルチユーザーの状態に当たるターゲットは|multi-user.target|graphical.target|rescue.target|reboot.target|画面のある状態はgraphical.target。
+q056~ログアウトしても、コマンドを動かし続けるために付けるものは|nohup|nice|time|watch|出力は、特に指定しなければnohup.outに書かれる。
+q057~止めたジョブを、バックグラウンドで再開するコマンドは|bg|fg|jobs|kill -9|止めるのはCtrl＋Z。前面に戻すのはfg。
 #パッケージとファイルシステム
 q021~Debian系で、パッケージの一覧の情報を更新するコマンドは|apt update|apt upgrade|dpkg -l|apt search|upgradeは、入っているパッケージを新しくする。
 q022~RPMで、入っているすべてのパッケージを一覧するコマンドは|rpm -qa|rpm -ivh|rpm -e|rpm -qf|-ivhは導入、-eは削除、-qfはファイルを含むパッケージの確認。
 q023~ファイルシステムごとの使用量を、読みやすい単位で示すコマンドは|df -h|du -s|fdisk -l|mount -a|duは、ディレクトリやファイルごとの使用量。
 q024~起動のときに自動でマウントする設定を書くファイルは|/etc/fstab|/etc/mtab|/etc/hosts|/etc/passwd|mount -a で、記述した内容をまとめてマウントできる。
+q058~Red Hat系で、依存関係を解決しながらパッケージを入れるコマンドは|dnf install パッケージ|rpm -qa|dpkg -l|apt-cache search パッケージ|Debian系ではapt install。
+q059~Debian系で、入っているパッケージを一覧するコマンドは|dpkg -l|rpm -e|apt update|dnf list|1つのパッケージのファイルの一覧はdpkg -L。
+q060~パーティションにext4のファイルシステムを作るコマンドは|mkfs.ext4 /dev/sdb1|mount /dev/sdb1|fsck /dev/sdb1|fdisk -l /dev/sdb1|中のデータは消えるので、対象をよく確かめる。
+q061~ファイルシステムを検査し、修復するコマンドは|fsck|mkfs|mkswap|lsblk|マウントを外してから行うのが基本。
+q062~ディレクトリdirの、使用量の合計を読みやすく表示するコマンドは|du -sh dir|df -i dir|ls -s dir|free -h dir|-sは合計だけ、-hは読みやすい単位。
+q063~デバイスの名前が変わっても、正しくマウントするため、/etc/fstabで使うとよいものは|UUID|IPアドレス|ポート番号|シリアル番号の下4桁|blkidコマンドなどで調べられる。
 #ユーザー・ネットワーク・管理
 q025~利用者の暗号化されたパスワードを保存するファイルは|/etc/shadow|/etc/passwd|/etc/group|/etc/login.defs|rootだけが読める。passwdは、だれでも読める。
 q026~利用者taroを、今のグループに加えてwheelグループにも入れるコマンドは|usermod -aG wheel taro|usermod -G wheel taro|useradd wheel taro|groupadd taro wheel|-aがないと、ほかの補助グループから外れる。
@@ -32,3 +65,15 @@ q027~毎日3時30分に動かすcrontabの書き方は|30 3 * * *|3 30 * * *|* *
 q028~ネットワークインターフェースのIPアドレスを表示するコマンドは|ip addr show|ip route show|ss -t|hostname|ifconfigの代わりに使う。ip routeは経路を示す。
 q029~SSHの公開鍵を、接続先で登録するファイルは|~/.ssh/authorized_keys|~/.ssh/known_hosts|~/.ssh/id_rsa|/etc/ssh/ssh_config|known_hostsには、接続した相手のホスト鍵が残る。
 q030~名前解決に使うDNSサーバを指定するファイルは|/etc/resolv.conf|/etc/services|/etc/nsswitch.conf|/etc/hostname|nsswitch.confは、/etc/hostsとDNSのどちらを先に使うかなどを決める。
+q064~/etc/passwdの、各行の1番目の項目は|ユーザー名|暗号化されたパスワード|ホームディレクトリ|ログインシェル|区切りは「:」。3番目はユーザーID、7番目はログインシェル。
+q065~rootユーザーのユーザーID（UID）は|0|1|100|1000|一般の利用者は、多くのシステムで1000から始まる。
+q066~利用者を消すとき、ホームディレクトリも一緒に消す指定は|userdel -r taro|userdel taro|usermod -L taro|passwd -l taro|usermod -Lは、アカウントをロックする。
+q067~利用者に、管理者の権限でのコマンドの実行を許す設定を書くファイルは|/etc/sudoers|/etc/shadow|/etc/hosts|/etc/group|誤りを防ぐため、visudoで編集する。
+q068~自分のcrontabを編集するコマンドは|crontab -e|crontab -l|crontab -r|cron -e|-lは表示、-rは全部を消す。
+q069~crontabの「0 9 * * 1」は、いつ動くか|毎週月曜日の9時0分|毎月1日の9時0分|毎日9時1分|毎年1月の9時|左から、分、時、日、月、曜日。曜日の1は月曜日。
+q070~1回だけ、指定した時刻にコマンドを動かすものは|at|cron|anacron|sleep|決まった間隔で繰り返すのがcron。
+q071~開いているポートと、使っているプロセスを調べるコマンドは|ss -tlnp|ping -c 4|traceroute|hostname|古いシステムではnetstatを使う。
+q072~通信の相手までの、途中の経路を調べるコマンドは|traceroute|ping|dig|curl|pingは、相手に届くかどうかを確かめる。
+q073~DNSに、名前の情報を問い合わせるコマンドは|dig|ssh|scp|ip link|hostやnslookupも使える。
+q074~SSHの鍵の組を作るコマンドは|ssh-keygen|ssh-agent|ssh-add|sshd|公開鍵だけを、接続先に登録する。
+q075~/etc/servicesに書かれている、SSHの標準のポート番号は|22|21|25|80|21はFTP、25はSMTP、80はHTTP。
