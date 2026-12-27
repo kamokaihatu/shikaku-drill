@@ -25,7 +25,7 @@ q044~1つのリソースが入れるリソースグループの数は|1つだけ
 q045~複数のサブスクリプションに、まとめて決まりを当てはめるための階層は|管理グループ|可用性セット|リージョンペア|仮想ネットワーク|設定した決まりは、下の階層に引き継がれる。
 #コンピューティング・ネットワーク・ストレージ
 q012~同じ構成の仮想マシンを、負荷に応じて自動で増減するものは|仮想マシンスケールセット|可用性セット|Azure Files|Azure DNS|可用性セットは、障害ドメインと更新ドメインに分散する。
-q013~サーバーレスで、イベントをきっかけにコードを動かすものは|Azure Functions|Azure Virtual Desktop|Azure Blob Storage|Azure Firewall|実行した分だけ課金される（従量課金プラン）。
+q013~サーバーレスで、イベントをきっかけにコードを動かすものは|Azure Functions|Azure Virtual Desktop|Azure Blob Storage|Azure Firewall|動いた分だけ課金されるプランがある。
 q014~Webアプリを、OSの管理なしで動かすPaaSは|Azure App Service|Azure Virtual Machines|Azure Disk|ExpressRoute|自動スケールや、デプロイスロットの機能もある。
 q015~クラウド上のWindowsのデスクトップを提供するものは|Azure Virtual Desktop|Azure Kubernetes Service|Azure Bastion|Azure Monitor|どこからでも、同じ環境を使える。
 q016~コンテナの集まりを管理するサービスは|Azure Kubernetes Service（AKS）|Azure SQL Database|Azure Backup|Azure Policy|1つのコンテナを手軽に動かすなら、Container Instances。
