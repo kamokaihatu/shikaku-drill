@@ -9,6 +9,16 @@ q007~Can you (  ) me how to use this computer?|show|say|speak|look|show 人 how 
 q008~We had a good (  ) at the party.|time|day off|hour|clock|have a good timeは「楽しく過ごす」。
 q009~Don't give (  ). You can do it!|up|in|out|away|give upは「あきらめる」。
 q010~Mt. Fuji is (  ) for its beauty.|famous|afraid|ready|late|be famous forは「～で有名である」。
+q033~My father goes to work by train, but he sometimes (  ) a taxi.|takes|makes|has|plays|take a taxi＝タクシーに乗る。
+q034~We need a (  ) to enter the concert hall.|ticket|weather|season|holiday|ticket＝切符、入場券。
+q035~Please (  ) me your address. I will send you a letter.|tell|speak|talk|say|tell＋人＋物＝人に物を伝える。
+q036~I (  ) my wallet on the bus, so I called the bus company.|left|lent|won|met|leave＝置き忘れる（過去形 left）。
+q037~The museum is on the third (  ) of this building.|floor|street|page|corner|floor＝（建物の）階。
+q038~I was so (  ) that I went to bed at eight.|tired|clean|cheap|famous|tired＝疲れた。
+q039~Mary is good (  ) playing the piano.|at|in|on|with|be good at 〜ing＝〜するのが得意だ。
+q040~Kate takes (  ) of her little brother after school.|care|part|place|time|take care of＝〜の世話をする。
+q041~This bag is different (  ) mine.|from|of|by|at|be different from＝〜と違う。
+q042~We have to (  ) for the bus here.|wait|catch|visit|arrive|wait for＝〜を待つ。
 #文法
 q011~I have (  ) in Osaka for ten years.|lived|live|living|lives|現在完了の継続。have+過去分詞。
 q012~This picture was (  ) by my father.|painted|paint|painting|paints|受け身。be動詞+過去分詞。
@@ -22,6 +32,14 @@ q019~It is important for us (  ) water.|to save|save|saved|saves|It is ～ for �
 q020~You went to Kyoto last week, (  ) you?|didn't|don't|weren't|did|付加疑問。前が肯定なら、後ろは否定。
 q021~I was watching TV (  ) my father came home.|when|if|because of|but|「父が帰ってきたとき、テレビを見ていた。」
 q022~Have you ever (  ) to Canada?|been|be|went|going|have been toは「～に行ったことがある」。
+q043~If it (  ) tomorrow, we will stay home.|rains|rain|will rain|rained|条件を表す if の中では、未来のことも現在形で表す。
+q044~My brother is as (  ) as my father.|tall|taller|tallest|the tallest|as＋原級＋as＝同じくらい〜。
+q045~I have already (  ) my homework.|finished|finish|finishing|to finish|have＋過去分詞で現在完了。
+q046~English is (  ) in many countries.|spoken|speak|speaking|spoke|be動詞＋過去分詞で「〜される」。
+q047~She went to the library (  ) some books.|to borrow|borrow|borrowed|borrows|to＋動詞の原形で目的（〜するために）。
+q048~The girl (  ) under the tree is my sister.|sitting|sits|sat|to sit|名詞の後ろの〜ingで「〜している」。
+q049~I don't know (  ) to say.|what|who|which one|where|what to say＝何を言えばよいか。
+q050~This is the book (  ) my uncle gave me.|which|who|whose|what|物を説明する関係代名詞は which（または that）。
 #会話
 q023~A: How about going to a movie?　B: (  ) What time shall we meet?|Sounds good.|I'm sorry, I can't.|Here you are.|You're welcome.|後で待ち合わせの時間を聞いているので、賛成の返事。
 q024~A: May I help you?　B: (  ) I'm just looking.|No, thank you.|Yes, please.|That's too bad.|See you.|店員に「見ているだけです」と答えるとき。
@@ -30,7 +48,17 @@ q026~A: Hello. This is Lisa. Can I speak to Yumi?　B: (  )|Hold on, please.|I'm
 q027~A: How long does it take to get to the station?　B: (  )|About ten minutes.|Two kilometers.|Ten dollars.|At ten o'clock.|How longは、かかる時間を尋ねる。
 q028~A: How often do you play soccer?　B: (  )|Twice a week.|For two hours.|With my brother.|In the park.|How oftenは、回数を尋ねる。
 q029~A: Whose umbrella is this?　B: (  )|It's mine.|It's me.|It's rainy.|It's new.|Whoseは「だれの」。mineは「私のもの」。
+q051~A: Can you help me with my homework?　B: (  ) I'm busy now.|I'm sorry, but I can't.|Yes, I'd love to.|You're welcome.|Here you are.|後ろの「今は忙しい」に合うのは断る言い方。
+q052~A: Thank you for the present.　B: (  )|You're welcome.|That's too bad.|See you then.|No, I'm not.|お礼への返事。
+q053~A: Would you like some more tea?　B: (  ) I'm full.|No, thank you.|Yes, please.|Of course, I am.|It's five dollars.|「おなかがいっぱい」に合うのは断る返事。
+q054~A: How was your trip to Hokkaido?　B: (  )|It was wonderful.|By plane.|For three days.|With my family.|How was 〜? は感想をたずねる。
+q055~A: How much is this T-shirt?　B: (  )|It's fifteen dollars.|It's blue.|It's from Japan.|It's too small.|How much は値段をたずねる。
+q056~A: What's wrong?　B: (  )|I have a headache.|I'm fourteen years old.|I like music.|I live in Nagoya.|What's wrong?＝どうしたの。
 #読解
 q030~掲示「The library will be closed from May 3 to May 5.」から分かることは|5月4日は図書館が休み|5月3日だけ開いている|5月5日から開く|毎日開いている|from A to Bは「AからBまで」。
 q031~「Emma was too busy to eat lunch.」の意味は|忙しすぎて、昼食を食べられなかった|忙しいのに、昼食を食べた|昼食の後、忙しかった|昼食を作るのに忙しかった|too ～ to …は「～すぎて…できない」。
 q032~「Bring your own cup if you want free tea.」と書かれたとき、無料のお茶に必要なものは|自分のカップ|お金|会員のカード|予約|「無料のお茶が欲しければ、自分のカップを持ってきてください。」
+q057~「Tom has never eaten sushi.」の意味は|すしを一度も食べたことがない|すしをもう食べてしまった|すしが大好きである|すしを食べ終えたところである|never＝一度も〜ない。
+q058~メモ「Dinner is in the fridge. Please heat it up.」から、読む人がすることは|冷蔵庫の夕食を温める|夕食の材料を買う|夕食を作り始める|食器を洗う|fridge＝冷蔵庫、heat up＝温める。
+q059~掲示「Members can use the gym for free.」の意味は|会員は体育館を無料で使える|会員だけが料金を払う|だれでも無料で使える|会員は体育館を使えない|for free＝無料で。
+q060~「The meeting starts at ten. Be there fifteen minutes early.」のとき、行く時刻は|9時45分|10時|10時15分|9時15分|10時の15分前。

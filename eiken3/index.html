@@ -99,7 +99,7 @@ h1{font-size:16px;margin:2px 0 0;font-weight:700}
 <textarea id="box" placeholder=""></textarea>
 <div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
 
-<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。リスニングと、英作文、面接の問題は入っていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の60問のうち0問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの60問は、公的な資料での確認がまだです。リスニングと、英作文、面接の問題は入っていません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
 </div>
 
 <script>
@@ -117,6 +117,16 @@ var QR=[
 ["q008","語彙","We had a good (  ) at the party.",["time","day off","hour","clock"],"have a good timeは「楽しく過ごす」。"],
 ["q009","語彙","Don't give (  ). You can do it!",["up","in","out","away"],"give upは「あきらめる」。"],
 ["q010","語彙","Mt. Fuji is (  ) for its beauty.",["famous","afraid","ready","late"],"be famous forは「～で有名である」。"],
+["q033","語彙","My father goes to work by train, but he sometimes (  ) a taxi.",["takes","makes","has","plays"],"take a taxi＝タクシーに乗る。"],
+["q034","語彙","We need a (  ) to enter the concert hall.",["ticket","weather","season","holiday"],"ticket＝切符、入場券。"],
+["q035","語彙","Please (  ) me your address. I will send you a letter.",["tell","speak","talk","say"],"tell＋人＋物＝人に物を伝える。"],
+["q036","語彙","I (  ) my wallet on the bus, so I called the bus company.",["left","lent","won","met"],"leave＝置き忘れる（過去形 left）。"],
+["q037","語彙","The museum is on the third (  ) of this building.",["floor","street","page","corner"],"floor＝（建物の）階。"],
+["q038","語彙","I was so (  ) that I went to bed at eight.",["tired","clean","cheap","famous"],"tired＝疲れた。"],
+["q039","語彙","Mary is good (  ) playing the piano.",["at","in","on","with"],"be good at 〜ing＝〜するのが得意だ。"],
+["q040","語彙","Kate takes (  ) of her little brother after school.",["care","part","place","time"],"take care of＝〜の世話をする。"],
+["q041","語彙","This bag is different (  ) mine.",["from","of","by","at"],"be different from＝〜と違う。"],
+["q042","語彙","We have to (  ) for the bus here.",["wait","catch","visit","arrive"],"wait for＝〜を待つ。"],
 ["q011","文法","I have (  ) in Osaka for ten years.",["lived","live","living","lives"],"現在完了の継続。have+過去分詞。"],
 ["q012","文法","This picture was (  ) by my father.",["painted","paint","painting","paints"],"受け身。be動詞+過去分詞。"],
 ["q013","文法","Tom is (  ) than his brother.",["taller","tall","tallest","as tall"],"比較級+than。"],
@@ -129,6 +139,14 @@ var QR=[
 ["q020","文法","You went to Kyoto last week, (  ) you?",["didn't","don't","weren't","did"],"付加疑問。前が肯定なら、後ろは否定。"],
 ["q021","文法","I was watching TV (  ) my father came home.",["when","if","because of","but"],"「父が帰ってきたとき、テレビを見ていた。」"],
 ["q022","文法","Have you ever (  ) to Canada?",["been","be","went","going"],"have been toは「～に行ったことがある」。"],
+["q043","文法","If it (  ) tomorrow, we will stay home.",["rains","rain","will rain","rained"],"条件を表す if の中では、未来のことも現在形で表す。"],
+["q044","文法","My brother is as (  ) as my father.",["tall","taller","tallest","the tallest"],"as＋原級＋as＝同じくらい〜。"],
+["q045","文法","I have already (  ) my homework.",["finished","finish","finishing","to finish"],"have＋過去分詞で現在完了。"],
+["q046","文法","English is (  ) in many countries.",["spoken","speak","speaking","spoke"],"be動詞＋過去分詞で「〜される」。"],
+["q047","文法","She went to the library (  ) some books.",["to borrow","borrow","borrowed","borrows"],"to＋動詞の原形で目的（〜するために）。"],
+["q048","文法","The girl (  ) under the tree is my sister.",["sitting","sits","sat","to sit"],"名詞の後ろの〜ingで「〜している」。"],
+["q049","文法","I don't know (  ) to say.",["what","who","which one","where"],"what to say＝何を言えばよいか。"],
+["q050","文法","This is the book (  ) my uncle gave me.",["which","who","whose","what"],"物を説明する関係代名詞は which（または that）。"],
 ["q023","会話","A: How about going to a movie?　B: (  ) What time shall we meet?",["Sounds good.","I'm sorry, I can't.","Here you are.","You're welcome."],"後で待ち合わせの時間を聞いているので、賛成の返事。"],
 ["q024","会話","A: May I help you?　B: (  ) I'm just looking.",["No, thank you.","Yes, please.","That's too bad.","See you."],"店員に「見ているだけです」と答えるとき。"],
 ["q025","会話","A: I have a bad cold.　B: (  )",["That's too bad.","That's great.","You're welcome.","Nice to meet you."],"「それはお気の毒に。」体の具合の悪い人への言葉。"],
@@ -136,9 +154,19 @@ var QR=[
 ["q027","会話","A: How long does it take to get to the station?　B: (  )",["About ten minutes.","Two kilometers.","Ten dollars.","At ten o'clock."],"How longは、かかる時間を尋ねる。"],
 ["q028","会話","A: How often do you play soccer?　B: (  )",["Twice a week.","For two hours.","With my brother.","In the park."],"How oftenは、回数を尋ねる。"],
 ["q029","会話","A: Whose umbrella is this?　B: (  )",["It's mine.","It's me.","It's rainy.","It's new."],"Whoseは「だれの」。mineは「私のもの」。"],
+["q051","会話","A: Can you help me with my homework?　B: (  ) I'm busy now.",["I'm sorry, but I can't.","Yes, I'd love to.","You're welcome.","Here you are."],"後ろの「今は忙しい」に合うのは断る言い方。"],
+["q052","会話","A: Thank you for the present.　B: (  )",["You're welcome.","That's too bad.","See you then.","No, I'm not."],"お礼への返事。"],
+["q053","会話","A: Would you like some more tea?　B: (  ) I'm full.",["No, thank you.","Yes, please.","Of course, I am.","It's five dollars."],"「おなかがいっぱい」に合うのは断る返事。"],
+["q054","会話","A: How was your trip to Hokkaido?　B: (  )",["It was wonderful.","By plane.","For three days.","With my family."],"How was 〜? は感想をたずねる。"],
+["q055","会話","A: How much is this T-shirt?　B: (  )",["It's fifteen dollars.","It's blue.","It's from Japan.","It's too small."],"How much は値段をたずねる。"],
+["q056","会話","A: What's wrong?　B: (  )",["I have a headache.","I'm fourteen years old.","I like music.","I live in Nagoya."],"What's wrong?＝どうしたの。"],
 ["q030","読解","掲示「The library will be closed from May 3 to May 5.」から分かることは",["5月4日は図書館が休み","5月3日だけ開いている","5月5日から開く","毎日開いている"],"from A to Bは「AからBまで」。"],
 ["q031","読解","「Emma was too busy to eat lunch.」の意味は",["忙しすぎて、昼食を食べられなかった","忙しいのに、昼食を食べた","昼食の後、忙しかった","昼食を作るのに忙しかった"],"too ～ to …は「～すぎて…できない」。"],
-["q032","読解","「Bring your own cup if you want free tea.」と書かれたとき、無料のお茶に必要なものは",["自分のカップ","お金","会員のカード","予約"],"「無料のお茶が欲しければ、自分のカップを持ってきてください。」"]
+["q032","読解","「Bring your own cup if you want free tea.」と書かれたとき、無料のお茶に必要なものは",["自分のカップ","お金","会員のカード","予約"],"「無料のお茶が欲しければ、自分のカップを持ってきてください。」"],
+["q057","読解","「Tom has never eaten sushi.」の意味は",["すしを一度も食べたことがない","すしをもう食べてしまった","すしが大好きである","すしを食べ終えたところである"],"never＝一度も〜ない。"],
+["q058","読解","メモ「Dinner is in the fridge. Please heat it up.」から、読む人がすることは",["冷蔵庫の夕食を温める","夕食の材料を買う","夕食を作り始める","食器を洗う"],"fridge＝冷蔵庫、heat up＝温める。"],
+["q059","読解","掲示「Members can use the gym for free.」の意味は",["会員は体育館を無料で使える","会員だけが料金を払う","だれでも無料で使える","会員は体育館を使えない"],"for free＝無料で。"],
+["q060","読解","「The meeting starts at ten. Be there fifteen minutes early.」のとき、行く時刻は",["9時45分","10時","10時15分","9時15分"],"10時の15分前。"]
 ];
 
 /* ===== 問題リストの組み立て ===== */
