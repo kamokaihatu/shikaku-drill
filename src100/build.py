@@ -36,6 +36,15 @@ notes={}
 if os.path.exists(R+'/src100/notes.txt'):
     for l in open(R+'/src100/notes.txt',encoding='utf-8'):
         if '|' in l:a,b=l.strip().split('|',1);notes[a]=b
+# 照合の記録: src100/check/<slug>.tsv （id、タブ、根拠。根拠が - の問題は未照合）。あるドリルだけ、照合した数をページの下に出す
+def checked(slug,ids):
+    p=f'{R}/src100/check/{slug}.tsv'
+    if not os.path.exists(p):return ''
+    c=dict(l.rstrip('\n').split('\t') for l in open(p,encoding='utf-8') if l.strip())
+    lost=[i for i in ids if i not in c]
+    if lost:bad.append(f'{slug}: 照合の記録がない {lost[:5]}')
+    ng=sum(c.get(i,'-')=='-' for i in ids)
+    return f'自作の{len(ids)}問のうち{len(ids)-ng}問は、法令の条文、公表された試験問題、計算などで正解を確かめました。'+(f'残りの{ng}問は、公的な資料での確認がまだです。' if ng else '')
 count={}
 for slug,(name,field) in names.items():
     p=D+slug+'.txt'
@@ -58,9 +67,10 @@ for slug,(name,field) in names.items():
         out.append(f'q{i:03d}~{b}');data.append([f'q{i:03d}',unit,f[0],f[1:5],f[5]])
     open(p,'w',encoding='utf-8').write('\n'.join(out)+'\n')
     if longest>len(data)*.5:print(f'注意 {slug}: 正解が最長の問題 {longest}/{len(data)}')
+    note=checked(slug,[x[0] for x in data])+notes.get(slug,'')
     if slug in PAST:data+=past(slug)
     js='[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in data)+'\n]'
-    h=T.replace('{{FOOT}}',(PAST[slug]['foot'] if slug in PAST else FOOT).format(extra=notes.get(slug,''))).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{DATA}}',js.replace('<','\\u003c'))
+    h=T.replace('{{FOOT}}',(PAST[slug]['foot'] if slug in PAST else FOOT).format(extra=note)).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{DATA}}',js.replace('<','\\u003c'))
     os.makedirs(f'{R}/{slug}',exist_ok=True);open(f'{R}/{slug}/index.html','w',encoding='utf-8').write(h);count[slug]=len(data)
 if bad:print('\n'.join(bad));sys.exit(1)
 p=R+'/index.html';s=open(p,encoding='utf-8').read()
