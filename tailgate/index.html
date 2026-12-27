@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>テールゲートリフター（特別教育） 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>テールゲートリフター（特別教育） 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の31問のうち17問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの14問は、公的な資料での確認がまだです。この問題集は学科の予習や復習のためのもので、講習や特別教育の代わりにはなりません。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="tailgate-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","対象と基本","テールゲートリフターの操作の業務に労働者を就かせるとき、事業者がしなければならないことは",["特別教育","国家試験の実施","都道府県知事への申請","市町村への届出"],"危険または有害な業務として、安衛則36条に挙げられている。"],
+["q002","対象と基本","特別教育の受講者や科目などの記録は、何年間保存するか",["3年間","1年間","5年間","30年間"],"記録を作るのは事業者。"],
+["q003","対象と基本","特別教育の科目を省略できるのは、どんな労働者か",["その科目の知識と技能が十分な者","年齢が40歳以上の者","会社での勤続年数が長い者","希望して省略を申し出た者"],"十分な知識と技能があると認められる科目に限り、省略できる。"],
+["q004","対象と基本","テールゲートリフターの特別教育が必要なのは、どんなときの操作か",["荷の積み卸しを伴うとき","車を洗うために動かすとき","車検のために動かすとき","展示会で動きを見せるとき"],"荷を積む作業や卸す作業を伴う操作が対象。"],
+["q005","対象と基本","テールゲートリフターが付いているのは、車のどこか",["荷台の後部","運転席の前","荷台の左右の側面","車の屋根"],"動力で動くリフトのこと。"],
+["q006","対象と基本","テールゲートリフターの、荷や人が載る板を何というか",["昇降板","あおり","アウトリガー","幌"],"キャスター付きの台車を載せることが多い。"],
+["q007","対象と基本","ロールボックスパレットとは、どんなものか",["車輪の付いた、かご形の台車","紙を何枚も重ねて作った箱","木の板を組んだ、平らな荷台","油を入れるための、鉄の丸い缶"],"かご車、カゴ台車とも呼ばれる。"],
+["q008","対象と基本","車輪が動かないように固定する部品は",["ストッパー","ウインチ","ハンドル","バックミラー"],"昇降板の上では、必ずかける。"],
+["q009","保護帽と昇降設備","テールゲートリフターを使う積み卸しで、保護帽が必要になるのは、最大積載量何t以上からか",["2t","1t","3t","4t"],"2t以上5t未満でリフターが付く車は、リフターを使うときに必要。"],
+["q010","保護帽と昇降設備","最大積載量が何t以上の貨物自動車なら、荷台の形にかかわらず、積み卸しで保護帽が必要か",["5t","2t","3t","8t"],"2t以上5t未満は、荷台の側面が開く車やリフターの付いた車が対象。"],
+["q011","保護帽と昇降設備","昇降設備が必要なのは、最大積載量が何t以上の貨物自動車か",["2t","1t","3t","5t"],"床面と荷台の間、床面と荷の上面の間を、安全に昇り降りするためのもの。"],
+["q012","保護帽と昇降設備","昇降設備があるとき、荷台への昇り降りは",["昇降設備を使う","飛び降りる","タイヤに足をかける","荷につかまってよじ登る"],"作業する人にも、使う義務がある。"],
+["q013","保護帽と昇降設備","保護帽で、荷台からの墜落に備えて選ぶものは",["墜落時保護用","防災頭巾","日よけ帽","自転車用"],"飛来・落下物用だけのものは、墜落には適さない。"],
+["q014","積み卸しの作業","作業を指揮する者を定めるのは、1つの荷の重さが何kg以上のときか",["100kg","30kg","50kg","70kg"],"作業手順を決め、直接指揮する。"],
+["q015","積み卸しの作業","積み卸しを指揮する者の仕事に、当たらないものは",["運送の料金を決める","器具と工具を点検する","関係のない労働者を立ち入らせない","昇降設備と保護帽の使用状況を監視する"],"不良品を取り除くことも仕事。"],
+["q016","積み卸しの作業","ロープ解きやシート外しの前に、確かめることは",["荷が落下する危険がないこと","荷の値段","届け先の人数","雨が降っていること"],"指揮する者が確かめてから、作業の開始を指示する。"],
+["q017","積み卸しの作業","荷台に荷を積むとき、してはならないことは",["片寄った積み方をする","ロープをかける","シートをかける","平らに積む"],"偏荷重が生じないように積む。"],
+["q018","積み卸しの作業","荷掛けに使う繊維ロープは、いつ点検するか",["その日の使用を開始する前","1年を超えない期間ごと","1か月を超えない期間ごと","使っている途中に切れたとき"],"異常があれば、直ちに取り替える。"],
+["q019","積み卸しの作業","貨物自動車の作業開始前に、点検するものは",["荷役装置と油圧装置の機能","車の色","荷主の会社の名前","運転者の住所"],"ブレーキ、車輪、灯火なども点検する。"],
+["q020","積み卸しの作業","昇降板に載せてよい重さの上限を、何で確かめるか",["リフターの許容荷重の表示","荷を包んでいる箱の色","運転者の長年の経験と勘","車のナンバープレート"],"荷、台車、人の重さを合わせて考える。"],
+["q021","積み卸しの作業","許容荷重600kgの昇降板に、体重65kgの人と50kgの台車が載る。荷は最大何kgまでか",["485kg","535kg","550kg","600kg"],"600−65−50＝485。"],
+["q022","積み卸しの作業","昇降板を動かす前に、確かめることは",["まわりに人や物がないこと","荷の届け先","昼休みの時間","道路の混み具合"],"手や足を挟まれないようにする。"],
+["q023","積み卸しの作業","昇降板で荷を上げ下げするとき、作業者の立つ位置は",["荷の下敷きにならない位置","荷の真下","昇降板と荷台の間","昇降板の端のぎりぎり"],"荷が倒れる方向にも立たない。"],
+["q024","積み卸しの作業","昇降板と荷台の間で、注意する危険は",["手や足を挟まれること","日に焼けること","荷が軽くなること","音が小さくなること"],"上がりきる直前に、特に注意する。"],
+["q025","積み卸しの作業","車を止めた場所が傾いているときに、起きやすいことは",["台車が転がり、落ちる","荷が軽くなる","昇降板が広くなる","電池が充電される"],"平らで固い場所に止める。"],
+["q026","積み卸しの作業","積み卸しの前に、車が動き出さないようにする方法は",["駐車ブレーキと輪止め","前照灯の点灯","窓を閉める","荷を先に全部下ろす"],"エンジンの扱いは、機種の説明に従う。"],
+["q027","積み卸しの作業","ロールボックスパレットを動かすとき、適切なのは",["前が見える高さに荷を積む","自分の顔より高く荷を積む","1人で2台を同時に引いて運ぶ","急ぐときは、走りながら押す"],"原則は、押して動かす。"],
+["q028","積み卸しの作業","ロールボックスパレットが倒れかけたときは",["無理に支えず、離れる","体で受け止める","足で支える","下に潜って押し上げる"],"重い荷を支えようとして、下敷きになる災害が多い。"],
+["q029","点検と終了","テールゲートリフターは、運転位置を離れるときに荷役装置を最低降下位置に置く決まりから",["除かれている","除かれていない","冬だけ除かれる","夜だけ除かれる"],"ほかの荷役装置には、この決まりがある。"],
+["q030","点検と終了","走行を始める前に、昇降板はどうするか",["格納して固定する","下げたままにする","水平に出したままにする","荷を載せたままにする"],"走行中に開くと、大きな事故になる。"],
+["q031","点検と終了","リフターから異音がしたときは",["使用を止めて点検する","荷を増やして確かめる","そのまま使い続ける","速く動かして確かめる"],"油漏れや、ワイヤの傷みも調べる。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【テールゲートリフター（特別教育）ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>
