@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第1級海上特殊無線技士 一問一答ドリル</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--accbg:#e1f2ef;--ok:#15803d;--okbg:#e3f4e8;--ng:#b42318;--ngbg:#fde8e6;--sel:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--accbg:#173431;--ok:#6fdc8c;--okbg:#17301f;--ng:#ff8a7d;--ngbg:#3a1d1a;--sel:#4a4217}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:15px;line-height:1.55;padding:max(8px,env(safe-area-inset-top)) 10px 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:16px;margin:2px 0 0;font-weight:700}
+.home{font-size:12px;font-weight:400;color:var(--acc);margin-right:8px}
+.stat{font-size:12px;color:var(--sub);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>第1級海上特殊無線技士 一問一答ドリル</h1>
+<div class="stat" id="stat">今日 0問中 0正解・累計 0問</div>
+
+<style>
+.row{display:flex;gap:6px;margin-bottom:6px}
+.row select{flex:1;min-width:0;font:inherit;font-size:13px;padding:6px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex:1.3;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;font:inherit;font-size:13px;padding:6px 2px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff;font-weight:700}
+</style>
+<div class="row">
+  <div class="seg" id="modes"></div>
+  <select id="range" aria-label="範囲"></select>
+</div>
+
+<style>
+.fb{border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:12.5px;background:var(--card);min-height:20px}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}
+.fb.ng{border-color:var(--ng);background:var(--ngbg)}
+.fb b.r{font-weight:700}
+.fb .ans{font-weight:700}
+.fb .ex{color:var(--sub)}
+</style>
+<div class="fb" id="fb"><span class="ex">答えて自信ボタンを押すと、ここに前の問題の解説が出ます。</span></div>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.unit{font-size:11px;color:var(--acc);font-weight:700;margin-bottom:2px}
+.note{font-size:11.5px;color:var(--ng);margin-bottom:2px}
+.q{font-size:15px;font-weight:500;margin:0 0 8px}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc);font-weight:700}
+.grid2{grid-template-columns:1fr 1fr}
+.conf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:9px}
+.conf button{font:inherit;font-size:13px;font-weight:700;padding:9px 2px;border:0;border-radius:10px;color:#fff;cursor:pointer}
+.conf button:disabled{opacity:.35;cursor:default}
+.c3{background:#0f766e}.c2{background:#a16207}.c1{background:#6b7280}
+.line{min-height:38px;border:1px dashed var(--line);border-radius:10px;padding:5px;display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;align-items:center}
+.chip{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip.in{background:var(--accbg);border-color:var(--acc);cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:5px}
+.ctl{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.ctl button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.hint{font-size:12px;color:var(--sub);margin-top:4px}
+.miss{font-size:13px;border-top:1px solid var(--line);padding:7px 0}
+.qimg{display:block;width:100%;background:#fff;border-radius:8px;margin-bottom:4px}
+.src{font-size:11px;color:var(--sub);margin:0 0 8px}
+.src a,.fb a{color:var(--acc)}
+.five{grid-template-columns:repeat(5,1fr)}
+.five.four{grid-template-columns:repeat(4,1fr)}
+.fig{margin:0 0 10px}
+.fig summary{cursor:pointer;padding:10px 0;font-weight:bold}
+.five .opt{text-align:center;padding:10px 2px}
+.word{font-size:17px;font-weight:700;margin:2px 0 10px}
+</style>
+<div class="card" id="card"></div>
+
+<style>
+.tools{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{font:inherit;font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tools button.warn{border-color:var(--ng);color:var(--ng)}
+#box{display:none;width:100%;margin-top:8px;font:inherit;font-size:12px;min-height:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:6px}
+#boxbtns{display:none;gap:6px;margin-top:6px}
+#boxbtns button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--accbg);color:var(--ink);cursor:pointer}
+.foot{margin-top:14px;font-size:11.5px;color:var(--sub)}
+.foot a{color:var(--acc)}
+</style>
+<div class="tools">
+  <button id="bSum">まとめを作る</button>
+  <button id="bCopy">まとめをコピー</button>
+  <button id="bBak">記録のバックアップ</button>
+  <button id="bRes">バックアップから戻す</button>
+  <button id="bClr" class="warn">記録を消す</button>
+</div>
+<textarea id="box" placeholder=""></textarea>
+<div id="boxbtns"><button id="bBoxCopy">コピー</button><button id="bBoxRestore">この内容で戻す</button></div>
+
+<div class="foot">問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。自作の130問のうち93問は、法令の条文、公表された試験問題、計算などで正解を確かめました。残りの37問は、公的な資料での確認がまだです。問題の多くは、第2級海上特殊無線技士の問題集と共通です。法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。</div>
+</div>
+
+<script>
+"use strict";
+var KEY="kaitoku1-drill-v1";
+var GAP=[2,4,9,20,45];
+var QR=[
+["q001","資格の範囲","第一級海上特殊無線技士だけができて、第二級ではできないものは",["国際通信のための通信操作","国内通信のための通信操作","レーダーの外部の転換装置の操作","25,010kHz以上の無線電話の操作"],"第二級の通信操作は、国内通信に限られる。"],
+["q002","資格の範囲","第一級海上特殊無線技士が、25,010kHz以上の無線電話で操作できる空中線電力の上限は（船舶に施設するもの）",["50W","5W","10W","75W"],"75Wは、1,606.5kHzから4,000kHzまでの、決められた船舶の無線電話など。"],
+["q003","資格の範囲","第一級海上特殊無線技士が、1,606.5kHzから4,000kHzまでの無線電話で操作できる空中線電力の上限は",["75W","10W","25W","250W"],"旅客船では、航行する区域などの条件がある。漁船などに施設するもの。"],
+["q004","資格の範囲","第一級海上特殊無線技士が操作できる設備に含まれるものは",["漁船に施設する船舶地球局の無線設備","航空局の無線設備","1kWの海岸局の送信機の調整","放送局の送信機"],"船舶地球局は、決められた船舶に施設するものに限る。"],
+["q005","資格の範囲","第一級海上特殊無線技士ができる技術操作は、どの範囲か",["電波の質に影響しない、外部の転換装置","送信機の内部の調整","周波数を決める回路の取替え","空中線電力を上げる改造"],"内部の調整は、上位の資格の範囲。"],
+["q006","法規","遭難通信の優先順位は",["すべての通信のうち、最も優先","緊急通信の次","安全通信の次","一般の通信と同じ"],"緊急通信、安全通信がこれに続く。"],
+["q007","法規","船舶が、重大で急迫の危険に陥ったときに行う通信は",["遭難通信","緊急通信","安全通信","港務通信"],"緊急通信は、危険に陥るおそれなどがあるときの通信。"],
+["q008","法規","無線電話による遭難信号は",["メーデー","パン・パン","セキュリテ","エスオーエスと3回"],"「メーデー」または「遭難」を3回送る。"],
+["q009","法規","無線電話による緊急信号は",["パン・パン","メーデー","セキュリテ","ロメオ"],"「パン・パン」または「緊急」を3回送る。"],
+["q010","法規","無線電話による安全信号は",["セキュリテ","パン・パン","メーデー","オーバー"],"「セキュリテ」または「警報」。航行の安全に重大な警告を行うとき使う。"],
+["q011","法規","国際VHFの遭難・緊急・安全と呼出しに使う、無線電話のチャネルは",["16","6","13","70"],"156.8MHz。チャネル70は、デジタル選択呼出（DSC）専用。"],
+["q012","法規","遭難通信を受信した海岸局や船舶局がすべきことは",["他の通信に優先して応答し、救助に最善の措置をとる","記録だけをする","翌日に連絡する","自局の通信が終わるのを待ち、その後で応答する"],"遭難通信を妨げる電波の発射は、直ちに中止する。"],
+["q013","法規","国際VHFのチャネル16で、できないことは",["長い雑談の通信","呼出しと応答","遭難通信","緊急の呼出し"],"呼出しの後は、他のチャネルに移って通信する。"],
+["q014","法規","船舶局の免許記録に記録された目的や通信事項の範囲を超えて、運用できる場合は",["遭難通信を行うとき","出港の前","船長が代わったとき","天気がよいとき"],"緊急通信、安全通信、非常通信も例外にあたる。"],
+["q015","法規","入港中の船舶局の運用について、原則は",["無線設備の運用が制限される","自由に運用できる","常に送信する","免許を返す"],"遭難通信や、海岸局との通信などは例外。"],
+["q016","法規","船舶局の呼出しで、応答がないときは",["しばらく間を置いてから、呼出しを繰り返す","応答があるまで休まず続ける","出力を免許の値より上げる","別の船の名を使う"],"繰り返しの回数と間隔が定められている。"],
+["q017","法規","無線局の時計は、毎日1回以上",["中央標準時（または協定世界時）に照合する","分解する","船舶局どうしで互いに合わせ、照合は年に1回とする","電池を替える"],"時刻の照合は、運用規則に定めがある。"],
+["q018","法規","無線従事者が免許証を失ったときは",["再交付を申請する","無線局を廃止する","そのままでよい","船長に届けるだけでよい"],"写真と、失った理由などを添える。"],
+["q019","法規","電波法に違反して運用した無線局を認めたとき、免許人は",["総務大臣に報告する","自分で罰金を取る","放置する","相手の電源を切る"],"遭難通信などを行ったときも報告の義務がある。"],
+["q020","法規","義務船舶局の無線設備について、船舶の責任者などが行うことは",["機能の試験など、有効な状態の維持","毎年の買替え","航海中の電源の切断","他船への貸出し"],"航行の前や、航行中に毎日など、機能を確かめるものがある。"],
+["q021","法規","電波法の目的は、電波の公平で能率的な利用を確保し、何を増進することか",["公共の福祉","通信会社の利益","放送の自由","無線機の輸出"],"第1条にある。"],
+["q022","法規","「無線設備」とは",["電波を送り、または受けるための電気的設備","無線局を運用する会社の全体","電波を使わない有線の設備","受信した内容を記録する帳簿"],"無線電信、無線電話などが当たる。"],
+["q023","法規","「無線局」に含まれないものは",["受信のみを目的とするもの","移動するもの","船舶に置くもの","空中線電力が小さいもの"],"無線局は、無線設備と、操作を行う者の総体をいう。"],
+["q024","法規","「電波の質」として電波法に定められているものの組合せは",["周波数の偏差と幅、高調波の強度等","空中線電力と、アンテナの高さ","変調の方式と、音声の大きさ","電源の電圧と、電流の大きさ"],"総務省令で定めるところに適合しなければならない。"],
+["q025","法規","電波の質が総務省令に適合しないと認められるとき、総務大臣が命じることができるのは",["臨時の電波の発射の停止","無線従事者の解雇","無線設備の国への譲渡","罰金の支払"],"質が適合したと申し出ると、試験的に電波を発射させて確かめる。"],
+["q026","法規","空中線電力の決まりで、免許記録の値の範囲内であるほかに、必要なことは",["通信を行うため必要最小のものであること","免許記録の値と常に等しいこと","相手局の空中線電力と等しいこと","昼と夜で同じ値にすること"],"遭難通信のときは、この限りでない。"],
+["q027","法規","運用するとき、免許記録に記録されたとおりでなければならないものに、含まれないものは",["無線従事者の服装","識別信号","電波の型式と周波数","無線設備の設置場所"],"遭難通信のときは、この限りでない。"],
+["q028","法規","無線局の免許の内容（免許の番号、周波数、空中線電力など）が記録されたものを何というか",["免許記録","無線業務日誌","無線設備台帳","技術基準適合証明"],"総務大臣が作る電子的な記録。免許人は、免許の有効期間中、閲覧できる。以前の紙の免許状に代わるもの。"],
+["q029","法規","無線局の免許が効力を失ったとき、免許記録は",["総務大臣が、失効したことを記録する","免許人が、10日以内に印刷して送る","警察署が、内容を消去する","そのまま、5年間は有効とされる"],"紙の免許状を返納する決まりは、今はない。"],
+["q030","法規","免許記録の内容を書面で証明したいとき、免許人ができることは",["総務大臣に、証明した書面の交付を請求する","自分で書き写し、印を押して証明とする","市町村長に、免許状の発行を申し込む","警察署長に、証明の印をもらう"],"免許記録の証明書の交付を請求できる。"],
+["q031","法規","無線設備の設置場所を変えるとき、免許人は",["あらかじめ総務大臣の許可を受ける","変えた後に届け出る","何もしなくてよい","市町村長の許可を受ける"],"無線設備の変更の工事も同じ（軽微なものを除く）。"],
+["q032","法規","設置場所の変更の許可を受けた無線設備を運用できるのは、原則としていつからか",["検査を受け、許可の内容に適合すると認められた後","許可の申請書を、総務大臣に提出した日","変更の工事が、終わった日の翌日","許可を受けた日から、1か月後"],"省令で定める場合は、検査がいらない。"],
+["q033","法規","無線局を廃止するとき、免許人は",["その旨を総務大臣に届け出る","総務大臣の許可を受ける","無線機を国に渡す","何もしなくてよい"],"廃止したとき、免許は効力を失う。"],
+["q034","法規","免許が効力を失ったとき、免許人だった者が遅滞なく行うことは",["空中線の撤去など、電波の発射を防ぐ措置","無線設備の総務大臣への引渡し","新しい無線局の開設の申請","無線従事者免許証の返納"],"総務省令で定める措置をとる。"],
+["q035","法規","免許人が電波法に違反したとき、無線局の運用の停止を命じられる期間は",["3か月以内","1か月以内","6か月以内","1年以内"],"期間を定めて、周波数や空中線電力などを制限されることもある。"],
+["q036","法規","無線従事者が電波法に違反したとき、業務に従事することを停止される期間は",["3か月以内","1か月以内","6か月以内","2年以内"],"免許を取り消されることもある。"],
+["q037","法規","無線従事者の免許が取り消されることがある場合に当たるものは",["不正な手段で免許を受けたとき","引っ越しをしたとき","5年間、業務に従事しなかったとき","無線局を廃止したとき"],"電波法や、これに基づく命令、処分に違反したときも当たる。"],
+["q038","法規","無線従事者の免許の取消しの処分を受けたとき、免許証を返納する期限は",["10日以内","7日以内","1か月以内","3か月以内"],"再交付の後に、失った免許証を見つけたときも10日以内。"],
+["q039","法規","無線従事者が免許証の再交付を受ける場合に当たらないものは",["住所を変えたとき","氏名を変えたとき","免許証を失ったとき","免許証を汚したとき"],"写真1枚などを添えて申請する。"],
+["q040","法規","主任無線従事者を選任したとき、免許人は",["遅滞なく、総務大臣に届け出る","1年以内に、総務大臣に届け出る","警察署長の許可を受ける","届け出なくてよい"],"解任したときも同じ。"],
+["q041","法規","主任無線従事者とは",["無線局の無線設備の操作の監督を行う者として選任された人","無線局の免許人の代わりに、税金を納める人","無線設備を製造し、検査に合格させる人","総務大臣に代わって、無線局を検査する人"],"資格のない人も、その監督の下で操作できる（一部の操作を除く）。"],
+["q042","法規","無線通信の原則に、含まれないものは",["通信は、できるだけ長く行う","必要のない無線通信は、行わない","使う用語は、できる限り簡潔にする","誤りを知ったら、直ちに訂正する"],"自局の識別信号を付けて、出所を明らかにする。"],
+["q043","法規","相手局を呼び出す前に行うことは",["受信機を最良の感度に調整し、聴守して混信を与えないか確かめる","空中線電力を最大にして、試しに電波を出す","相手局の電源が入っているか、電話で確かめる","自局の呼出符号を、10回続けて送信する"],"混信を与えるおそれがあるときは、その通信が終わった後に呼び出す。"],
+["q044","法規","自局の呼出しが、ほかの通信に混信を与えると通知を受けたときは",["直ちに、その呼出しを中止する","空中線電力を下げて続ける","呼出しが終わってから、中止する","相手に、周波数の変更を求める"],"試験や調整の電波の発射も同じ。"],
+["q045","法規","自局への呼出しかどうかが確実でない呼出しを受信したとき",["確実に判明するまで応答しない","直ちに応答する","「どうぞ」とだけ送信する","3分間、電波を出し続ける"],"呼出しが繰り返され、自局へのものと分かってから応答する。"],
+["q046","法規","試験電波の発射で、「ただいま試験中」などを送信した後、停止の請求がないか聴守する時間は",["1分間","10秒間","3分間","10分間"],"その後の「本日は晴天なり」の連続と自局の呼出名称の送信は、10秒間を超えない。"],
+["q047","法規","無線機器の試験で、「本日は晴天なり」の連続と自局の呼出名称の送信は、何秒を超えてはならないか",["10秒","5秒","30秒","60秒"],"必要があるときは、超えてよい場合もある（海上の一定の周波数などを除く）。"],
+["q048","法規","長い時間続けて通報を送信するとき、自局の呼出名称を送るのは、何分ごとが標準か",["30分","5分","15分","60分"],"アマチュア局では10分ごと。"],
+["q049","法規","無線電話で、送信の誤りに気づいたとき、前に付ける言葉は",["「訂正」","「了解」","「どうぞ」","「終り」"],"続いて、正しく送信した適当な語から送り直す。"],
+["q050","法規","無線電話で、通報を確実に受信したことを表す言葉は",["「了解」","「どうぞ」","「反復」","「訂正」"],"「OK」も使える。モールス符号では「R」。"],
+["q051","法規","なるべく擬似空中線回路を使わなければならないのは",["無線設備の試験や調整を行うとき","遭難通信を行うとき","相手局が遠いとき","夜間に通信を行うとき"],"外に電波を出さずに、送信機を調整できる。"],
+["q052","法規","「非常通信」が行えるのは、有線通信について、どのようなときか",["利用できないか、利用が著しく難しいとき","利用の料金が高いとき","利用する人が多いとき","利用の手続が面倒なとき"],"地震などの非常の事態で、人命の救助、災害の救援、交通通信の確保、秩序の維持のために行う。"],
+["q053","法規","免許人が、総務大臣に報告しなければならないときは",["非常通信を行ったとき","試験電波を発射したとき","無線従事者が休暇をとったとき","無線機の電池を換えたとき"],"遭難、緊急、安全通信を行ったときや、電波法に違反して運用した無線局を認めたときも報告する。"],
+["q054","法規","特定の相手方への無線通信を傍受した人が、してはならないことは",["存在や内容を漏らしたり、窃用したりすること","受信機の周波数を変えること","受信機の電源を切ること","音量を大きくすること"],"窃用とは、内容を自分や他人のために使うこと。"],
+["q055","法規","無線通信の業務に従事する者が、業務で知った無線通信の秘密を漏らしたときの罰則は",["2年以下の拘禁刑または100万円以下の罰金","1年以下の拘禁刑または50万円以下の罰金","6か月以下の拘禁刑または10万円以下の罰金","5年以下の拘禁刑または500万円以下の罰金"],"業務に従事する者でないときは、1年以下の拘禁刑または50万円以下の罰金。"],
+["q056","法規","非常の場合に、総務大臣が無線局に行わせた通信の実費を弁償するのは",["国","免許人","市町村","無線従事者"],"地震、台風、洪水などで、人命の救助などに必要な通信を行わせることができる。"],
+["q057","法規","「緊急通信」は、どのようなときに行う通信か",["船舶や航空機が、重大で急迫の危険に陥るおそれがあるときなど","船舶や航空機が、重大で急迫の危険に、すでに陥ったとき","船舶や航空機の航行の危険を、予防するとき","有線の通信が、災害で使えなくなったとき"],"すでに陥ったときは遭難通信、危険の予防は安全通信。"],
+["q058","法規","船舶局が海岸局と通信するとき、通信の順序や時刻、使う周波数は",["海岸局の指示に従う","船舶局が自由に決める","船舶の大きさで決まる","先に呼び出した局が決める"],"海岸局から指示を受けたときの決まり。"],
+["q059","法規","遭難信号を受信した無線局が、直ちに行うことは",["遭難通信を妨害するおそれのある電波の発射を中止する","自局の通信を、できるだけ早く終わらせるため続ける","別の周波数で、試験電波を発射する","海岸局の指示があるまで、何もしない"],"海岸局や船舶局は、ほかの一切の無線通信に優先して応答し、救助に最善の措置をとる。"],
+["q060","法規","無線電話で緊急信号を受信した船舶局は、少なくとも何分間、続けて受信しなければならないか",["3分間","1分間","5分間","10分間"],"自局に関係がないことを確認するまで受信する。"],
+["q061","法規","安全信号を受信した船舶局は、いつまで受信しなければならないか",["自局に関係がないことを確認するまで","信号が3回聞こえるまで","10分がたつまで","入港するまで"],"遭難通信と緊急通信を行う場合を除く。"],
+["q062","法規","海上移動業務の通信の、優先順位の正しい並びは",["遭難通信、緊急通信、安全通信、その他の通信","緊急通信、遭難通信、安全通信、その他の通信","安全通信、遭難通信、緊急通信、その他の通信","遭難通信、安全通信、緊急通信、その他の通信"],"非常の場合の無線通信は、緊急の度に応じ、緊急通信に次いで適宜に選ぶ。"],
+["q063","法規","無線電話による遭難呼出しで、「メーデー」または「遭難」を送る回数は",["3回","1回","2回","5回"],"続いて「こちらは」1回、遭難船舶局の呼出名称3回。"],
+["q064","法規","遭難通報に含めるものに、当たらないものは",["船舶の購入の価格","遭難した船舶の名称","遭難した船舶の位置","必要とする救助の種類"],"「メーデー」または「遭難」に続けて、名称、位置、遭難の種類と状況、必要とする救助の種類などを送る。"],
+["q065","法規","海上移動業務で、呼出しを2回反復しても応答がないとき、再開までに空ける時間は",["少なくとも3分間","少なくとも30秒間","少なくとも10分間","少なくとも1時間"],"反復は、1分間以上の間隔をおいて2回まで。"],
+["q066","法規","海上移動業務の無線電話の呼出しで、相手局の呼出名称を送る回数は",["2回以下","3回以下","5回以下","10回以下"],"自局の呼出名称も2回以下。海上以外では、3回以下。"],
+["q067","法規","デジタル選択呼出装置（DSC）で遭難通信を行うとき、使う超短波の周波数は",["156.525MHz","156.8MHz","156.65MHz","121.5MHz"],"チャネル70。無線電話には156.8MHz（チャネル16）を使う。"],
+["q068","法規","デジタル選択呼出装置による遭難警報は、何回連続して送信するか",["5回","1回","2回","10回"],"施行規則に定める構成のものを送る。"],
+["q069","法規","船舶局が聴守する周波数として、電波法に挙げられているものは",["156.65MHzと156.8MHz","121.5MHzと243MHz","144MHzと430MHz","27MHzと40MHz"],"156.65MHzはチャネル13、156.8MHzはチャネル16。"],
+["q070","法規","義務船舶局の無線設備の、補助電源用の蓄電池は、航行中、いつ十分に充電するか",["毎日","週に1回","月に1回","入港したとき"],"双方向無線電話の蓄電池は、航行中、常に十分に充電しておく。"],
+["q071","法規","船舶局が、閉局してはならないのは",["遭難通信などが終わる前","昼の12時より前","荷物を降ろす前","船長が交替する前"],"通信可能な範囲の海岸局などとの、通信や通報の送受が終わる前も同じ。"],
+["q072","法規","船舶が遭難していないのに、無線設備で遭難通信を発した者への罰則は",["3か月以上10年以下の拘禁刑","1年以下の拘禁刑","10万円以下の罰金","罰則はない"],"うその遭難通信は、重く罰せられる。"],
+["q073","英語と通話表","欧文の通話表で、「A」を表す語は",["ALFA","ABLE","APPLE","ADAM"],"アルファと読む。"],
+["q074","英語と通話表","欧文の通話表で、「B」を表す語は",["BRAVO","BAKER","BOSTON","BETA"],"ブラボーと読む。"],
+["q075","英語と通話表","欧文の通話表で、「J」を表す語は",["JULIETT","JOHN","JAPAN","JUMBO"],"ジュリエットと読む。"],
+["q076","英語と通話表","欧文の通話表で、「M」を表す語は",["MIKE","MOTHER","MARY","METRO"],"マイクと読む。"],
+["q077","英語と通話表","欧文の通話表で、「Q」を表す語は",["QUEBEC","QUEEN","QUICK","QUIET"],"ケベックと読む。"],
+["q078","英語と通話表","欧文の通話表で、「S」を表す語は",["SIERRA","SUGAR","SAMUEL","SMITH"],"シエラと読む。"],
+["q079","英語と通話表","欧文の通話表で、「X」を表す語は",["X-RAY","XYLOPHONE","EXTRA","XENON"],"エクスレイと読む。"],
+["q080","英語と通話表","欧文の通話表で、「Y」を表す語は",["YANKEE","YELLOW","YOUNG","YORK"],"ヤンキーと読む。"],
+["q081","英語と通話表","「KILO、LIMA、NOVEMBER」が表す文字は",["KLN","KRN","CLN","KLM"],"KILOはK、LIMAはL、NOVEMBERはN。"],
+["q082","英語と通話表","「WHISKEY、ZULU、FOXTROT」が表す文字は",["WZF","VZF","WSF","UZF"],"WHISKEYはW、ZULUはZ、FOXTROTはF。"],
+["q083","英語と通話表","\"What is your position?\" の意味は",["そちらの位置はどこか","そちらの目的地はどこか","そちらの速力はいくらか","そちらの積み荷は何か"],"position は、船の現在の位置。"],
+["q084","英語と通話表","\"What is your destination?\" の意味は",["そちらの目的地はどこか","そちらの位置はどこか","そちらの船の名前は何か","そちらの針路は何度か"],"destination は目的地。"],
+["q085","英語と通話表","\"My engine is out of order.\" の意味は",["エンジンが故障している","エンジンの注文をした","エンジンを止めてほしい","エンジンは順調である"],"out of order は、故障して動かないこと。"],
+["q086","英語と通話表","\"I require medical assistance.\" の意味は",["医療の援助が必要である","燃料の補給が必要である","水先人が必要である","消火の援助が必要である"],"medical assistance は、医療の援助。"],
+["q087","英語と通話表","\"We are sinking.\" の意味は",["本船は沈みつつある","本船は出港しつつある","本船は錨泊している","本船は火災を起こしている"],"遭難のときに使う表現。"],
+["q088","英語と通話表","\"I am on fire.\" と船が言ったときの状況は",["火災を起こしている","灯火をつけている","銃を撃っている","エンジンを温めている"],"on fire は、燃えていること。"],
+["q089","英語と通話表","\"Vessel aground\" の意味は",["船が座礁している","船が着岸している","船が修理中である","船が漂流している"],"aground は、浅い所に乗り上げた状態。"],
+["q090","英語と通話表","\"Say again.\" の意味は",["もう一度言ってください","話すのをやめてください","別の人に代わってください","大きな声で歌ってください"],"聞き取れなかったときに使う。"],
+["q091","英語と通話表","\"Stand by on channel 16.\" の意味は",["チャネル16で待機せよ","チャネル16を使うな","チャネル16を修理せよ","16番の岸壁に立て"],"stand by は、待機して聴守すること。"],
+["q092","英語と通話表","\"port side\" が指すのは",["左舷","右舷","船首","船尾"],"右舷は starboard side。"],
+["q093","英語と通話表","\"bow\" と \"stern\" の意味の組合せは",["船首と船尾","船尾と船首","右舷と左舷","左舷と右舷"],"bow は船の前、stern は船の後ろ。"],
+["q094","英語と通話表","\"Visibility is reduced by fog.\" の意味は",["霧で視界が悪くなっている","霧で速度が上がっている","霧が晴れて視界がよい","雨で波が高くなっている"],"visibility は視界。"],
+["q095","英語と通話表","無線電話で数字の「9」が、英語で NINER のように読まれる理由は",["ほかの音と聞き間違えないため","短い時間で早く言うため","通信の内容を秘密にするため","数字を2回送ったことにするため"],"5や no などの似た音と区別する。"],
+["q096","英語と通話表","\"mayday relay\" は、どのような送信か",["ほかの船の遭難を中継して知らせる","自分の船の遭難が終わったことを知らせる","試験電波を出すことを知らせる","天気予報を中継する"],"遭難した船の代わりに知らせる。"],
+["q097","無線工学","周波数156MHzの電波の波長は、およそ",["1.9m","0.5m","5m","19m"],"300÷156=約1.92。"],
+["q098","無線工学","国際VHFの電波の伝わり方は",["見通し距離内の直接波が主","電離層の反射が主","海中を伝わる","地球の裏側に届く"],"アンテナを高くすると、届く距離が伸びる。"],
+["q099","無線工学","VHFの無線電話の変調方式は",["FM","SSB","モールス電信","パルス変調"],"中短波や短波の無線電話では、SSBが使われる。"],
+["q100","無線工学","船舶用レーダーで、物標までの距離を求める方法は",["電波が往復する時間を測る","電波の色を見る","反射の音を聞く","気圧を測る"],"方位は、アンテナの向きで分かる。"],
+["q101","無線工学","レーダーの最小探知距離を短くするには",["パルス幅を狭くする","パルス幅を広くする","出力を上げる","アンテナを低くするだけ"],"送信している間は受信できないため、短いパルスがよい。"],
+["q102","無線工学","レーダー画面で、近くの海面からの反射を抑えるつまみは",["STC","FTC","AFC","PTT"],"FTCは、雨や雪からの反射を抑える。"],
+["q103","無線工学","自船の位置を知るために、複数の衛星の電波を使うものは",["GPS","SART","AIS","DSC"],"少なくとも4つの衛星からの信号で、位置と時刻を求める。"],
+["q104","無線工学","船の名前、位置、針路、速力などを自動で送受信する装置は",["AIS（船舶自動識別装置）","EPIRB","VHF無線電話","音響測深機"],"衝突の防止や、海上交通の管理に役立つ。"],
+["q105","無線工学","船が沈んだとき自動で浮き上がり、衛星に向けて遭難信号を送る装置は",["EPIRB","レーダー","AIS","ジャイロ"],"衛星非常用位置指示無線標識。"],
+["q106","無線工学","SARTの働きは",["捜索船のレーダーの電波に応え、画面に点の列を表示させる","天気を知らせる","遭難した船の位置を、音声で周りの船に知らせ続ける","自動で操船する"],"捜索救助用レーダートランスポンダ。"],
+["q107","無線工学","12Vの蓄電池に、6Ωの負荷をつないだときの電流は",["2A","0.5A","6A","72A"],"I=E÷R。"],
+["q108","無線工学","120Ahの蓄電池を、6Aで使える時間はおよそ",["20時間","12時間","6時間","72時間"],"10時間率などの条件で変わるが、目安は容量÷電流。"],
+["q109","無線工学","鉛蓄電池の充電中に注意することは",["発生する水素ガスに火気を近づけない","密閉した部屋で行う","電解液を抜く","端子を短絡する"],"換気をよくする。"],
+["q110","無線工学","スケルチを強くかけ過ぎると",["弱い信号が受信できない","送信ができなくなる","周波数がずれる","音量が最大になる"],"雑音がちょうど消える位置に合わせる。"],
+["q111","無線工学","15Ωの抵抗に3Aの電流が流れているとき、消費電力は",["135W","45W","5W","75W"],"I²R＝9×15。"],
+["q112","無線工学","12Vの電源に4Ωの抵抗をつないだとき、消費電力は",["36W","3W","48W","144W"],"V²÷R＝144÷4。"],
+["q113","無線工学","直流電源につないだ抵抗の値を2倍にすると、消費電力は",["1/2倍","2倍","1/4倍","4倍"],"P＝V²÷R。電圧が一定なら、抵抗に反比例する。"],
+["q114","無線工学","20Ωと30Ωの抵抗を並列につないだ合成抵抗は",["12Ω","50Ω","25Ω","10Ω"],"20×30÷50＝12。"],
+["q115","無線工学","周波数50MHzの電波の波長は",["6m","0.6m","15m","60m"],"300÷50＝6。"],
+["q116","無線工学","10時間率60Ahの蓄電池を、6Aで連続して使える時間は、およそ",["10時間","6時間","3時間","60時間"],"60÷6＝10。"],
+["q117","無線工学","1.5Vで容量が同じ乾電池を、3個並列につないだときの電圧と使える時間は",["1.5Vで、時間は約3倍","4.5Vで、時間は同じ","1.5Vで、時間は同じ","4.5Vで、時間は約3倍"],"並列では、電圧は変わらず、容量が増える。"],
+["q118","無線工学","実効値100Vの正弦波交流の最大値は、およそ",["141V","71V","100V","173V"],"最大値＝実効値×√2。"],
+["q119","無線工学","レーダーのパルスを出してから、反射波が戻るまで20μsかかった。目標までの距離は",["3km","6km","1.5km","30km"],"往復の距離は、3×10⁸×20×10⁻⁶＝6,000m。片道は3,000m。"],
+["q120","無線工学","半導体は、温度が上がると、一般に抵抗と電流はどうなるか",["抵抗が減り、電流が増える","抵抗が増え、電流が減る","抵抗も電流も増える","抵抗も電流も減る"],"金属は、温度が上がると抵抗が増える。"],
+["q121","無線工学","接合形トランジスタの3つの電極は、ベース、コレクタと、もう1つは",["エミッタ","ゲート","ドレイン","アノード"],"電界効果トランジスタ（FET）では、ゲート、ドレイン、ソース。"],
+["q122","無線工学","電流を測るとき、電流計のつなぎ方は",["回路に直列","回路に並列","電源の両端","接地線との間"],"電圧計は並列。直流では、極性にも注意する。"],
+["q123","無線工学","八木アンテナで、導波器の数を増やすと",["ビームの幅が狭くなり、利得が増える","ビームの幅が広くなり、利得が減る","ビームの幅も利得も変わらない","全方向性になる"],"指向性が鋭くなる。"],
+["q124","無線工学","パルスレーダーの最大探知距離を延ばす方法に、当たらないものは",["パルス幅を狭くする","送信電力を大きくする","受信機の感度をよくする","アンテナを高くする"],"パルス幅を広くし、繰返し周波数を低くすると延びる。"],
+["q125","無線工学","レーダーの方位分解能をよくする方法は",["アンテナの水平面のビーム幅を狭くする","アンテナの垂直面のビーム幅を狭くする","パルス幅を広くする","送信電力を小さくする"],"距離分解能は、パルス幅を狭くするとよくなる。"],
+["q126","無線工学","レーダーで、船の横揺れによる物標の見失いを防ぐために、広くするものは",["アンテナの垂直面内のビーム幅","アンテナの水平面内のビーム幅","送信するパルスの幅","受信機の画面の幅"],"横揺れしても、海面の方向に電波が当たるようにする。"],
+["q127","無線工学","レーダーで、雨や雪からの反射を見えにくくするつまみは",["FTC","STC","PTT","AFC"],"STCは、近くの海面からの反射を抑える。"],
+["q128","無線工学","SSB（J3E）の送受信機で、受信音がひずむとき、調整するつまみは",["クラリファイヤ","スケルチ","感度調整","音量調整"],"受信の周波数のずれを直し、最も明瞭になるようにする。"],
+["q129","無線工学","単信方式のFMの送受信機で、PTTスイッチを押している間、スピーカーは",["雑音も受信音も出ない","雑音だけが出る","受信音だけが出る","雑音も受信音も出る"],"送信中は、受信部が働かない。"],
+["q130","無線工学","FM（F3E）の通信方式の、AMと比べた特徴として、誤っているものは",["占有周波数帯幅が狭い","振幅性の雑音に強い","受信機出力の信号対雑音比がよい","受信機に振幅制限器がある"],"FMは、占有周波数帯幅が広い。"]
+];
+
+/* ===== 問題リストの組み立て ===== */
+var ALL=[];
+QR.forEach(function(r){ALL.push({id:r[0],t:r[1],kind:"choose",q:r[2],o:r[3],e:r[4],a:r[5]||0,img:r[6],src:r[7],fig:r[8]});});
+var UNITS=[];ALL.forEach(function(x){if(UNITS.indexOf(x.t)<0)UNITS.push(x.t);});
+/* 過去問は「過去問 科目 回」という単元名なので、科目ごとにまとめた範囲も選べるようにする */
+var GROUPS=[];ALL.forEach(function(x){if(x.img){var g=x.t.split(" ").slice(0,2).join(" ");if(GROUPS.indexOf(g)<0)GROUPS.push(g);}});
+function inRange(x,r){return r==="all"||x.t===r||(x.img&&x.t.indexOf(r+" ")===0);}
+var BYID={};ALL.forEach(function(x){BYID[x.id]=x;});
+
+/* ===== 記録 ===== */
+function fresh(){return {turn:0,rec:{},hist:[],range:"all",mode:"choose",dg:{},force:null,last:null};}
+var S=fresh();
+function load(){try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);if(o&&o.rec){S=Object.assign(fresh(),o);}}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10);}
+
+/* ===== 出題 ===== */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function seeded(arr,seed){var a=arr.slice(),h=seed||1;for(var i=a.length-1;i>0;i--){h=(Math.imul(h,1664525)+1013904223)>>>0;var j=h%(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){
+  return ALL.filter(function(x){return inRange(x,S.range);});
+}
+function pick(){
+  if(S.force&&S.force.ids.length){var id=S.force.ids[0];if(BYID[id]){return BYID[id];}S.force=null;}
+  var list=pool();
+  if(!list.length){return null;}
+  if(list.length>1){list=list.filter(function(x){return x.id!==S.last;});}
+  var T=S.turn;
+  var wrong=list.filter(function(x){var r=S.rec[x.id];return r&&r.box===0&&r.n>0&&r.due<=T;});
+  if(wrong.length){return wrong[0];}
+  var unseen=list.filter(function(x){return !S.rec[x.id]||!S.rec[x.id].n;});
+  if(unseen.length){return unseen[0];}
+  var due=list.filter(function(x){return S.rec[x.id].due<=T;}).sort(function(a,b){return S.rec[a.id].box-S.rec[b.id].box;});
+  if(due.length){return due[0];}
+  return list.sort(function(a,b){return S.rec[a.id].due-S.rec[b.id].due;})[0];
+}
+
+/* ===== 画面 ===== */
+var cur=null, sel=null, noteTxt="";
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function renderHead(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  $("stat").textContent="今日 "+n+"問中 "+ok+"正解・累計 "+S.turn+"問";
+}
+function renderSwitch(){
+  var M=[["choose","練習"],["test","模試"]];
+  $("modes").innerHTML=M.map(function(m){return '<button data-m="'+m[0]+'" class="'+(S.mode===m[0]?"on":"")+'">'+m[1]+'</button>';}).join("");
+  var opts='<option value="all">すべての範囲</option>'+GROUPS.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'（全回）</option>';}).join("")+UNITS.map(function(u){
+    var has=ALL.some(function(x){return x.t===u;});
+    return has?'<option value="'+esc(u)+'"'+(S.range===u?" selected":"")+'>'+esc(u)+'</option>':"";}).join("");
+  $("range").innerHTML=opts;
+  if(!ALL.some(function(x){return inRange(x,S.range);})){S.range="all";}
+  $("range").value=S.range;
+}
+/* 模試: 選んでいる範囲から最大20問を続けて解き、最後に得点を出す。過去問の1回分を選んでいるときは、全問を番号順に出す */
+var exam=null;
+function startExam(){var p=pool(),one=p.length&&p[0].img&&p[0].t===S.range,ids=p.map(function(x){return x.id;});exam={ids:one?ids:shuffle(ids).slice(0,20),i:0,ok:0,miss:[]};}
+function showResult(){
+  var n=exam.ids.length,h='<div class="unit">模試の結果</div><div class="word">'+n+'問中 '+exam.ok+'問正解（'+Math.round(exam.ok*100/n)+'%）</div>';
+  h+=exam.miss.length?'<p class="q">間違えた問題</p>'+exam.miss.map(function(id){var x=BYID[id];return '<div class="miss">'+esc(x.q)+seeImg(x)+'<br><b>'+esc(x.o[x.a])+'</b><br><span class="hint">'+esc(x.e)+'</span></div>';}).join(""):'<p class="q">全問正解です。</p>';
+  $("card").innerHTML=h+'<div class="ctl"><button data-a="again">もう一度</button></div>';
+  cur=null;window.scrollTo(0,0);
+}
+function nextQ(){
+  if(S.mode==="test"){if(!exam)startExam();if(exam.i>=exam.ids.length){showResult();return;}cur=BYID[exam.ids[exam.i]];cur.order=null;}
+  else{cur=pick();}
+  sel=null;
+  if(cur){cur.order=null;}
+  renderCard();
+  window.scrollTo(0,0);
+}
+/* 配線図の開閉は、選択肢を選んで描き直しても保つ */
+var figOpen=false;
+document.addEventListener("toggle",function(e){if(e.target.classList&&e.target.classList.contains("fig"))figOpen=e.target.open;},true);
+function seeImg(x){return x.img?' <a href="'+x.img+'" target="_blank" rel="noopener">問題を見る</a>':"";}
+function confHTML(canAnswer){
+  return '<div class="conf"><button class="c3" data-c="3"'+(canAnswer?"":" disabled")+'>自信あり</button><button class="c2" data-c="2"'+(canAnswer?"":" disabled")+'>たぶん</button><button class="c1" data-c="1">全然わからない</button></div>';
+}
+function renderCard(){
+  var el=$("card");
+  if(!cur){el.innerHTML='<div class="q">この範囲には、この形式の問題がありません。</div>';return;}
+  var h='<div class="unit">'+(S.mode==="test"?'模試 '+(exam.i+1)+'/'+exam.ids.length+'　':'')+esc(cur.t)+'</div>';
+  if(noteTxt){h+='<div class="note">'+esc(noteTxt)+'</div>';}
+  if(cur.kind==="choose"){
+    h+='<p class="q">'+esc(cur.q)+'</p>';
+    if(cur.img){h+='<a href="'+cur.img+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.img+'" alt="'+esc(cur.q)+'の問題文と図"></a><p class="src">出典:'+esc(cur.src)+'（問ごとに切り出し）</p>';
+      if(cur.fig){h+='<details class="fig"'+(figOpen?" open":"")+'><summary>配線図を見る（押すと大きく開けます）</summary><a href="'+cur.fig+'" target="_blank" rel="noopener"><img class="qimg" src="'+cur.fig+'" alt="配線図" loading="lazy"></a></details>';}}
+    h+='<div class="opts'+(cur.img?" five"+(cur.o.length===4?" four":""):"")+'">';
+    if(!cur.order){cur.order=cur.img?cur.o.map(function(_,i){return i;}):shuffle(cur.o.map(function(_,i){return i;}));}
+    cur.order.forEach(function(i){h+='<button class="opt'+(sel===i?" sel":"")+'" data-i="'+i+'">'+esc(cur.o[i])+'</button>';});
+    h+='</div>'+confHTML(sel!==null);
+  }
+  el.innerHTML=h;
+}
+function grade(c){
+  var ok=false,ans="",pickedTxt="";
+  if(cur.kind==="choose"){
+    ok=(sel===cur.a);ans=cur.o[cur.a];pickedTxt=sel===null?"(未選択)":cur.o[sel];
+  }
+  var r=S.rec[cur.id]||{box:0,due:0,n:0,ok:0};
+  var box=r.box;
+  if(!ok){box=0;}
+  else if(c===3){box=Math.min(4,box+2);}
+  else if(c===2){box=Math.min(4,box+1);}
+  S.turn++;
+  r.n++;if(ok)r.ok++;
+  r.box=box;
+  r.due=S.turn+((ok&&c!==1)?GAP[box]:2);
+  S.rec[cur.id]=r;
+  S.hist.push({d:today(),id:cur.id,ok:ok,c:c});
+  if(S.hist.length>3000){S.hist=S.hist.slice(-3000);}
+  var ex=cur.e;
+  var cl={3:"自信あり",2:"たぶん",1:"全然わからない"}[c];
+  $("fb").className="fb "+(ok?"ok":"ng");
+  $("fb").innerHTML='<b class="r">'+(ok?"正解":"不正解")+'</b>(自信:'+cl+')'+(ok?"":'　選んだ:'+esc(pickedTxt))+'<br><span class="ans">答え:'+esc(ans)+'</span>'+(cur.img?"　"+esc(cur.q)+seeImg(cur):"")+'<br><span class="ex">'+esc(ex)+'</span>';
+  noteTxt="";
+  if(S.mode==="test"&&exam){exam.i++;if(ok)exam.ok++;else exam.miss.push(cur.id);}
+  S.last=cur.id;
+  save();renderHead();
+  nextQ();
+}
+
+/* ===== まとめ・バックアップ ===== */
+function summary(){
+  var d=today(),n=0,ok=0;
+  S.hist.forEach(function(h){if(h.d===d){n++;if(h.ok)ok++;}});
+  var rec=S.hist.slice(-60),cnt={};
+  rec.forEach(function(h){if(!h.ok||h.c===1){var x=BYID[h.id];if(x){cnt[x.t]=(cnt[x.t]||0)+1;}}});
+  var weak=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];}).slice(0,3);
+  var miss=[],seen={};
+  for(var i=S.hist.length-1;i>=0&&miss.length<3;i--){var h=S.hist[i];if(!h.ok&&!seen[h.id]&&BYID[h.id]){seen[h.id]=1;var x=BYID[h.id];miss.push(x.q);}}
+  return "【第1級海上特殊無線技士ドリルのまとめ】\n今日:"+n+"問中"+ok+"正解/累計:"+S.turn+"問\n苦手な単元(最近60問):"+(weak.length?weak.map(function(u){return u+"("+cnt[u]+")";}).join("、"):"まだなし")+"\n最近間違えた問題:\n"+(miss.length?miss.map(function(m){return "・"+m;}).join("\n"):"・まだなし");
+}
+var boxMode="";
+function showBox(txt,mode,ph){var b=$("box");b.style.display="block";b.value=txt;b.placeholder=ph||"";$("boxbtns").style.display="flex";boxMode=mode;
+  $("bBoxRestore").style.display=(mode==="restore")?"inline-block":"none";
+  $("bBoxCopy").style.display=(mode==="restore")?"none":"inline-block";}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(function(){flash("コピーしました");},function(){selectBox();});}catch(e){selectBox();}
+}
+function selectBox(){var b=$("box");b.style.display="block";b.focus();b.select();flash("枠の文字を選択しました。コピーしてください");}
+function flash(m){var f=$("fb");f.className="fb";f.innerHTML='<span class="ex">'+esc(m)+'</span>';}
+
+/* ===== 操作 ===== */
+$("modes").addEventListener("click",function(e){var m=e.target.getAttribute("data-m");if(!m)return;S.mode=m;exam=null;S.force=null;noteTxt="";renderSwitch();save();nextQ();});
+$("range").addEventListener("change",function(e){S.range=e.target.value;exam=null;S.force=null;noteTxt="";save();nextQ();});
+$("card").addEventListener("click",function(e){
+  var t=e.target;
+  var c=t.getAttribute("data-c");
+  if(c){grade(parseInt(c,10));return;}
+  if(t.getAttribute("data-a")==="again"){exam=null;nextQ();return;}
+  if(!cur)return;
+  {
+    var i=t.getAttribute("data-i");
+    if(i!==null){sel=parseInt(i,10);renderCard();}
+  }
+});
+$("bSum").addEventListener("click",function(){showBox(summary(),"sum");});
+$("bCopy").addEventListener("click",function(){var t=summary();showBox(t,"sum");copyText(t);});
+$("bBak").addEventListener("click",function(){var t=JSON.stringify(S);showBox(t,"bak");copyText(t);});
+$("bRes").addEventListener("click",function(){showBox("","restore","バックアップの文字をここに貼り付けて「この内容で戻す」を押す");});
+$("bBoxCopy").addEventListener("click",function(){copyText($("box").value);});
+$("bBoxRestore").addEventListener("click",function(){
+  try{var o=JSON.parse($("box").value);if(!o||!o.rec){throw 0;}S=Object.assign(fresh(),o);save();renderHead();renderSwitch();nextQ();flash("記録を戻しました");}
+  catch(e){flash("読み込めませんでした。バックアップの文字を全部貼ったか確認してください");}
+});
+var clrArm=false;
+$("bClr").addEventListener("click",function(){
+  if(!clrArm){clrArm=true;$("bClr").textContent="もう一度押すと消えます";setTimeout(function(){clrArm=false;$("bClr").textContent="記録を消す";},4000);return;}
+  clrArm=false;$("bClr").textContent="記録を消す";S=fresh();save();renderHead();renderSwitch();nextQ();flash("記録を消しました");
+});
+
+load();renderHead();renderSwitch();
+nextQ();
+</script>
+</body>
+</html>

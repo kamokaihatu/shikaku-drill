@@ -33,3 +33,4 @@ dskentei|q005|gotou|微分は2xで、x=3なら6で正しい
 toukei3|q027|gotou|期待値は10×0.3=3で正しい。2.1は分散
 unkoka|q002|gotou|60÷30=2に1を足して3人で正しい
 sagyokankyo1|q082|hint|作業環境評価基準のとおり、定量下限の値とみなす
+boilertori|q019|hint|高くなるか低くなるかを問う問題

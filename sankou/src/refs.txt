@@ -35,12 +35,15 @@ rikutoku2
 rikutoku3
 rikumu1
 kaitoku2
+kaitoku3
+radar
 koutoku
+kaitoku1
 ama1
 ama2
 ama3
 ama4
-第2級陸上無線技術士;第1級総合無線通信士;第2級総合無線通信士;第3級総合無線通信士;第1級海上無線通信士;第2級海上無線通信士;第3級海上無線通信士;第4級海上無線通信士;航空無線通信士;第1級海上特殊無線技士;第3級海上特殊無線技士;レーダー級海上特殊無線技士;国内電信級陸上特殊無線技士
+第2級陸上無線技術士;第1級総合無線通信士;第2級総合無線通信士;第3級総合無線通信士;第1級海上無線通信士;第2級海上無線通信士;第3級海上無線通信士;第4級海上無線通信士;航空無線通信士;国内電信級陸上特殊無線技士
 @日本プラントメンテナンス協会|公式 https://www.kikaihozenshi.jp/|過去問 https://www.kikaihozenshi.jp/questions/|教材 https://www.kikaihozenshi.jp/book/
 hozen
 機械保全技能士（機械系）;機械保全技能士（設備診断）
@@ -48,8 +51,8 @@ hozen
 kadenadv
 家電製品エンジニア;スマートマスター
 @電気工事技術講習センター|公式 https://www.eei.or.jp/
-特種電気工事資格者（認定講習）|案内 https://www.eei.or.jp/specific/
-認定電気工事従事者（認定講習）|案内 https://www.eei.or.jp/faq/
+tokushu|案内 https://www.eei.or.jp/specific/
+ninteidenki|案内 https://www.eei.or.jp/faq/
 @日本内燃力発電設備協会|公式 https://nega.or.jp/business/01.html|案内 https://nega.or.jp/juken/pdf/tebiki_shinki_R8.pdf
 自家用発電設備専門技術者;可搬形発電設備専門技術者
 @日本計装工業会|公式 https://www.keiso.or.jp/|教材 https://www.keiso.or.jp/syoseki_subete/
@@ -67,11 +70,11 @@ kikenhei|過去問 https://www.shoubo-shiken.or.jp/kikenbutsu/exercise.html
 >設備・エネルギー・環境
 @日本消防設備安全センター|公式 https://www.fesc.or.jp/
 tenken|案内 https://www.fesc.or.jp/jukou/other/pdf/setsubi.pdf
-防火対象物点検資格者|案内 https://www.fesc.or.jp/jukou/boka/kousyu/tebiki1.html
+boukatenken|案内 https://www.fesc.or.jp/jukou/boka/kousyu/tebiki1.html
 防災管理点検資格者|案内 https://www.fesc.or.jp/jukou/bokakanri/kousyu/tebiki1.html
 @日本防火・防災協会|公式 https://www.n-bouka.or.jp/about/|案内 https://www.bouka-bousai.jp/hp/lec_info/guide_faq.html
 bouka
-防災管理者
+bousaikanri
 @日本防災士機構|公式 https://bousaisi.jp/license/
 bousaishi
 @安全衛生技術試験協会|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/lckohyo/
@@ -84,11 +87,12 @@ eisei2
 crane
 idocrane
 sensui
+kouatsushitsu
 xsen
 gasyo
 gamma
 >安全衛生
-特別ボイラー溶接士;普通ボイラー溶接士;高圧室内作業主任者;林業架線作業主任者;揚貨装置運転士;発破技士
+特別ボイラー溶接士;普通ボイラー溶接士;林業架線作業主任者;揚貨装置運転士;発破技士
 @安全衛生技術試験協会（コンサルタント）|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/cskohyo
 roudouanzen
 eiseicon
@@ -263,8 +267,12 @@ mokkou
 kansou
 namari
 gasyousetsu
+boilertori
+atsuryoku
+kaitaiki
+kisokouji
 >安全衛生
-コンクリート破砕器作業主任者;ずい道等の掘削等作業主任者;ずい道等の覆工作業主任者;採石のための掘削作業主任者;船内荷役作業主任者;鋼橋架設等作業主任者;コンクリート橋架設等作業主任者;化学設備関係第1種圧力容器取扱作業主任者;普通第1種圧力容器取扱作業主任者;金属アーク溶接等作業主任者;車両系建設機械（基礎工事用）運転技能講習;車両系建設機械（解体用）運転技能講習;ボイラー取扱技能講習
+コンクリート破砕器作業主任者;ずい道等の掘削等作業主任者;ずい道等の覆工作業主任者;採石のための掘削作業主任者;船内荷役作業主任者;鋼橋架設等作業主任者;コンクリート橋架設等作業主任者;化学設備関係第1種圧力容器取扱作業主任者;金属アーク溶接等作業主任者
 @東京都の例（試験は都道府県ごと）|過去問 https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken
 dokugeki
 @不動産適正取引推進機構|公式 https://www.retio.or.jp/|過去問 https://www.retio.or.jp/exam/past_ques_ans/other/

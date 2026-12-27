@@ -3,6 +3,8 @@
 # 式: - だれでも / a18 年齢 / x:denki3 実務年数 / e:hs 学歴（jhs hs sen col univ の順で以上） / d:denki,kikai 学科（R は理系すべて）
 #     o:denko1,denko2 どれかを持っている / S 学校や養成施設が必要 / C 講習などでこれから満たせる / ? 答えだけでは分からない。o4 は ; で区切った組のそれぞれから1つずつ（組の中は ~ 区切り）。 + は「かつ」、 / は「または」
 denko2|denki,biru|2|100|3|試|-|
+ninteidenki|denki,biru|1|8|2|講|o:denko1,denko2,denken2,denken3/?|第2種電気工事士などが講習を受けて取ります。第1種電気工事士の試験に合格した人は、講習なしで申請できます。
+tokushu|denki,biru|2|15|1|講|o:denko1,denko2/?|ネオン工事と非常用予備発電装置工事の2種類があり、別々に認定を受けます。電気工事士の免状を受けた後、その工事の実務が5年以上あり、講習を修了することなどが条件です。
 denko1|denki,biru|3|150|3|試|-|試験はだれでも受けられます。免状をもらうには、合格のほかに電気工事の実務が3年以上必要です。
 denken3|denki,biru|4|700|3|試|-|4科目あり、科目ごとの合格を持ち越せます。
 denken2|denki|5|1000|1|試|-|一次と二次があります。
@@ -17,8 +19,11 @@ dentsusen|musen|4|400|1|試|-|
 rikutoku3|musen|1|15|1|試|-|
 rikutoku2|musen|1|20|1|試|-|
 rikutoku1|musen|3|80|2|試|-|
+kaitoku1|musen,norimono|2|50|1|試|-|英語と、電気通信術（通話表を使う電話の送受話）の試験もあります。
 rikumu1|musen|5|700|1|試|-|
 kaitoku2|musen,norimono|1|20|1|試|-|
+kaitoku3|musen,norimono|1|10|1|試|-|
+radar|musen,norimono|1|10|0|試|-|
 koutoku|musen,norimono|1|25|1|試|-|
 ama4|musen,shumi|1|15|2|試|-|
 ama3|musen,shumi|1|20|1|試|-|
@@ -38,6 +43,8 @@ kiken5|gas|1|25|0|試|-|
 kiken6|gas|1|25|0|試|-|
 kikenko|gas|3|150|2|試|d:kagaku+e:col/o4:kiken1~kiken6;kiken2~kiken4;kiken3;kiken5/o:kiken1,kiken2,kiken3,kiken4,kiken5,kiken6+x:kiken2/?|化学系の学科の卒業、乙種の免状と実務2年以上、または決まった組み合わせの乙種4種類（第1類か第6類、第2類か第4類、第3類、第5類）が必要です。
 boiler2|gas,biru|2|60|3|試|-|試験はだれでも受けられます。免許には、実技講習か実務の経験と、18歳以上であることが必要です。
+boilertori|gas,biru|1|14|1|講|-|技能講習です。小規模なボイラーだけを取り扱えます。年齢の条件は、講習を行う機関の案内で確かめてください。
+atsuryoku|gas,anzen|2|14|1|講|-|技能講習です。年齢の条件は、講習を行う機関の案内で確かめてください。
 boiler1|gas,biru|3|120|1|試|o:boiler2,boilertoku/o:enekannetsu+?/?|2級ボイラー技士の免許がある人などが受けられます。
 boilertoku|gas|4|250|0|試|o:boiler1/o:enekannetsu+?/?|1級ボイラー技士の免許がある人などが受けられます。
 boilerseibi|gas|2|50|0|試|-|試験はだれでも受けられます。免許には、整備の実務などの経験が必要です。
@@ -70,6 +77,8 @@ freon|gas,biru|2|20|1|講|x:reito3/o:reito1,reito2,reito3+x:reito1/?|講習を�
 eco|kankyo,keiei|2|50|2|試|-|
 tenken|shobo,biru|2|30|1|講|o:denko1,denko2,denken2,denken3,kankoji1,kankoji2,kenchikushi1,kenchikushi2,shobo*/x:shobo5/e:col+d:denki,kikai,doboku,kenchiku,kagaku+x:shobo1/e:hs+d:denki,kikai,doboku,kenchiku,kagaku+x:shobo2/?|講習を受けて取ります。電気工事士、消防設備士、建築士などの資格か、消防設備の工事や整備の実務が必要です。
 bouka|shobo,biru|1|12|2|講|-|2日ほどの講習で取れます。
+bousaikanri|shobo,biru|1|8|1|講|-|大きな建物で、防火管理者とあわせて選ばれることの多い資格です。防火管理者の資格も必要なため、2つをあわせた講習もあります。
+boukatenken|shobo,biru|2|30|1|講|?|講習を受けて取ります。消防設備士や防火管理者などの実務の経験が条件です。くわしい条件は、講習の案内で確かめてください。
 bousaishi|shobo|1|30|2|試|-|試験の前に、防災士の研修を受ける必要があります。救急救命講習も必要です。
 shobo#otsu6|shobo,biru|2|60|3|試|-|消火器の整備や点検ができます。|消防設備士 乙種第6類
 shobo#otsu4|shobo,denki|2|80|2|試|-|自動火災報知設備などの整備や点検ができます。|消防設備士 乙種第4類
@@ -113,6 +122,7 @@ eisei1|anzen,roumu|3|100|3|試|e:col+x:eisei1/e:sen+x:eisei1+?/e:hs+x:eisei3/x:e
 crane|juki|3|100|1|試|-|実技試験か、教習所での実技教習があります。免許は18歳からです。
 idocrane|juki|3|100|2|試|-|実技試験か、教習所での実技教習があります。免許は18歳からです。
 sensui|juki,shumi|2|40|1|試|-|筆記だけの試験です。免許は18歳からです。
+kouatsushitsu|anzen,doboku|3|60|0|試|-|試験は筆記だけです。免許をもらうには、合格のほかに高圧室内業務の経験が2年以上必要です。
 xsen|kankyo,anzen,iryo|3|100|1|試|-|免許は18歳からです。
 gamma|kankyo,anzen|3|100|0|試|-|免許は18歳からです。
 gasyo|anzen,gas|2|30|1|試|-|試験はだれでも受けられます。免許には、技能講習の修了と実務の経験などが必要です。
@@ -123,6 +133,8 @@ yukajo|juki|1|18|1|講|a18|3日ほどの技能講習です。18歳未満はこ�
 kousyo|juki,denki|1|15|2|講|a18|2〜3日ほどの技能講習です。18歳未満はこの業務に就けません。
 fork|juki,norimono|1|30|3|講|a18|技能講習です。日数は運転免許などで変わり、4日ほどの人が多いです。18歳未満はこの業務に就けません。
 sharyokei|juki,doboku|1|30|2|講|a18|技能講習です。日数は持っている資格や経験で変わります。18歳未満はこの業務に就けません。
+kaitaiki|juki,doboku|1|10|2|講|-|技能講習です。学科のほかに実技もあります。日数は持っている資格や経験で変わります。年齢の条件は、講習を行う機関の案内で確かめてください。
+kisokouji|juki,doboku|1|30|1|講|-|技能講習です。学科のほかに実技もあります。日数は持っている資格や経験で変わります。年齢の条件は、講習を行う機関の案内で確かめてください。
 gasyousetsu|anzen,gas|1|13|3|講|-|技能講習です。学科のほかに実技もあります。年齢の条件は、講習を行う機関の案内で確かめてください。
 fuseichi|juki,doboku|1|35|1|講|-|技能講習です。学科のほかに実技もあります。日数は持っている資格や経験で変わります。年齢の条件は、講習を行う機関の案内で確かめてください。
 shovelloader|juki|1|35|0|講|-|技能講習です。学科のほかに実技もあります。日数は持っている資格や経験で変わります。年齢の条件は、講習を行う機関の案内で確かめてください。
