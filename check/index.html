@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>問題集のチェック</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--on:#fff;--ng:#b42318;--wa:#8a5300;--ok:#15703a}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--on:#10201d;--ng:#ff8a7d;--wa:#f0b95a;--ok:#6fdc8c}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:640px;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.6;padding:24px 16px 40px;overflow-wrap:anywhere}
+a{color:var(--acc)}
+h1{font-size:22px;margin:8px 0}
+h2{font-size:18px;margin:32px 0 8px}
+.back{display:inline-flex;align-items:center;min-height:44px}
+.note{font-size:14px;color:var(--sub);margin:8px 0}
+#sum{font-size:18px;font-weight:700;margin:16px 0 4px}
+progress{width:100%;height:8px;accent-color:var(--acc)}
+button,select{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px}
+#again{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:700}
+#again:disabled{opacity:.5}
+.bar{position:sticky;top:0;z-index:1;background:var(--bg);padding:8px 0;display:flex;gap:8px}
+.bar select{flex:1;min-width:0}
+#list{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:4px}
+#list:empty{display:none}
+details+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:12px 16px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary b{display:block}
+summary span{font-size:14px;color:var(--sub);display:block;font-variant-numeric:tabular-nums}
+summary .ng,.k.ng{color:var(--ng);font-weight:700}
+summary .wa,.k.wa{color:var(--wa);font-weight:700}
+summary .ok{color:var(--ok)}
+.in{padding:0 16px 16px;font-size:15px}
+.in ul{margin:8px 0;padding:0;list-style:none}
+.in li{padding:8px 0;border-top:1px solid var(--line)}
+.in li small{display:block;color:var(--sub);font-size:13px}
+.k{font-size:13px}
+.in details{border:0}
+.in details summary{padding:10px 0;color:var(--acc)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+iframe{display:none}
+</style>
+</head>
+<body>
+<a class="back" href="../">一覧へ</a>
+<h1>問題集のチェック</h1>
+<p class="note">公開中の問題集を、開いたときにその場で調べます。学習記録には触れません。</p>
+<p id="sum" role="status">読み込んでいます</p>
+<progress id="pg" max="1" value="0" aria-label="チェックの進み具合"></progress>
+<p class="note" id="sub"></p>
+<div class="bar">
+<label class="vh" for="flt">表示する問題集</label>
+<select id="flt"><option value="all">すべての問題集</option><option value="ng">要修正があるもの</option><option value="wa">見直し候補があるもの</option><option value="mi">照合がまだ残るもの</option></select>
+<button id="again" disabled>もう一度</button>
+</div>
+<p class="note" id="none" hidden>当てはまる問題集はありません。</p>
+<div id="list"></div>
+<h2>調べていること</h2>
+<div class="in" style="padding:0"><ul id="rules"></ul></div>
+<p class="note">「要修正」は必ず直すもの、「見直し候補」は機械だけでは決められないものです。書いてある知識が正しいかどうかは、このチェックでは分かりません。それは法令や公式の資料と1問ずつ照合していて、「照合」の数がその進み具合です。</p>
+<script src="rules.js"></script>
+<script>
+"use strict";
+const K=window.Kensa,$=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e},nf=n=>n.toLocaleString('ja-JP');
+const get=async(f,opt)=>{const r=await fetch('../'+f,{cache:'no-cache'});if(!r.ok){if(opt&&r.status===404)return null;throw new Error(f+' を読めない（'+r.status+'）')}return r.text()};
+// 単独で作った問題集は、学習記録に触れない隔離した枠の中で動かして、問題だけを受け取る
+function page(html){return new Promise((ok,ng)=>{
+  const f=document.createElement('iframe');f.setAttribute('sandbox','allow-scripts');
+  const end=(g,v)=>{clearTimeout(tm);removeEventListener('message',on);f.remove();g(v)},tm=setTimeout(()=>end(ng,new Error('時間切れ')),30000);
+  const on=e=>{if(e.source!==f.contentWindow||!e.data||!e.data.kensa)return;e.data.D&&e.data.D.ALL?end(ok,e.data.D):end(ng,new Error('問題の配列が見つからない'))};addEventListener('message',on);
+  const head='<script>(()=>{const s={getItem:()=>null,setItem(){},removeItem(){}};Object.defineProperty(window,"localStorage",{value:s})})()<\/script>';
+  const tail='<script>{const D={};for(const n of '+JSON.stringify(K.NAMES)+'){try{D[n]=(0,eval)("typeof "+n+"===\'undefined\'?undefined:"+n)}catch(e){}}if(window.__ALL)D.ALL=window.__ALL;parent.postMessage({kensa:1,D:JSON.parse(JSON.stringify(D))},"*")}<\/script>';
+  let h=K.inject(html).replace(/<link[^>]*>/g,'').replace(/<head>/i,m=>m+head);const i=h.lastIndexOf('</body>');h=i<0?h+tail:h.slice(0,i)+tail+h.slice(i);
+  f.srcdoc=h;document.body.append(f)})}
+let R=[];
+async function run(){
+  $('#again').disabled=true;$('#pg').hidden=false;$('#pg').value=0;$('#sum').textContent='調べています';$('#sub').textContent='';$('#list').textContent='';$('#none').hidden=true;
+  let L,ok,home,sg;
+  try{const a=await Promise.all([get('src100/list.txt'),get('check/ok.txt'),get('index.html'),get('check/shogo.txt')]);L=K.list(a[0]);ok=K.parseOk(a[1]);home=a[2];sg=new Map(a[3].split('\n').filter(l=>l&&l[0]!=='#').map(l=>{const f=l.split('|');return [f[0],f]}))}
+  catch(e){$('#sum').textContent='読み込めませんでした。電波のよい所で「もう一度」を押してください。';$('#pg').hidden=true;$('#again').disabled=false;return}
+  const sets={};let n=0,at=0;R=L.map(x=>({...x,l:[],n:0}));$('#pg').max=L.length;
+  const one=async r=>{const s=r.slug,m=new RegExp('<a href="'+s+'/">.*?<em>([\\d,]+)問').exec(home);r.n=m?+m[1].replace(/,/g,''):0;
+    try{const tx=await get('src100/data/'+s+'.txt',1);
+      if(tx!==null){sets[s]=K.fromTxt(tx);const c=await get('src100/check/'+s+'.tsv',1);if(c){r.h=K.shogo(c,sets[s]);const m=new Map(c.split('\n').map(l=>l.split('\t')));r.mi=sets[s].filter(x=>(m.get(x.id)||'-')==='-')}
+        r.own=sets[s].length;if(r.n<r.own)r.l.push({r:'kazu',id:'全体',q:'',d:'一覧は'+r.n+'問、実際は'+r.own+'問'})}
+      else{const D=await page(await get(s+'/index.html'));D.slug=s;sets[s]=K.fromPage(D);if(D.ALL.length!==r.n)r.l.push({r:'kazu',id:'全体',q:'',d:'一覧は'+r.n+'問、実際は'+D.ALL.length+'問'})}
+      r.l.push(...K.check(sets[s]))}
+    catch(e){r.l.push({r:'yomu',id:'全体',q:'',d:e.message||String(e)})}
+    const g=sg.get(s);if(g){r.memo=g[2];if(g[1]!=='-')r.h={ok:+g[1],n:r.n}}
+    $('#pg').value=++n;$('#sum').textContent='調べています（'+n+' / '+L.length+'本）'};
+  await Promise.all(Array.from({length:8},async()=>{while(at<R.length)await one(R[at++])}));
+  await new Promise(r=>setTimeout(r));
+  for(const x of K.cross(sets))R.find(r=>r.slug===x.s).l.push(x);
+  let ne=0,nw=0,mi=0,no=0;for(const r of R){r.l=r.l.filter(x=>!ok.has([r.slug,x.id,x.r].join('|')));r.ne=r.l.filter(x=>K.RULES[x.r][0]==='err').length;r.nw=r.l.length-r.ne;ne+=r.ne;nw+=r.nw;
+    r.left=r.h?r.h.n-r.h.ok:0;r.none=!r.h&&!r.memo;if(r.none)no++;else if(r.left)mi++}
+  $('#sum').textContent=ne?'要修正が'+nf(ne)+'件あります':'要修正はありません';
+  $('#sub').textContent=R.length+'本、'+nf(R.reduce((a,r)=>a+r.n,0))+'問を調べました。見直し候補は'+nf(nw)+'件です。資料との照合は、まだ始めていないものが'+no+'本、途中のものが'+mi+'本あります。';
+  $('#pg').hidden=true;$('#again').disabled=false;show()}
+function show(){
+  const f=$('#flt').value,box=$('#list');box.textContent='';
+  const l=R.filter(r=>f==='all'||f==='ng'&&r.ne||f==='wa'&&r.nw||f==='mi'&&(r.none||r.left));
+  if(f==='all')l.sort((a,b)=>b.ne-a.ne||b.nw-a.nw);
+  $('#none').hidden=!!l.length;
+  for(const r of l){const d=el('details'),s=el('summary');s.append(el('b','',r.name));
+    s.append(el('span',r.ne?'ng':r.nw?'wa':'ok',r.ne?'要修正 '+r.ne+'件'+(r.nw?'、見直し候補 '+r.nw+'件':''):r.nw?'見直し候補 '+r.nw+'件':'問題なし'));
+    s.append(el('span','',r.none?'照合 まだ（'+nf(r.n)+'問）':r.h?'照合 '+nf(r.h.ok)+' / '+nf(r.h.n)+'問':'照合 済み。確かめられなかった点は中に記載（'+nf(r.n)+'問）'));
+    d.append(s);d.addEventListener('toggle',()=>{if(d.open&&!d.dataset.f){d.dataset.f=1;d.append(inside(r))}});box.append(d)}}
+function inside(r){
+  const b=el('div','in'),a=el('a','','この問題集を開く');a.href='../'+r.slug+'/';b.append(a);if(r.memo)b.append(el('p','note',r.memo));
+  if(r.l.length){const u=el('ul');for(const x of r.l){const li=el('li'),e=K.RULES[x.r][0]==='err';li.append(el('span','k '+(e?'ng':'wa'),(e?'要修正　':'見直し候補　')+K.RULES[x.r][1]));if(x.q)li.append(el('div','',x.q));li.append(el('small','',(x.id==='全体'?'':'番号 '+x.id+'　')+x.d));u.append(li)}b.append(u)}
+  if(r.mi&&r.mi.length){const d=el('details'),u=el('ul');d.append(el('summary','','照合がまだの問題を見る（'+r.mi.length+'問）'));for(const x of r.mi){const li=el('li');li.append(el('div','',x.q),el('small','','答え：'+x.a+'　番号 '+x.id));u.append(li)}d.append(u);b.append(d)}
+  else if(r.none)b.append(el('p','note','資料との照合の記録がまだありません。'));
+  return b}
+for(const k in K.RULES){const [t,n,d]=K.RULES[k],li=el('li');li.append(el('span','k '+(t==='err'?'ng':'wa'),t==='err'?'要修正':'見直し候補'),el('div','',n),el('small','',d+'。'));$('#rules').append(li)}
+$('#flt').addEventListener('change',show);$('#again').addEventListener('click',run);run();
+</script>
+</body>
+</html>

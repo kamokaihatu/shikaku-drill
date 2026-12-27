@@ -100,3 +100,7 @@ d=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
 s,k=re.subn(r'<strong>[\d,]+問</strong>（[^）]*現在）',f'<strong>{tot:,}問</strong>（{d.year}年{d.month}月{d.day}日現在）',s);assert k==1
 open(p,'w',encoding='utf-8').write(s)
 print(len(count),'資格',sum(count.values()),'問 / 一覧の合計',tot)
+# 最後に問題集のチェックをかける。要修正が1件でもあれば止まるので、直してから送る（決まりは check/rules.js、使い方は README）
+import subprocess,shutil
+if shutil.which('node'):sys.exit(subprocess.call(['node',R+'/check/run.mjs','--src100']))
+print('node がないため、チェックをしていません。送る前に node check/run.mjs を実行してください');sys.exit(1)
