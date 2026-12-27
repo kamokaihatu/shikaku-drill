@@ -118,12 +118,12 @@ kouatsuhan1
 kouatsuhan2
 tokuteigas
 >設備・エネルギー・環境
-高圧ガス製造保安責任者 甲種化学;高圧ガス製造保安責任者 甲種機械;高圧ガス製造保安責任者 乙種化学;高圧ガス製造保安責任者 丙種化学（特別試験科目）
+kouatsukouka;kouatsukouki;kouatsuotsuka;高圧ガス製造保安責任者 丙種化学（特別試験科目）
 @高圧ガス保安協会（講習）|公式 https://www.khk.or.jp/|案内 https://www.khk.or.jp/qualification/examination_course/course_duty/
 液化石油ガス 業務主任者;液化石油ガス 保安業務員;高圧ガス移動監視者
 @日本ガス機器検査協会|公式 https://www.jia-page.or.jp/exam/|過去問 https://www.jia-page.or.jp/exam/examination/answer/
 gasotsu
-ガス主任技術者 甲種;ガス主任技術者 丙種
+gaskou;gashei
 @省エネルギーセンター|公式 https://www.eccj.or.jp/mgr1/|過去問 https://www.eccj.or.jp/mgr1/test_past/index.html|教材 https://www.eccj.or.jp/book/guide1.html
 enekan
 enekannetsu

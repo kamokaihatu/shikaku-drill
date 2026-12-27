@@ -61,11 +61,16 @@ reito2|gas,biru|3|150|1|試|-|
 reito1|gas|4|300|0|試|-|
 heieki|gas|2|100|1|試|-|
 kouatsuotsu|gas|3|200|1|試|-|
+kouatsuotsuka|gas|3|220|1|試|-|
+kouatsukouka|gas|5|400|1|試|-|
+kouatsukouki|gas|5|400|1|試|-|
 kouatsuhan2|gas,keiei|2|60|1|試|-|試験はだれでも受けられます。免状には、販売の実務が6か月以上必要です。
 tokuteigas|gas|2|20|0|講|-|講習を修了するほか、実務の経験や学歴などでも選任されます。
 kouatsuhan1|gas,keiei|3|100|0|試|-|試験はだれでも受けられます。免状には、販売の実務が6か月以上必要です。
 ekisetsu|gas,mizu|2|80|1|試|-|筆記のあとに技能試験があります。
 gasotsu|gas|4|250|1|試|-|
+gaskou|gas|5|350|1|試|-|
+gashei|gas|3|150|1|試|-|
 enekan|denki,biru|4|400|2|試|-|試験はだれでも受けられます。免状には、実務が1年以上必要です。
 enekannetsu|gas,biru|4|400|1|試|-|試験はだれでも受けられます。免状には、実務が1年以上必要です。
 biru|biru|4|300|3|試|x:biru2|ビルなど特定の用途の建物で、環境衛生の実務が2年以上必要です。
