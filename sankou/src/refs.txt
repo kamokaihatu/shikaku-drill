@@ -94,7 +94,7 @@ xsen
 gasyo
 gamma
 >安全衛生
-特別ボイラー溶接士;林業架線作業主任者;発破技士
+特別ボイラー溶接士;発破技士
 @安全衛生技術試験協会（コンサルタント）|公式 https://www.exam.or.jp/|過去問 https://www.exam.or.jp/cskohyo
 roudouanzen
 eiseicon
@@ -260,11 +260,18 @@ sanketsu|教材 https://shop.jisha.or.jp/products/23423
 yuki|教材 https://shop.jisha.or.jp/products/23442
 tokka|教材 https://shop.jisha.or.jp/products/23441
 jiyama
+zuidou
+fukkou
+saiseki
 katawaku
 tekkotsu
+koukyo
+conkyo
 mokuzosagyo
 kaitai
 hai
+sennai
+rinkasen
 press
 mokkou
 kansou
@@ -275,7 +282,7 @@ atsuryoku
 kaitaiki
 kisokouji
 >安全衛生
-コンクリート破砕器作業主任者;ずい道等の掘削等作業主任者;ずい道等の覆工作業主任者;採石のための掘削作業主任者;船内荷役作業主任者;鋼橋架設等作業主任者;コンクリート橋架設等作業主任者;化学設備関係第1種圧力容器取扱作業主任者;金属アーク溶接等作業主任者
+コンクリート破砕器作業主任者;化学設備関係第1種圧力容器取扱作業主任者;金属アーク溶接等作業主任者
 @東京都の例（試験は都道府県ごと）|過去問 https://www.hokeniryo.metro.tokyo.lg.jp/anzen/iyaku/sonota/d_g/shiken
 dokugeki
 @不動産適正取引推進機構|公式 https://www.retio.or.jp/|過去問 https://www.retio.or.jp/exam/past_ques_ans/other/
