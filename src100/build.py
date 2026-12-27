@@ -11,7 +11,13 @@ PAST={'denken3':dict(
     foot='過去問は、一般財団法人電気技術者試験センターが公表した第三種電気主任技術者試験（令和5年度下期から令和8年度上期まで）の問題と解答です。問題は、問ごとに画像に切り出して載せています（出典は各問に表示）。解説と、過去問以外の問題は自作で、Claude（AI）が作成し、専門家の確認は受けていません。{extra}法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。',
     src='{term}第三種電気主任技術者試験',
     terms=[('r8a','令和8年度上期'),('r7b','令和7年度下期'),('r7a','令和7年度上期'),('r6b','令和6年度下期'),('r6a','令和6年度上期'),('r5b','令和5年度下期')],
-    subj=[('t','理論'),('p','電力'),('m','機械'),('h','法規')])}
+    subj=[('t','理論'),('p','電力'),('m','機械'),('h','法規')]),
+# 配線図の問題（h）は、回ごとの配線図 img/<回>fig.webp も開けるようにする
+'denko2':dict(
+    foot='過去問は、一般財団法人電気技術者試験センターが公表した第二種電気工事士学科試験（令和6年度下期から令和8年度下期まで）の問題と解答です。問題は、問ごとに画像に切り出し、問いと答えの配置を縦に並べ替えて載せています（出典は各問に表示）。解説と、過去問以外の問題は自作で、Claude（AI）が作成し、専門家の確認は受けていません。{extra}法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。',
+    src='{term}第二種電気工事士学科試験',ops=['イ','ロ','ハ','ニ'],fig='h',
+    terms=[('r8b','令和8年度下期'),('r8a','令和8年度上期'),('r7b','令和7年度下期'),('r7a','令和7年度上期'),('r6b','令和6年度下期')],
+    subj=[('g','一般問題'),('h','配線図')])}
 def past(slug):
     c=PAST[slug];d=f'{R}/src100/{slug}_past/'
     rd=lambda f:[l.rstrip('\n').split('|') for l in open(d+f,encoding='utf-8') if l.strip()]
@@ -25,7 +31,8 @@ def past(slug):
             for i in [x for x in ans if x.startswith(t+k)]:
                 no=int(i[4:6]);ab=f'({i[6]})' if i[6:] else ''
                 assert os.path.exists(f'{R}/{slug}/img/{i[:6]}.webp'),i
-                out.append([i,f'過去問 {sn} {tn}',f'{tn} {sn} 問{no}{ab}',['(1)','(2)','(3)','(4)','(5)'],ex[i],int(ans[i])-1,f'img/{i[:6]}.webp',c['src'].format(term=tn)+f' {sn} 問{no}'])
+                out.append([i,f'過去問 {sn} {tn}',f'{tn} {sn} 問{no}{ab}',c.get('ops',['(1)','(2)','(3)','(4)','(5)']),ex[i],int(ans[i])-1,f'img/{i[:6]}.webp',c['src'].format(term=tn)+f' {sn} 問{no}']+([f'img/{t}fig.webp'] if k==c.get('fig') else []))
+                if k==c.get('fig'):assert os.path.exists(f'{R}/{slug}/img/{t}fig.webp'),t
     return out
 names={};fields=[];bad=[]
 for l in open(R+'/src100/list.txt',encoding='utf-8'):
