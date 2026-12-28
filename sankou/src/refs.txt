@@ -174,7 +174,7 @@ fukuju2|教材 https://kentei.tokyo-cci.or.jp/fukushi/support/official-text.html
 hoshasen2|過去問 https://www.nustec.or.jp/syunin/syunin05.html
 hoshasen1|過去問 https://www.nustec.or.jp/syunin/syunin05.html
 @環境省|過去問 https://www.env.go.jp/water/dojo/kikan/exam/r08_result.html
-土壌汚染調査技術管理者
+dojochosa
 @環境省（狩猟免許は各都道府県）|案内 https://www.env.go.jp/nature/choju/effort/effort8/hunter/license.html
 syuryo
 @におい・かおり環境協会|案内 https://orea.or.jp/hanteishi/shiken/|教材 https://orea.or.jp/category/text/jukensankousyo/

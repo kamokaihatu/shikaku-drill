@@ -53,3 +53,6 @@ shochu|q120|gotou|解説の980mLは計算の途中の量で正しい
 kocha|q117|kanji|中国の紅茶の名（滇紅）
 kocha|q164|kanji|中国語の飲み物の名（珍珠奶茶）
 kouko|q197|hint|発掘した都道府県にそのまま帰属するという決まりを問うもの
+dojochosa|q026|niteru|鉛と砒素は別の物質で、値がたまたま同じ（施行規則別表第四）
+dojochosa|q031|niteru|トリクロロエチレンとテトラクロロエチレンは別の物質（施行規則別表第四）
+dojochosa|q028|kuichigai|ふっ素とほう素は別の物質で、値が違う（施行規則別表第四）
