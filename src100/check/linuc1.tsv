@@ -1,5 +1,5 @@
-q001	-
-q002	-
+q001	Linuxのマニュアル ls.1
+q002	Linuxのマニュアル tail.1
 q003	実行
 q004	実行
 q005	計算
@@ -11,23 +11,23 @@ q010	実行
 q011	実行
 q012	実行
 q013	実行
-q014	-
+q014	Linuxのマニュアル editing
 q015	実行
-q016	-
+q016	Linuxのマニュアル bash.1
 q017	実行
-q018	-
-q019	-
+q018	Linuxのマニュアル systemctl.1
+q019	Linuxのマニュアル dmesg.1
 q020	-
-q021	-
-q022	-
+q021	Linuxのマニュアル apt.8
+q022	Linuxのマニュアル rpm.8
 q023	実行
-q024	-
-q025	-
-q026	-
-q027	-
-q028	-
-q029	-
-q030	-
+q024	Linuxのマニュアル fstab.5
+q025	Linuxのマニュアル shadow.5
+q026	Linuxのマニュアル usermod.8
+q027	Linuxのマニュアル crontab.5
+q028	Linuxのマニュアル ip-address.8
+q029	Linuxのマニュアル sshd.8
+q030	Linuxのマニュアル resolv.conf.5
 q031	実行
 q032	実行
 q033	実行
@@ -44,34 +44,34 @@ q043	実行
 q044	実行
 q045	実行
 q046	実行
-q047	-
+q047	Linuxのマニュアル change
 q048	実行
 q049	実行
-q050	-
+q050	Linuxのマニュアル hier.7
 q051	実行
 q052	実行
 q053	実行
-q054	-
-q055	-
-q056	-
-q057	-
-q058	-
+q054	Linuxのマニュアル systemctl.1
+q055	Linuxのマニュアル systemd.special.7
+q056	Linuxのマニュアル nohup.1
+q057	Linuxのマニュアル bash.1
+q058	Linuxのマニュアル dnf.8
 q059	実行
-q060	-
-q061	-
+q060	Linuxのマニュアル mke2fs.8
+q061	Linuxのマニュアル fsck.8
 q062	実行
-q063	-
+q063	Linuxのマニュアル fstab.5
 q064	実行
 q065	実行
-q066	-
-q067	-
-q068	-
-q069	-
-q070	-
-q071	-
+q066	Linuxのマニュアル userdel.8
+q067	Linuxのマニュアル sudoers.5
+q068	Linuxのマニュアル crontab.1
+q069	Linuxのマニュアル crontab.5
+q070	Linuxのマニュアル at.1
+q071	Linuxのマニュアル ss.8
 q072	-
-q073	-
-q074	-
+q073	Linuxのマニュアル dig.1
+q074	Linuxのマニュアル ssh-keygen.1
 q075	実行
 q076	実行して確認
 q077	実行して確認
@@ -99,9 +99,9 @@ q098	実行して確認
 q099	実行して確認
 q100	実行して確認
 q101	実行して確認
-q102	-
-q103	-
-q104	-
+q102	Linuxのマニュアル find.1
+q103	Linuxのマニュアル find.1
+q104	Linuxのマニュアル xargs.1
 q105	実行して確認
 q106	実行して確認
 q107	実行して確認
@@ -110,107 +110,107 @@ q109	実行して確認
 q110	実行して確認
 q111	実行して確認
 q112	実行して確認
-q113	-
-q114	-
-q115	-
-q116	-
-q117	-
-q118	-
-q119	-
-q120	-
-q121	-
-q122	-
-q123	-
-q124	-
-q125	-
-q126	-
+q113	Linuxのマニュアル bash.1
+q114	Linuxのマニュアル null.4
+q115	Linuxのマニュアル change
+q116	Linuxのマニュアル undo
+q117	Linuxのマニュアル pattern
+q118	Linuxのマニュアル change
+q119	Linuxのマニュアル insert
+q120	Linuxのマニュアル tar.1
+q121	Linuxのマニュアル bzip2.1
+q122	Linuxのマニュアル gzip.1
+q123	Linuxのマニュアル dd.1
+q124	Linuxのマニュアル hier.7
+q125	Linuxのマニュアル hier.7
+q126	Linuxのマニュアル hier.7
 q127	-
-q128	-
-q129	-
-q130	-
-q131	-
-q132	-
-q133	-
-q134	-
+q128	Linuxのマニュアル plocate.1
+q129	Linuxのマニュアル man.1
+q130	Linuxのマニュアル man.1
+q131	Linuxのマニュアル bash.1
+q132	Linuxのマニュアル bash.1
+q133	Linuxのマニュアル env.1
+q134	Linuxのマニュアル bash.1
 q135	実行して確認
 q136	実行して確認
 q137	実行して確認
 q138	実行して確認
-q139	-
-q140	-
-q141	-
-q142	-
-q143	-
-q144	-
-q145	-
-q146	-
-q147	-
-q148	-
-q149	-
-q150	-
-q151	-
-q152	-
-q153	-
-q154	-
-q155	-
+q139	Linuxのマニュアル renice.1
+q140	Linuxのマニュアル renice.1
+q141	Linuxのマニュアル top.1
+q142	Linuxのマニュアル killall.1
+q143	Linuxのマニュアル pstree.1
+q144	Linuxのマニュアル bash.1
+q145	Linuxのマニュアル systemctl.1
+q146	Linuxのマニュアル systemctl.1
+q147	Linuxのマニュアル systemctl.1
+q148	Linuxのマニュアル journalctl.1
+q149	Linuxのマニュアル runlevel.8
+q150	Linuxのマニュアル shutdown.8
+q151	Linuxのマニュアル grub-info
+q152	Linuxのマニュアル bootup.7
+q153	Linuxのマニュアル lspci.8
+q154	Linuxのマニュアル lsmod.8
+q155	Linuxのマニュアル uname.1
 q156	-
-q157	-
-q158	-
+q157	Linuxのマニュアル docker-ps.1
+q158	Linuxのマニュアル docker-pull.1
 q159	-
-q160	-
-q161	-
-q162	-
-q163	-
-q164	-
-q165	-
-q166	-
-q167	-
-q168	-
-q169	-
-q170	-
-q171	-
-q172	-
-q173	-
-q174	-
-q175	-
-q176	-
-q177	-
-q178	-
+q160	Linuxのマニュアル apt.8
+q161	Linuxのマニュアル apt.8
+q162	Linuxのマニュアル dpkg.1
+q163	Linuxのマニュアル dpkg.1
+q164	Linuxのマニュアル rpm.8
+q165	Linuxのマニュアル rpm.8
+q166	Linuxのマニュアル dnf.conf.5
+q167	Linuxのマニュアル ldd.1
+q168	Linuxのマニュアル fdisk.8
+q169	Linuxのマニュアル fdisk.8
+q170	Linuxのマニュアル swapon.8
+q171	Linuxのマニュアル lsblk.8
+q172	Linuxのマニュアル mount.8
+q173	Linuxのマニュアル umount.8
+q174	Linuxのマニュアル fstab.5
+q175	Linuxのマニュアル vgcreate.8
+q176	Linuxのマニュアル df.1
+q177	Linuxのマニュアル quota.1
+q178	Linuxのマニュアル mkfs.xfs.8
 q179	実行して確認
 q180	実行して確認
 q181	実行して確認
-q182	-
-q183	-
-q184	-
-q185	-
-q186	-
-q187	-
-q188	-
-q189	-
-q190	-
-q191	-
-q192	-
-q193	-
-q194	-
-q195	-
-q196	-
+q182	Linuxのマニュアル useradd.8
+q183	Linuxのマニュアル useradd.8
+q184	Linuxのマニュアル passwd.5
+q185	Linuxのマニュアル usermod.8
+q186	Linuxのマニュアル chage.1
+q187	Linuxのマニュアル group.5
+q188	Linuxのマニュアル crontab.5
+q189	Linuxのマニュアル crontab.5
+q190	Linuxのマニュアル anacron.8
+q191	Linuxのマニュアル at.1
+q192	Linuxのマニュアル logrotate.8
+q193	Linuxのマニュアル rsyslog.conf.5
+q194	Linuxのマニュアル logger.1
+q195	Linuxのマニュアル chronyd.8
+q196	Linuxのマニュアル hwclock.8
 q197	-
-q198	-
-q199	-
-q200	-
-q201	-
-q202	-
-q203	-
-q204	-
-q205	-
-q206	-
-q207	-
-q208	-
-q209	-
-q210	-
-q211	-
+q198	Linuxのマニュアル locale.7
+q199	Linuxのマニュアル iconv.1
+q200	計算（2の8乗−2＝254）
+q201	Linuxのマニュアル ip-route.8
+q202	Linuxのマニュアル ping.8
+q203	Linuxのマニュアル hosts.5
+q204	Linuxのマニュアル nmcli.1
+q205	Linuxのマニュアル scp.1
+q206	Linuxのマニュアル sshd_config.5
+q207	Linuxのマニュアル ssh.1
+q208	Linuxのマニュアル ssh-agent.1
+q209	Linuxのマニュアル ssh.1
+q210	Linuxのマニュアル visudo.8
+q211	Linuxのマニュアル gpg.1
 q212	-
-q213	-
-q214	-
-q215	-
-q216	-
+q213	Linuxのマニュアル bash.1
+q214	Linuxのマニュアル bash.1
+q215	Linuxのマニュアル bash.1
+q216	Linuxのマニュアル lp.1

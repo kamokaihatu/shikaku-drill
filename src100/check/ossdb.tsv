@@ -1,52 +1,52 @@
-q001	-
-q002	-
-q003	-
+q001	PostgreSQL 16 公式文書 intro
+q002	PostgreSQL 16 公式文書 glossary
+q003	PostgreSQL 16 公式文書 ref/grant
 q004	-
-q005	-
-q006	-
-q007	-
-q008	-
-q009	-
-q010	-
-q011	-
+q005	PostgreSQL 16 公式文書 ref/initdb
+q006	PostgreSQL 16 公式文書 ref/pg_ctl-ref
+q007	PostgreSQL 16 公式文書 ref/psql-ref
+q008	PostgreSQL 16 公式文書 ref/psql-ref
+q009	PostgreSQL 16 公式文書 config
+q010	PostgreSQL 16 公式文書 client-auth
+q011	PostgreSQL 16 公式文書 ref/pg_ctl-ref
 q012	実行
-q013	-
-q014	-
-q015	-
-q016	-
-q017	-
-q018	-
-q019	-
-q020	-
-q021	-
-q022	-
-q023	-
-q024	-
+q013	PostgreSQL 16 公式文書 ref/pg_dump
+q014	PostgreSQL 16 公式文書 ref/pg_restore
+q015	PostgreSQL 16 公式文書 backup
+q016	PostgreSQL 16 公式文書 maintenance
+q017	PostgreSQL 16 公式文書 ref/vacuum
+q018	PostgreSQL 16 公式文書 ref/analyze
+q019	PostgreSQL 16 公式文書 manage-ag
+q020	PostgreSQL 16 公式文書 ref/create_role
+q021	PostgreSQL 16 公式文書 ref/truncate
+q022	PostgreSQL 16 公式文書 ddl
+q023	PostgreSQL 16 公式文書 ddl
+q024	PostgreSQL 16 公式文書 queries
 q025	実行
 q026	実行
 q027	実行
 q028	実行
-q029	-
-q030	-
-q031	-
+q029	PostgreSQL 16 公式文書 ref/create_sequence
+q030	PostgreSQL 16 公式文書 ref/create_trigger
+q031	PostgreSQL 16 公式文書 ref/rollback
 q032	実行
-q033	-
-q034	-
+q033	PostgreSQL 16 公式文書 intro
+q034	PostgreSQL 16 公式文書 high-availability
 q035	実行
-q036	-
+q036	PostgreSQL 16 公式文書 runtime
 q037	実行
 q038	実行
 q039	実行
 q040	実行
-q041	-
-q042	-
+q041	PostgreSQL 16 公式文書 ref/pg_dumpall
+q042	PostgreSQL 16 公式文書 ref/pg_basebackup
 q043	実行
 q044	実行
 q045	実行
-q046	-
-q047	-
-q048	-
-q049	-
+q046	PostgreSQL 16 公式文書 maintenance
+q047	PostgreSQL 16 公式文書 client-auth
+q048	PostgreSQL 16 公式文書 ref/pg_ctl-ref
+q049	PostgreSQL 16 公式文書 wal
 q050	実行
 q051	実行
 q052	実行
@@ -84,34 +84,34 @@ q083	PostgreSQL 16で実行
 q084	PostgreSQL 16で実行
 q085	PostgreSQL 16で実行
 q086	PostgreSQL 16で実行
-q087	-
-q088	-
-q089	-
+q087	PostgreSQL 16 公式文書 ref/select
+q088	PostgreSQL 16 公式文書 ref/select
+q089	PostgreSQL 16 公式文書 func
 q090	PostgreSQL 16で実行
-q091	-
+q091	PostgreSQL 16 公式文書 queries
 q092	-
 q093	PostgreSQL 16で実行
 q094	PostgreSQL 16で実行
-q095	-
-q096	-
-q097	-
+q095	PostgreSQL 16 公式文書 func
+q096	PostgreSQL 16 公式文書 ddl
+q097	PostgreSQL 16 公式文書 ddl
 q098	-
 q099	-
 q100	-
 q101	-
-q102	-
+q102	PostgreSQL 16 公式文書 indices
 q103	-
-q104	-
+q104	PostgreSQL 16 公式文書 history
 q105	-
 q106	-
 q107	-
-q108	-
-q109	-
+q108	PostgreSQL 16 公式文書 problems
+q109	PostgreSQL 16 公式文書 runtime
 q110	-
 q111	-
-q112	-
-q113	-
-q114	-
+q112	PostgreSQL 16 公式文書 glossary
+q113	PostgreSQL 16 公式文書 glossary
+q114	PostgreSQL 16 公式文書 mvcc
 q115	-
 q116	PostgreSQL 16で実行
 q117	PostgreSQL 16で実行
@@ -130,47 +130,47 @@ q129	PostgreSQL 16で実行
 q130	PostgreSQL 16で実行
 q131	PostgreSQL 16で実行
 q132	PostgreSQL 16で実行
-q133	-
-q134	-
-q135	-
-q136	-
-q137	-
-q138	-
-q139	-
-q140	-
-q141	-
-q142	-
-q143	-
-q144	-
-q145	-
-q146	-
-q147	-
-q148	-
-q149	-
-q150	-
-q151	-
-q152	-
-q153	-
-q154	-
-q155	-
-q156	-
-q157	-
-q158	-
-q159	-
-q160	-
-q161	-
-q162	-
-q163	-
-q164	-
-q165	-
-q166	-
-q167	-
-q168	-
-q169	-
-q170	-
-q171	-
-q172	-
-q173	-
+q133	PostgreSQL 16 公式文書 ref/pg_ctl-ref
+q134	PostgreSQL 16 公式文書 ref/pg_ctl-ref
+q135	PostgreSQL 16 公式文書 ref/pg_ctl-ref
+q136	PostgreSQL 16 公式文書 ref/initdb
+q137	PostgreSQL 16 公式文書 ref/createdb
+q138	PostgreSQL 16 公式文書 ref/dropuser
+q139	PostgreSQL 16 公式文書 ref/create_user
+q140	PostgreSQL 16 公式文書 ref/psql-ref
+q141	PostgreSQL 16 公式文書 ref/psql-ref
+q142	PostgreSQL 16 公式文書 ref/psql-ref
+q143	PostgreSQL 16 公式文書 ref/psql-ref
+q144	PostgreSQL 16 公式文書 ref/psql-ref
+q145	PostgreSQL 16 公式文書 ref/psql-ref
+q146	PostgreSQL 16 公式文書 client-auth
+q147	PostgreSQL 16 公式文書 client-auth
+q148	PostgreSQL 16 公式文書 client-auth
+q149	PostgreSQL 16 公式文書 client-auth
+q150	PostgreSQL 16 公式文書 ref/alter_system
+q151	PostgreSQL 16 公式文書 ref/set
+q152	PostgreSQL 16 公式文書 func
+q153	PostgreSQL 16 公式文書 monitoring
+q154	PostgreSQL 16 公式文書 monitoring
+q155	PostgreSQL 16 公式文書 func
+q156	PostgreSQL 16 公式文書 information_schema
+q157	PostgreSQL 16 公式文書 manage-ag
+q158	PostgreSQL 16 公式文書 backup
+q159	PostgreSQL 16 公式文書 ref/pg_dump
+q160	PostgreSQL 16 公式文書 ref/pg_dump
+q161	PostgreSQL 16 公式文書 ref/pg_dump
+q162	PostgreSQL 16 公式文書 backup
+q163	PostgreSQL 16 公式文書 config
+q164	PostgreSQL 16 公式文書 config
+q165	PostgreSQL 16 公式文書 high-availability
+q166	PostgreSQL 16 公式文書 ref/pg_ctl-ref
+q167	PostgreSQL 16 公式文書 maintenance
+q168	PostgreSQL 16 公式文書 ref/reindex
+q169	PostgreSQL 16 公式文書 manage-ag
+q170	PostgreSQL 16 公式文書 ddl
+q171	PostgreSQL 16 公式文書 ddl
+q172	PostgreSQL 16 公式文書 ref/revoke
+q173	PostgreSQL 16 公式文書 arch-dev
 q174	PostgreSQL 16で実行
 q175	PostgreSQL 16で実行
 q176	PostgreSQL 16で実行
@@ -185,27 +185,27 @@ q184	PostgreSQL 16で実行
 q185	PostgreSQL 16で実行
 q186	PostgreSQL 16で実行
 q187	PostgreSQL 16で実行
-q188	-
-q189	-
-q190	-
-q191	-
-q192	-
+q188	PostgreSQL 16 公式文書 dml
+q189	PostgreSQL 16 公式文書 ref/create_materialized_view
+q190	PostgreSQL 16 公式文書 ref/create_table
+q191	PostgreSQL 16 公式文書 ddl
+q192	PostgreSQL 16 公式文書 json
 q193	PostgreSQL 16で実行
-q194	-
-q195	-
-q196	-
-q197	-
-q198	-
-q199	-
-q200	-
-q201	-
-q202	-
-q203	-
-q204	-
-q205	-
-q206	-
-q207	-
-q208	-
-q209	-
-q210	-
-q211	-
+q194	PostgreSQL 16 公式文書 indices
+q195	PostgreSQL 16 公式文書 indices
+q196	PostgreSQL 16 公式文書 indices
+q197	PostgreSQL 16 公式文書 indices
+q198	PostgreSQL 16 公式文書 ref/create_index
+q199	PostgreSQL 16 公式文書 perform
+q200	PostgreSQL 16 公式文書 ref/explain
+q201	PostgreSQL 16 公式文書 mvcc
+q202	PostgreSQL 16 公式文書 ref/select
+q203	PostgreSQL 16 公式文書 mvcc
+q204	PostgreSQL 16 公式文書 mvcc
+q205	PostgreSQL 16 公式文書 func
+q206	PostgreSQL 16 公式文書 func
+q207	PostgreSQL 16 公式文書 ref/create_table
+q208	PostgreSQL 16 公式文書 ref/create_function
+q209	PostgreSQL 16 公式文書 ref/create_extension
+q210	PostgreSQL 16 公式文書 datatype
+q211	PostgreSQL 16 公式文書 datatype
