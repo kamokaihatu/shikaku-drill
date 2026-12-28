@@ -139,6 +139,7 @@ interior|kenchiku,biyo|3|200|2|試|-|一次と、図面などを作る二次が�
 sekisan|kenchiku|3|120|1|試|a17|一次試験は、4月2日の時点で17歳以上なら受けられます。
 sekimen|anzen,kenchiku|2|20|2|講|o:ishiwata/e:univ+d:kenchiku+x:kenchiku2/e:col+d:kenchiku+x:kenchiku4/e:hs+d:kenchiku+x:kenchiku7/x:kenchiku11/?|講習を受けて取ります。石綿作業主任者の講習の修了か、建築の学歴と実務などが必要です。
 gijutsudenki|denki|4|300|1|試|-|合格すると技術士補に登録できます。技術士になるには二次試験があります。
+gijutsukensetsu|doboku|4|300|1|試|-|合格すると技術士補に登録できます。技術士になるには二次試験があります。
 eisei2|anzen,roumu|2|60|2|試|e:col+x:eisei1/e:sen+x:eisei1+?/e:hs+x:eisei3/x:eisei10|職場の衛生管理（労働衛生）の実務が必要です。大学、短大、高専の卒業なら1年以上、高校卒業なら3年以上、学歴を問わない場合は10年以上です。清掃などの仕事が実務に入ることもあるので、試験協会の案内で確かめてください。
 eisei1|anzen,roumu|3|100|3|試|e:col+x:eisei1/e:sen+x:eisei1+?/e:hs+x:eisei3/x:eisei10|職場の衛生管理（労働衛生）の実務が必要です。大学、短大、高専の卒業なら1年以上、高校卒業なら3年以上、学歴を問わない場合は10年以上です。清掃などの仕事が実務に入ることもあるので、試験協会の案内で確かめてください。
 crane|juki|3|100|1|試|-|実技試験か、教習所での実技教習があります。免許は18歳からです。
