@@ -587,7 +587,7 @@ seika
 shokuseikatsu3
 食生活アドバイザー2級
 @食品表示検定協会|公式 https://www.shokuhyoji.jp/|例題 https://www.shokuhyoji.jp/about/example/|教材 https://www.shokuhyoji.jp/measures/text/
-食品表示検定
+shokuhyo
 @日本フードコーディネーター協会|公式 https://www.fcaj.or.jp/exam/third
 フードコーディネーター
 @日本野菜ソムリエ協会|公式 https://www.vege-fru.com/programs/
