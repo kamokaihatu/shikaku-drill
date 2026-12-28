@@ -104,6 +104,7 @@ dojochosa|kankyo|3|150|1|試|?|受験に資格は要りません。技術管理�
 keiryoippan|kankyo|4|350|0|試|-|試験はだれでも受けられます。登録には、実務か講習が必要です。
 freon|gas,biru|2|20|1|講|x:reito3/o:reito1,reito2,reito3+x:reito1/?|講習を受けて取ります。冷凍空調機器の保守の実務が必要です。第1種は、関係する資格の有無にかかわらず3年以上です。
 eco|kankyo,keiei|2|50|2|試|-|
+biotop|kankyo|2|80|1|試|-|2級はだれでも受けられます。1級は実務の経験などの条件があり、記述と口述もあります。計画と施工の2つの部門があります。
 tenken|shobo,biru|2|30|1|講|o:denko1,denko2,denken2,denken3,kankoji1,kankoji2,kenchikushi1,kenchikushi2,shobo*/x:shobo5/e:col+d:denki,kikai,doboku,kenchiku,kagaku+x:shobo1/e:hs+d:denki,kikai,doboku,kenchiku,kagaku+x:shobo2/?|講習を受けて取ります。電気工事士、消防設備士、建築士などの資格か、消防設備の工事や整備の実務が必要です。
 bouka|shobo,biru|1|12|2|講|-|2日ほどの講習で取れます。
 bousaikanri|shobo,biru|1|8|1|講|-|大きな建物で、防火管理者とあわせて選ばれることの多い資格です。防火管理者の資格も必要なため、2つをあわせた講習もあります。
