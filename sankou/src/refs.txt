@@ -510,7 +510,7 @@ Webクリエイター能力認定試験|公式 https://www.sikaku.gr.jp/web/wc/
 ネットマーケティング検定|公式 https://www.sikaku.gr.jp/nm/|例題 https://www.sikaku.gr.jp/nm/sample/
 SNSマーケティング検定|公式 https://www.sikaku.gr.jp/sns/
 >法律・労務
-ビジネス著作権検定|公式 https://www.sikaku.gr.jp/bc/
+chosakuken|公式 https://www.sikaku.gr.jp/bc/
 教育著作権検定|公式 https://www.sikaku.gr.jp/ec/
 ビジネスコンプライアンス検定|公式 https://www.sikaku.gr.jp/co/
 >会計・金融・経営

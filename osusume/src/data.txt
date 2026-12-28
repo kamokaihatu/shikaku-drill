@@ -229,6 +229,7 @@ bijihou3|horitsu,jimu|2|40|1|試|-|
 bijihou2|horitsu,jimu|3|100|2|試|-|
 chizai3|horitsu|2|50|1|試|-|
 chizai2|horitsu|3|100|1|試|o:chizai3/x:chizai2/?|3級の合格（有効期限あり）か、知的財産の実務2年以上などが必要です。
+chosakuken|horitsu|2|60|1|試|?|特別な受験資格は見当たりません。上級の合格は、知的財産管理技能検定2級などの受検資格になります。
 tsukan|horitsu,jimu|4|400|2|試|-|
 kojin|horitsu,it|2|50|1|試|-|
 kashikin|horitsu,kaikei|3|150|1|試|-|
