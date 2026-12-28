@@ -334,5 +334,6 @@ choco|shoku,shumi|1|20|1|試|-|
 pan|shoku,shumi|1|30|1|試|-|
 oniku|shoku,shumi|1|20|1|試|-|
 nihonshu|shoku,shumi|1|25|1|試|a20|20歳から受けられます。2級から上は、1つ前の級の合格が必要です。
+kikisake|shoku,shumi|2|40|1|試|a20|日本酒をすすめる仕事の資格です。講習か通信の講座を受けてから、試験を受けます。
 shochu|shoku,shumi|1|25|0|試|a20|20歳から受けられます。2級から上は、1つ前の級の合格が必要です。
 whisky|shoku,shumi|1|30|1|試|a20|20歳から受けられます。
