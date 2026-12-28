@@ -642,6 +642,8 @@ kogata1|例題 https://www.jmra.or.jp/jmra-cms/wp-content/uploads/2016/02/1exam_
 @国土交通省（ドローン）|公式 https://www.mlit.go.jp/koku/license.html|教則 https://www.mlit.go.jp/koku/content/001860311.pdf
 drone1|例題 https://www.mlit.go.jp/koku/content/001520518.pdf
 drone2|例題 https://www.mlit.go.jp/common/001493224.pdf
+@日本気球連盟|公式 https://jballoon.jp/about_balloon
+kikyu
 @国土交通省（航空・海事）
 航空従事者（操縦士・整備士など）|過去問 https://www.mlit.go.jp/koku/koku_fr10_000025.html
 海技士（航海・機関・通信）|公式 https://www.mlit.go.jp/maritime/maritime_tk10_000023.html|過去問 https://www.mlit.go.jp/maritime/maritime_tk1_000111.html
