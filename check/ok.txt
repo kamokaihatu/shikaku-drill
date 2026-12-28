@@ -52,3 +52,4 @@ shochu|q115|gotou|解説の1,500mLは計算の途中の量で正しい
 shochu|q120|gotou|解説の980mLは計算の途中の量で正しい
 kocha|q117|kanji|中国の紅茶の名（滇紅）
 kocha|q164|kanji|中国語の飲み物の名（珍珠奶茶）
+kouko|q197|hint|発掘した都道府県にそのまま帰属するという決まりを問うもの
