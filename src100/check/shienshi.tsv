@@ -1,11 +1,11 @@
-q001	-
+q001	Wikipedia「Advanced Encryption Standard」（2022年4月版）
 q002	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q003	OWASP Cheat Sheet「Password Storage」
 q004	フィッシング対策協議会「フィッシングレポート2024」（パスキー・DMARC）
 q005	Wikipedia「シングルサインオン」（2022年4月版）
 q006	RFC 7636
 q007	Wikipedia「Online Certificate Status Protocol」（2022年4月版）
-q008	-
+q008	RFC 4120（Kerberos）
 q009	IPA「安全なウェブサイトの作り方」改訂第7版
 q010	IPA「安全なウェブサイトの作り方」改訂第7版
 q011	MDN Web Docs web/security/attacks/csrf
@@ -13,28 +13,28 @@ q012	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
 q013	OWASP Cheat Sheet「Session Management」
 q014	IPA「安全なウェブサイトの作り方」改訂第7版
 q015	IPA「安全なウェブサイトの作り方」改訂第7版
-q016	-
+q016	Wikipedia「バッファオーバーラン」（2022年4月版）
 q017	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q018	Wikipedia「DNS Security Extensions」（2022年4月版）
-q019	-
-q020	-
+q019	Wikipedia「DNSスプーフィング」（2022年4月版）
+q020	Wikipedia「Wi-Fi Protected Access」（2022年4月版）
 q021	Wikipedia「IPsec」（2022年4月版）
 q022	-
 q023	IPA「共通脆弱性評価システムCVSS v3概説」
 q024	-
 q025	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
-q026	-
+q026	CrowdStrike「サイバーセキュリティ101」の用語説明
 q027	-
 q028	-
 q029	Wikipedia「ハニーポット」（2022年4月版）
 q030	情報処理促進法21条〜23条
 q031	OWASP Cheat Sheet「Credential Stuffing Prevention」
 q032	MDN用語集 Digital signature
-q033	-
+q033	RFC 4949（インターネットセキュリティ用語集）
 q034	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
-q035	-
+q035	Wikipedia「ディフィー・ヘルマン鍵共有」（2022年4月版）
 q036	MDN Web Docs glossary/hmac
-q037	-
+q037	Wikipedia「暗号学的ハッシュ関数」（2022年4月版）
 q038	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q039	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q040	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
@@ -55,7 +55,7 @@ q054	フィッシング対策協議会「フィッシングレポート2024」�
 q055	IPA「情報セキュリティ10大脅威 2026 組織編」解説書
 q056	Wikipedia「DoS攻撃」（2022年4月版）
 q057	Wikipedia「ARPスプーフィング」（2022年4月版）
-q058	-
+q058	Wikipedia「ファイアウォール」（2022年4月版）
 q059	-
 q060	Wikipedia「IPsec」（2022年4月版）
 q061	IPA「共通脆弱性識別子CVE概説」
@@ -65,13 +65,13 @@ q064	-
 q065	Wikipedia「ペネトレーションテスト」（2022年4月版）
 q066	-
 q067	OWASP Cheat Sheet「Logging」
-q068	-
+q068	CrowdStrike「サイバーセキュリティ101」の用語説明
 q069	不正アクセス禁止法4条、5条
 q070	不正アクセス禁止法11条
 q071	情報処理促進法24条
 q072	情報処理促進法15条
 q073	刑法168条の2
-q074	-
+q074	RFC 4949（インターネットセキュリティ用語集）
 q075	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q076	-
 q077	OWASP Cheat Sheet「Password Storage」
@@ -85,10 +85,10 @@ q084	フィッシング対策協議会「フィッシングレポート2024」
 q085	OWASP Cheat Sheet「Multifactor Authentication」（MFA Fatigue）
 q086	Wikipedia「サイドチャネル攻撃」（2022年4月版）
 q087	Wikipedia「リバースプロキシ」（2022年4月版）
-q088	-
+q088	Wikipedia「ファイアウォール」（2022年4月版）
 q089	-
-q090	-
-q091	-
+q090	CrowdStrike「サイバーセキュリティ101」の用語説明
+q091	CrowdStrike「サイバーセキュリティ101」の用語説明
 q092	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q093	総務省「迷惑メール対策技術の導入状況」（OP25B・SMTP AUTH）
 q094	総務省「迷惑メール対策技術の導入状況」（OP25B・SMTP AUTH）
@@ -121,36 +121,36 @@ q120	個人情報保護法26条
 q121	個人情報保護法23条
 q122	個人情報保護法24条
 q123	個人情報保護法25条
-q124	-
-q125	-
+q124	Wikipedia「Advanced Encryption Standard」（2022年4月版）
+q125	Wikipedia「SHA-2」（2022年4月版）
 q126	Wikipedia「RSA暗号」（2022年4月版）
 q127	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q128	-
 q129	MDN用語集 Digital signature
 q130	MDN用語集 Public-key cryptography
-q131	-
-q132	-
+q131	Wikipedia「暗号利用モード」（2022年4月版）
+q132	Wikipedia「ストリーム暗号」（2022年4月版）
 q133	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q134	計算
-q135	-
+q135	RFC 6238（TOTP）
 q136	OWASP Cheat Sheet「Password Storage」
-q137	-
+q137	Wikipedia「レインボーテーブル」（2022年4月版）
 q138	Microsoft Learn教材 explore-authentication
 q139	-
 q140	Microsoft .NETアーキテクチャガイド maui/authentication-and-authorization
-q141	-
+q141	Wikipedia「Security Assertion Markup Language」（2022年4月版）
 q142	-
 q143	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q144	-
 q145	MDN Web Docs web/security/attacks/xss
-q146	-
-q147	-
+q146	Wikipedia「クロスサイトスクリプティング」（2022年4月版）
+q147	Wikipedia「SQLインジェクション」（2022年4月版）
 q148	OWASP Cheat Sheet「SQL Injection Prevention」（Least Privilege）
 q149	OWASP Cheat Sheet「File Upload」
 q150	OWASP Cheat Sheet「Deserialization」
 q151	OWASP Cheat Sheet「Unvalidated Redirects and Forwards」
 q152	Wikipedia「競合状態」（2022年4月版）
-q153	-
+q153	Wikipedia「静的コード解析」（2022年4月版）
 q154	Wikipedia「ファジング」（2022年4月版）
 q155	OWASP Cheat Sheet「Threat Modeling」
 q156	-
@@ -166,14 +166,14 @@ q165	-
 q166	-
 q167	Microsoft Learn教材 describe-azure-identity-access-security/7-describe-zero-trust-model
 q168	-
-q169	-
+q169	RFC 5358（再帰的な問合せの悪用の防止）
 q170	MDN Web Docs glossary/dns_over_https
 q171	Wikipedia「IPsec」（2022年4月版）
 q172	Wikipedia「IPsec」（2022年4月版）
 q173	-
 q174	-
 q175	-
-q176	-
+q176	RFC 5216（EAP-TLS）
 q177	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q178	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q179	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
@@ -182,15 +182,15 @@ q181	-
 q182	IPA「情報セキュリティ10大脅威 2026 組織編」解説書
 q183	JPCERT/CC「CSIRTガイド」
 q184	IPA「情報セキュリティ10大脅威 2026 組織編」解説書
-q185	-
-q186	-
+q185	CrowdStrike「サイバーセキュリティ101」の用語説明
+q186	CrowdStrike「サイバーセキュリティ101」の用語説明
 q187	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q188	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q189	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q190	-
 q191	-
-q192	-
-q193	-
+q192	CrowdStrike「サイバーセキュリティ101」の用語説明
+q193	CrowdStrike「サイバーセキュリティ101」の用語説明
 q194	-
 q195	-
 q196	経済産業省「ASM導入ガイダンス」
