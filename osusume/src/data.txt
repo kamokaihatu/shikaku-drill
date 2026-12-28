@@ -38,6 +38,7 @@ ama2|musen,shumi|3|100|1|試|-|
 ama1|musen,shumi|4|200|1|試|-|
 haisen|musen,denki|1|30|0|試|-|配線の実技試験があります。
 hozen|denki|3|100|1|試|x:hozen2/d:denki,kikai/?|実務2年以上、3級の合格、または機械保全に関係する学科の卒業が必要です。
+hozenkikai|denki|3|150|1|試|x:hozen2/d:denki,kikai/?|実務2年以上、3級の合格、または機械保全に関係する学科の卒業が必要です。
 kadenadv|denki,keiei|2|60|1|試|-|
 teiatsu|denki,anzen|1|8|2|講|a18|特別教育です。学科のほかに実技もあります。18歳未満はこの業務に就けません。
 kouatsudenki|denki,anzen|1|12|1|講|a18|特別教育です。学科のほかに実技もあります。18歳未満はこの業務に就けません。
