@@ -41,3 +41,5 @@ kaitsu4|q175|gotou|2の6乗=64の説明で、正解は6ビットで正しい
 koutsu|q193|gotou|2の6乗=64の説明で、正解は6ビットで正しい
 hoshasen1|q182|gotou|距離の2乗で4倍、4分×4=16分で正しい
 python|q191|hint|deepcopyでaが変わらないことを問う問題で、初めの値が見えるのは出題の意図どおり
+keisoushi|q033|gotou|6,000L＝6m³で、単位を直した値として正しい
+keisoushi|q096|gotou|64個から2つを除くと62個で正しい
