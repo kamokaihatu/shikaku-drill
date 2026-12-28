@@ -389,7 +389,7 @@ function pick(){
 /* ===== 画面 ===== */
 var cur=null, sel=null, noteTxt="";
 function $(id){return document.getElementById(id);}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}).replace(/ ⏎ /g,"<br>").replace(/ {2}/g,"&nbsp;&nbsp;");}
 
 function renderHead(){
   var d=today(),n=0,ok=0;
