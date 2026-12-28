@@ -323,6 +323,7 @@ kouko|kanko,shumi|2|40|0|試|-|
 kimono|biyo,shumi|1|30|1|試|-|
 hoseki|biyo,shumi|1|20|0|試|-|
 neko|shumi|1|15|1|試|-|
+ohaka|shumi|2|40|1|試|?|2級は、お墓やお墓に関連する仕事をしている人が受けられます。実務の年数は問われません。1級は2級の合格者が受けられます。
 tori|shumi|1|20|0|試|-|
 bosai|shobo,shumi|1|20|1|試|-|
 kocha|shoku,shumi|1|20|1|試|-|
