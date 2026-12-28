@@ -226,6 +226,7 @@ chintai|fudosan|3|120|2|試|-|試験はだれでも受けられます。登録�
 kanteishi|fudosan|5|2500|1|試|-|短答式のあとに論文式と実務修習があります。
 gyosei|horitsu|4|700|3|試|-|
 sharoshi|roumu,horitsu|5|900|3|試|e:col/o:gyosei/x:roumu3/?|大学や短大、高専などの卒業か、行政書士試験の合格、または労務の実務3年以上などが必要です。専門学校は、年数と授業時間で決まります。
+carcon|fukushi,horitsu|3|200|3|試|?|仕事の選び方や働き方の相談に乗る国家資格です。国が認めた講習の修了か、3年以上の相談の経験などで受けられます。
 shoshi|horitsu,fudosan|5|3000|2|試|-|
 bijihou3|horitsu,jimu|2|40|1|試|-|
 bijihou2|horitsu,jimu|3|100|2|試|-|

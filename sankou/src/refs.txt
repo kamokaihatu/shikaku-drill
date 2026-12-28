@@ -430,7 +430,7 @@ FASS検定（経理・財務）
 @中央職業能力開発協会（ビジキャリ）|過去問 https://www.javada.or.jp/jigyou/gino/business/sample_test_r08e.html|教材 https://www.javada.or.jp/jigyou/gino/business/gakusyu.html
 ビジネス・キャリア検定
 @キャリアコンサルティング協議会／JCDA|過去問 https://www.career-shiken.org/learninfo/|過去問（JCDA） https://www.jcda-careerex.org/past/
-キャリアコンサルタント
+carcon
 @日本パブリックリレーションズ協会|公式 https://pr-shikaku.prsj.or.jp/reference|例題 https://pr-shikaku.prsj.or.jp/reference/sample_1st_exam
 PRプランナー
 @マウンハーフジャパン（貿易実務検定）|例題 https://www.boujitsu.com/introduction/questionstrend/qt-c/c2|教材 https://www.boujitsu.com/item/materials2

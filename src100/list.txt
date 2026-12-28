@@ -213,6 +213,7 @@ kanteishi|不動産鑑定士（短答式）|不動産
 gyosei|行政書士|法律・労務
 shoshi|司法書士|法律・労務
 sharoshi|社会保険労務士|法律・労務
+carcon|キャリアコンサルタント（学科）|法律・労務
 benrishi|弁理士（短答式）|法律・労務
 tsukan|通関士|法律・労務
 kaijidairi|海事代理士|法律・労務
