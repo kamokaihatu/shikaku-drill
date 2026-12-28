@@ -628,7 +628,7 @@ soutei|公式 https://farriers.or.jp/
 @日本動物葬儀霊園協会
 petsou|公式 https://ndsrk.org/director/
 @葬祭ディレクター技能審査協会|公式 https://www.sousai-director.jp/juken.html
-葬祭ディレクター
+sousai
 @日本ファッション教育振興協会|教材 https://www.fashion-edu.jp/books/
 ファッションビジネス能力検定
 @全国農業会議所|公式 https://www.nca.or.jp/support/general/kentei/|教材 https://www.nca.or.jp/archive/2026/20260605154848.html
