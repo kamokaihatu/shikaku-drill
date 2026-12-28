@@ -9,6 +9,25 @@ q034~サーバの内部で誤りが起きたことを示すステータスコー
 q035~HTTPのメソッドのうち、同じ要求を何度送っても、結果が同じになる（冪等）と決められていないものは|POST|GET|PUT|DELETE|POSTを再送すると、二重に登録されることがある。
 q036~ブラウザのキャッシュの扱いを指示するHTTPヘッダは|Cache-Control|Content-Type|User-Agent|Accept-Language|「no-store」を指定すると、保存しない。
 q037~外から読み込むスクリプトが改ざんされていないかを、ハッシュ値で確かめる属性は|integrity|async|defer|charset|サブリソース完全性（SRI）という。
+q073~HTTPのステータスコードで、200番台が表すものは|成功|転送（リダイレクト）|クライアントの誤り|サーバの誤り|300番台は転送、400番台はクライアント、500番台はサーバ。
+q074~認証が必要であることを示すステータスコードは|401|403|404|301|403は、権限がなくて拒まれたこと。
+q075~キャッシュの内容が変わっていないことを示すステータスコードは|304|302|200|206|中身を送り直さなくて済む。
+q076~一時的に別のURLへ移すことを示すステータスコードは|302|301|404|503|301は、恒久的な移動。
+q077~サーバが混雑や点検で、一時的に使えないことを示すステータスコードは|503|500|400|410|Retry-Afterで、再試行の目安を示せる。
+q078~HTTPのメソッドで、指定した資源を消すものは|DELETE|GET|POST|HEAD|HEADは、本体なしでヘッダだけを得る。
+q079~HTTPで、送る本文の種類（MIMEタイプ）を示すヘッダは|Content-Type|Accept|Host|User-Agent|Acceptは、受け取れる種類を伝えるもの。
+q080~HTMLのMIMEタイプは|text/html|text/plain|application/json|image/svg+xml|文字コードは「charset=UTF-8」のように付ける。
+q081~JSONのMIMEタイプは|application/json|text/html|text/css|application/xml|JavaScriptは、text/javascript。
+q082~HTTP/2の特徴は|1つの接続で、多くのやり取りを並行して行える|文字だけでやり取りする|TCPを使わない|必ず画像だけを送る|ヘッダも圧縮する。
+q083~HTTP/3が土台に使うものは|QUIC（UDPの上）|TCP|FTP|SMTP|接続の始まりが速く、パケットの損失に強い。
+q084~URL「https://example.com:8443/a/b?x=1#top」で、「8443」は|ポート番号|パス|クエリ|フラグメント|x=1がクエリ、topがフラグメント。
+q085~URLの「#top」の部分について、正しいものは|サーバには送られず、ブラウザが使う|サーバに必ず送られる|パスワードになる|暗号化の鍵になる|ページの中の場所を示す。
+q086~Cookieを、HTTPSの通信のときだけ送る属性は|Secure|HttpOnly|Path|Max-Age|HttpOnlyは、JavaScriptから読めなくする。
+q087~同じスキーム、ホスト、ポートの間だけ、データの読み取りを許すブラウザの決まりは|同一オリジンポリシー|コンテンツネゴシエーション|プリフライト|キープアライブ|ほかのオリジンに許すのは、CORS。
+q088~HTTPの認証で、IDとパスワードをBase64で送るだけの方式は|Basic認証|Digest認証|Bearer認証|証明書認証|暗号化ではないので、HTTPSと合わせて使う。
+q089~1つのIPアドレスで、ホスト名によっていくつものサイトを出し分ける仕組みは|名前ベースのバーチャルホスト|ロードバランサ|プロキシ|DNSSEC|Hostヘッダを使う。
+q090~Webの標準（HTML）の仕様を、今まとめている団体は|WHATWG|ISO|IEEE|ITU|W3Cと協力し、HTML Living Standardとして更新する。
+q091~ネットワークの遅れを小さくするため、画像などを利用者の近くから配る仕組みは|CDN|VPN|DNS|FTP|元のサーバの負担も減る。
 #HTML要素
 q006~HTML文書の最初に書く宣言は|<!DOCTYPE html>|<html5>|<?xml?>|<meta name="html" version="5">|標準モードで表示させる。
 q007~文字コードをUTF-8に指定する正しい書き方は|<meta charset="utf-8">|<charset utf-8>|<meta code="utf-8">|<encoding="utf-8">|headの中の、できるだけ早い位置に書く。
@@ -36,6 +55,56 @@ q048~フォームで、ファイルを送るときのenctypeの値は|multipart/
 q049~表で、見出しのセルを表す要素は|th|td|tr|thead|scope属性で、列と行のどちらの見出しかを示す。
 q050~画像の読み込みを、画面に近づくまで遅らせる指定は|loading="lazy"|decoding="sync"|hidden|preload="auto"|最初の表示が速くなる。
 q051~独自のデータを、要素に持たせる属性の書き方は|data-で始まる名前|x-で始まる名前|my_で始まる名前|数字で始まる名前|JavaScriptからは、datasetで読める。
+q092~HTML文書の、言語が日本語であることを示す書き方は|<html lang="ja">|<html ja>|<meta lang="ja">|<body language="ja">|読み上げや翻訳で使われる。
+q093~ブラウザのタブや、検索の結果に出る題名を書く要素は|title|h1|header|caption|head要素の中に1つ書く。
+q094~外部のCSSを読み込む正しい書き方は|<link rel="stylesheet" href="a.css">|<style src="a.css">|<css href="a.css">|<script href="a.css">|head要素の中に書く。
+q095~HTMLのコメントの書き方は|<!-- コメント -->|/* コメント */|// コメント|# コメント|/* */は、CSSのコメント。
+q096~終了タグを書かない「空要素」は|br|p|div|span|img、input、meta、linkなども空要素。
+q097~「&lt;」を書くと、画面に出る文字は|<|>|&|"|「&gt;」は>、「&amp;」は&。
+q098~まとまりの意味を特に持たない、ブロックの入れ物の要素は|div|section|article|main|文の中の一部には、spanを使う。
+q099~見出しを含む、文書の1つの章や節を表す要素は|section|div|span|b|単独で配れる内容なら、article。
+q100~ページや章の、最後の情報（著作権など）を表す要素は|footer|header|aside|nav|著者の連絡先は、address要素。
+q101~用語と説明の組の一覧を作る要素の組は|dl、dt、dd|ul、li|ol、li|table、tr、td|dtが用語、ddが説明。
+q102~番号付きの一覧を、5から始める属性は|start="5"|value="5-"|type="5"|from="5"|ol要素に付ける。逆順は、reversed。
+q103~長い引用の文を表す要素は|blockquote|q|cite|pre|短い引用はq。citeは作品の題名。
+q104~空白や改行を、書いたとおりに表示する要素は|pre|code|p|samp|プログラムを見せるときは、codeと合わせる。
+q105~プログラムのコードを表す要素は|code|kbd|var|mark|kbdは、キー入力を表す。
+q106~検索の結果などで、目立たせたい部分を表す要素は|mark|small|sub|u|smallは、注意書きなど。
+q107~取り消された内容を、編集の記録として表す要素は|del|ins|s|strike|追加した内容は、ins。
+q108~漢字に、ふりがなを付ける要素の組は|ruby、rt|dl、dt|small、sub|em、strong|対応しないとき用のかっこは、rp。
+q109~略語の、もとの言葉を示せる要素は|abbr（title属性）|dfn|cite|address|「<abbr title="World Wide Web">WWW</abbr>」。
+q110~表で、横に2つのセルをつなげる属性は|colspan="2"|rowspan="2"|cols="2"|merge="2"|縦につなげるのは、rowspan。
+q111~表の題名を付ける要素は|caption|title|thead|legend|legendは、fieldsetの題名。
+q112~表の見出しの行のまとまりを表す要素は|thead|th|tbody|tfoot|本体はtbody、合計などはtfoot。
+q113~フォームの、関係のある入力欄をまとめる要素は|fieldset|section|optgroup|datalist|題名は、legendで付ける。
+q114~いくつかの中から1つだけを選ばせる、inputのtypeは|radio|checkbox|text|range|同じname属性の値にして、組にする。
+q115~複数行の文を入力させる要素は|textarea|input type="text"|select|output|rowsとcolsで大きさを決める。
+q116~パスワードのように、入力した文字を隠すinputのtypeは|password|hidden|secret|text|hiddenは、欄そのものを表示しない。
+q117~数の範囲を、つまみを動かして選ぶinputのtypeは|range|number|color|tel|min、max、stepで範囲を決める。
+q118~入力欄に、薄い文字で例を表示する属性は|placeholder|value|title|label|ラベルの代わりにはしない。
+q119~入力の形を、正規表現で決める属性は|pattern|format|match|rule|「pattern="[0-9]{7}"」のように書く。
+q120~フォームの送信先のURLを決める属性は|action|method|target|name|送る方法は、method。
+q121~フォームのmethodがGETのとき、入力した内容は|URLの後ろに付いて送られる|本文に入って送られる|送られない|暗号化される|パスワードなどには向かない。
+q122~選択の一覧（プルダウン）を作る要素の組は|selectとoption|ulとli|datalistとlabel|inputとbutton|まとめる見出しは、optgroup。
+q123~ページを開いたとき、最初に入力できる状態にする属性は|autofocus|required|readonly|tabindex|1ページに1つにする。
+q124~入力した値は送られるが、変えられないようにする属性は|readonly|disabled|hidden|required|disabledの欄の値は、送られない。
+q125~フォームの送信のとき、入力の検証を行わないようにするform要素の属性は|novalidate|nocheck|autocomplete|formtarget|自分のスクリプトで調べるときに使う。
+q126~仕事の進み具合を棒で表す要素は|progress|meter|range|output|meterは、容量など、決まった範囲の量。
+q127~audio要素で、くり返し再生する属性は|loop|autoplay|muted|preload|autoplayは、自動の再生。
+q128~video要素に、再生の前に見せる画像を指定する属性は|poster|src|cover|thumb|字幕は、track要素で付ける。
+q129~いくつかの形式の動画や音声を、候補として並べる要素は|source|track|param|picture|上から順に、再生できるものが使われる。
+q130~別のWebページを、ページの中に埋め込む要素は|iframe|embedlink|object|frame|sandbox属性で、できることを制限できる。
+q131~img要素に、widthとheightを書いておく利点は|読み込みの途中で、表示がずれにくい|画像の容量が減る|画像が暗号化される|代わりの文になる|場所を先に取っておける。
+q132~飾りだけで意味のない画像のalt属性は|alt=""（空にする）|書かない|alt="画像"|alt="飾りの画像です"|読み上げで飛ばされる。
+q133~「target="_blank"」のリンクで、開いたページから元のページを操作させない指定は|rel="noopener"|rel="nofollow"|rel="next"|rel="author"|今のブラウザの多くは、自動でこの扱いにする。
+q134~電話をかけるリンクの書き方は|<a href="tel:0312345678">|<a phone="0312345678">|<a href="call:0312345678">|<tel>0312345678</tel>|メールは、mailto:。
+q135~script要素の、deferとasyncの違いで正しいものは|deferは、書いた順に、解析の後で実行する|asyncは、必ず書いた順に実行する|deferは、解析を止める|違いはない|asyncは、読み込めたものから実行する。
+q136~スクリプトが使えないときの、代わりの内容を書く要素は|noscript|nojs|template|slot|検索や、古い環境への配慮に使う。
+q137~読み上げソフトなどに、要素の役割を伝えるWAI-ARIAの属性は|role|class|style|rel|まず、意味に合うHTMLの要素を使うのが基本。
+q138~見えるラベルのないボタンに、読み上げ用の名前を付ける属性は|aria-label|aria-hidden|alt|data-label|aria-hidden="true"は、読み上げから外す。
+q139~SNSで共有したときの、題名や画像を指定する仕組みは|OGP（og:titleなど）|RSS|favicon|sitemap|meta要素のproperty属性で書く。
+q140~検索の結果などに出る、ページの説明の文を書く要素は|<meta name="description" content="…">|<description>|<title>|<meta name="keywords">|head要素の中に書く。
+q141~同じ内容のURLがいくつかあるとき、正規のURLを伝える書き方は|<link rel="canonical" href="…">|<link rel="alternate" href="…">|<meta name="robots">|<base href="…">|検索エンジンに伝わる。
 #CSS
 q018~詳細度が最も高いセレクタは|#menu|.menu|nav|*|ID、クラス、要素の順。インラインのstyleは、さらに優先される。
 q019~子要素（直下）だけを選ぶ書き方は|ul > li|ul li|ul + li|ul ~ li|空白は子孫、+は直後の兄弟、~は後の兄弟。
@@ -59,6 +128,52 @@ q061~要素の前に、内容を作って加える擬似要素は|::before|:focu
 q062~要素を表示せず、場所も空けない指定は|display: none|visibility: hidden|opacity: 0|z-index: -1|visibility: hiddenでは、場所は残る。
 q063~CSSの変数（カスタムプロパティ）を使う書き方は|var(--main)|$main|@main|calc(main)|「--main: #06c;」のように、2つのハイフンで始まる名前で決める。
 q064~2つの状態の間を、なめらかに変化させるプロパティは|transition|transform|display|content|キーフレームを使う動きはanimation。
+q142~class="box"の要素を選ぶセレクタは|.box|#box|box|*box|#は、idを選ぶ。
+q143~「div p」のセレクタが選ぶものは|divの中にある、すべてのp|divの直下のpだけ|divとpの両方|divのすぐ後のp|直下だけは「div > p」、両方は「div, p」。
+q144~「h2 ~ p」のセレクタが選ぶものは|h2の後ろにある、同じ親のp|h2のすぐ後ろのpだけ|h2の中のp|h2より前のp|すぐ後ろだけは「h2 + p」。
+q145~属性がtarget="_blank"のリンクを選ぶセレクタは|a[target="_blank"]|a.target|a:target|a#_blank|「^=」は始まり、「$=」は終わりが合うもの。
+q146~セレクタ「ul li.on」の詳細度を（ID、クラス、要素）で表すと|(0, 1, 2)|(0, 2, 1)|(1, 0, 2)|(0, 1, 1)|クラスが1つ、要素が2つ。
+q147~詳細度が最も高いものは|#a p|.a .b .c|div p.a.b|ul li a:hover|IDが1つでもあると、クラスより強い。
+q148~「:where(#a)」の詳細度は|0|IDの1つ分|クラスの1つ分|要素の1つ分|「:is()」は、中の最も高いものになる。
+q149~同じ詳細度の指定が2つあるとき、使われるのは|後に書いたほう|先に書いたほう|短いほう|両方の平均|!importantは、ふつうの指定より優先される。
+q150~親の値を、子が自動で受け継ぐプロパティは|color|border|margin|width|文字の色や大きさは受け継ぎ、余白や枠は受け継がない。
+q151~親の値を強制的に受け継がせる値は|inherit|initial|unset-all|auto|initialは、決められた初めの値にする。
+q152~box-sizingがborder-boxで、widthが200px、左右のpaddingが20pxずつ、borderが5pxずつのとき、内容の幅は|150px|200px|250px|160px|枠と余白を引いた残り。
+q153~box-sizingがcontent-boxで、widthが300px、左右のpaddingが20pxずつ、borderが5pxずつのとき、枠までの幅は|350px|300px|325px|250px|内容の幅に、余白と枠を加える。
+q154~縦に並んだ2つのブロックの、下のmargin 30pxと上のmargin 20pxの間は|30px|50px|20px|10px|縦のmarginは重なり、大きいほうになる。
+q155~「margin: 10px 20px 30px 40px」の、右の余白は|20px|10px|30px|40px|上、右、下、左の順。
+q156~「padding: 10px 20px」の意味は|上下が10px、左右が20px|左右が10px、上下が20px|上が10px、下が20px|左が10px、右が20px|値が2つのとき。
+q157~幅の決まったブロックを、左右の中央に置く書き方は|margin: 0 auto|text-align: center|float: center|padding: auto|text-alignは、中の文字などの位置。
+q158~要素の外側に影を付けるプロパティは|box-shadow|text-shadow|outline|filter-shadow|text-shadowは、文字の影。
+q159~角を丸くするプロパティは|border-radius|border-round|corner|outline-offset|50％にすると、正方形は円になる。
+q160~画面の幅の半分を表す値は|50vw|50vh|50em|50rem|vhは、画面の高さをもとにする。
+q161~文字の大きさが20pxで、line-height: 1.5のとき、行の高さは|30px|21.5px|15px|1.5px|単位なしの値は、その要素の文字の大きさに掛ける。
+q162~親の幅が960pxのとき、width: 25%の要素の幅は|240px|250px|25px|384px|960×0.25。
+q163~文字の太さを決めるプロパティは|font-weight|font-style|text-decoration|font-variant|斜体は、font-style。
+q164~リンクの下線を消す指定は|text-decoration: none|font-style: none|underline: off|text-line: none|下線は、リンクと分かる大切な手がかりなので注意する。
+q165~「rgba(0, 0, 0, 0.5)」の0.5が表すものは|不透明の度合い|明るさ|青の強さ|線の太さ|0が透明、1が不透明。
+q166~「#ff0000」が表す色は|赤|緑|青|黄|2桁ずつ、赤、緑、青の強さ。
+q167~要素を見えなくするが、場所は残す指定は|visibility: hidden|display: none|opacity: none|overflow: hidden|display: noneは、場所も空けない。
+q168~要素を、もとの位置を基準にずらす指定は|position: relative|position: static|position: fixed|float: left|もとの場所は、空いたまま残る。
+q169~スクロールの途中まで一緒に動き、決めた位置で止まる指定は|position: sticky|position: fixed|position: absolute|position: relative|topなどの値を合わせて書く。
+q170~重なる順を決めるプロパティは|z-index|order|layer|stack|大きいほうが手前になる。
+q171~floatの回り込みを止めるプロパティは|clear|break|stop|position|clear: both で、左右とも止める。
+q172~内容が枠からあふれたとき、必要なときだけスクロールさせる指定は|overflow: auto|overflow: visible|overflow: hidden|overflow: clip|hiddenは、あふれた分を隠す。
+q173~Flexboxを使うため、親の要素に書くものは|display: flex|float: flex|position: flex|align: flex|子の要素が、横に並ぶ。
+q174~Flexboxで、縦に並べる指定は|flex-direction: column|flex-wrap: wrap|align-items: column|justify-content: column|既定は、row（横）。
+q175~Flexboxの子の要素を、余った幅いっぱいに同じ割合で広げる指定は|flex: 1|flex: none|order: 1|flex-shrink: 0|flex-growが1になる。
+q176~Flexboxの両端に寄せ、間を等しく空ける指定は|justify-content: space-between|align-items: stretch|justify-content: center|align-content: start|両端にも空けるのは、space-around や space-evenly。
+q177~幅620pxのGridに「1fr 1fr 1fr」の3列、間（gap）が10pxのとき、1列の幅は|200px|206px|210px|190px|(620-20)÷3。
+q178~Gridで、要素の列の範囲を「1本目の線から3本目の線まで」とする書き方は|grid-column: 1 / 3|grid-row: 1 / 3|grid-gap: 1 3|column-count: 3|2列分の幅になる。
+q179~「repeat(auto-fit, minmax(200px, 1fr))」の働きは|幅に合わせ、入るだけの列を自動で作る|必ず200列を作る|2行だけを作る|幅を200pxに固定する|メディアクエリなしで、列の数が変わる。
+q180~最初の子の要素だけを選ぶ擬似クラスは|:first-child|::first-line|:nth-child(even)|:root|最後は、:last-child。
+q181~キーボードなどで選ばれている要素を表す擬似クラスは|:focus|:hover|:visited|:checked|見やすい枠を消さないことが大切。
+q182~計算で値を決めるCSSの関数は|calc()|sum()|eval()|math()|「calc(100% - 40px)」のように使う。
+q183~「clamp(16px, 4vw, 24px)」で、4vwが30pxのときの値は|24px|30px|16px|20px|最小、すすめる値、最大の順。最大で止まる。
+q184~アニメーションの、途中の状態を決める書き方は|@keyframes|@media|@import|@font-face|animation-nameで、名前を指定する。
+q185~「transform: rotate(45deg)」の働きは|時計回りに45度回す|45px右に動かす|45％に縮める|45度の色に変える|移動はtranslate、拡大はscale。
+q186~サーバに置いた文字の形（Webフォント）を使うための書き方は|@font-face|@import-font|@charset|@page|font-familyとsrcを書く。
+q187~印刷のときだけ使うCSSの書き方は|@media print|@page screen|@print|media: paper|見せたくないメニューを消すなど。
 #レスポンシブ・API
 q027~スマートフォンで、幅を端末に合わせるためのmeta要素の名前は|viewport|description|robots|refresh|content="width=device-width, initial-scale=1"。
 q028~ブラウザに、キーと値を、期限なしで保存するものは|localStorage|sessionStorage|Cookie|IndexedDBだけ|sessionStorageは、タブを閉じると消える。
@@ -74,3 +189,17 @@ q069~スクリプトで、画素の単位の図形を描く要素は|canvas|svg|
 q070~利用者の現在地を得るAPIは|Geolocation API|History API|File API|Fullscreen API|利用者の許可が必要。
 q071~JavaScriptで、サーバから非同期にデータを得る、今の標準の関数は|fetch()|alert()|parseInt()|setTimeout()|Promiseを返す。
 q072~サーバからブラウザへ、一方向に続けて知らせを送るAPIは|Server-Sent Events|WebSocket|Web Workers|Drag and Drop|ブラウザではEventSourceを使う。双方向ならWebSocket。
+q188~利用者が、暗い画面の設定にしているかを調べるメディア特性は|prefers-color-scheme: dark|color-gamut|orientation|dark-mode: on|動きを減らす設定は、prefers-reduced-motion。
+q189~画面が横長のときだけ使うメディア特性は|orientation: landscape|orientation: portrait|width: long|aspect: wide|縦長は、portrait。
+q190~画面の幅が768px以上のときに使う書き方は|@media (min-width: 768px)|@media (max-width: 768px)|@media (width: 768px)|@media screen and 768px|「min-width」は、これ以上という意味。
+q191~画像を、親の幅からはみ出さず、比率を保って縮める指定は|max-width: 100%; height: auto|width: 100px|height: 100%|min-width: 100%|レスポンシブの基本の書き方。
+q192~img要素で、画面の細かさに合わせて違う大きさの画像を候補にする属性は|srcset|alt|usemap|loading|sizesと合わせ、ブラウザが選ぶ。
+q193~PCとスマートフォンで、同じHTMLを使い、CSSで見た目を変える作り方は|レスポンシブWebデザイン|アダプティブ配信|ユーザーエージェントの振り分け|フレーム分割|URLが1つで済む。
+q194~Web Storage（localStorage）に保存できる値の型は|文字列|オブジェクトそのもの|関数|画像の要素|オブジェクトは、JSONの文字列にして保存する。
+q195~localStorageに、パスワードなどを保存しないほうがよい理由は|同じサイトのスクリプトから読めるため|1日で消えるため|文字が使えないため|毎回サーバに送られるため|XSSがあると、盗まれるおそれがある。
+q196~ページの「戻る」の履歴を、読み込み直しなしで加えるAPIは|History API（pushState）|Fetch API|Notification API|File API|1つのページで作るアプリで使う。
+q197~利用者が選んだファイルの中身を、ブラウザで読むAPIは|File API|Geolocation API|Web Audio API|Push API|サーバに送る前に、画像を見せるなど。
+q198~要素が画面に入ったかどうかを知らせるAPIは|Intersection Observer|Mutation Observer|Web Workers|Battery API|画像の遅れた読み込みなどに使う。
+q199~ブラウザどうしで、映像や音声を直接やり取りする技術は|WebRTC|WebSocket|SSE|WebGL|テレビ会議などに使われる。
+q200~拡大しても粗くならない、線や形で画像を表すXMLの形式は|SVG|JPEG|PNG|WebP|CSSやスクリプトで、色や形を変えられる。
+q201~位置情報やカメラなどのAPIが、ふつう動く条件は|HTTPSのページで、利用者が許したとき|どのページでも自動で|HTTPのページだけ|検索の結果からだけ|安全な接続でないと使えないものが多い。
