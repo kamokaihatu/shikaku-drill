@@ -128,6 +128,7 @@ shobo#toku|shobo|4|120|0|試|o4:shobo#kou1~shobo#kou2~shobo#kou3;shobo#kou4;shob
 kenchikushi1|kenchiku|5|1200|3|試|o:kenchikushi2,setsubishi/e:sen+d:kenchiku/?|大学や短大、高専などで決められた建築の科目を修めた人か、2級建築士、建築設備士が受けられます。登録には実務経験も必要です。
 kenchikushi2|kenchiku|4|700|3|試|o:setsubishi/e:hs+d:kenchiku/x:kenchiku7/?|学校で決められた建築の科目を修めた人か、建築の実務が7年以上ある人、建築設備士が受けられます。
 mokuzo|kenchiku|3|500|0|試|o:setsubishi/e:hs+d:kenchiku/x:kenchiku7/?|学校で決められた建築の科目を修めた人か、建築の実務が7年以上ある人、建築設備士が受けられます。
+kawara|kenchiku|2|100|1|試|?|瓦屋根を葺く技能の国家検定です。実務2年以上か、3級の合格などが必要です。実技もあります。
 setsubishi|kenchiku,denki,mizu,biru|4|400|1|試|o:denkiseko1,kankoji1,denken2,denken3,kenchikushi1+x:denki2/o:denkiseko1,kankoji1,denken2,denken3,kenchikushi1+x:setsubi2/e:univ+d:kenchiku,kikai,denki+x:denki2/e:univ+d:kenchiku,kikai,denki+x:setsubi2/e:col+d:kenchiku,kikai,denki+x:denki4/e:col+d:kenchiku,kikai,denki+x:setsubi4/e:hs+d:kenchiku,kikai,denki+x:denki6/e:hs+d:kenchiku,kikai,denki+x:setsubi6/x:denki9/x:setsubi9/?|1級の電気工事や管工事の施工管理技士、電気主任技術者、1級建築士は、建築設備の実務が2年以上で受けられます。ほかに学歴と実務、または実務9年以上でも受けられます。
 kenseko2|kenchiku|2|100|2|試|a17|一次検定は、年度末の時点で17歳以上なら受けられます。二次検定には実務経験が必要です。
 kenseko1|kenchiku|3|250|3|試|a19|一次検定は、年度末の時点で19歳以上なら受けられます。二次検定には実務経験が必要です。
