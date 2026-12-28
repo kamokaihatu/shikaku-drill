@@ -3,14 +3,14 @@ q002	計算
 q003	計算
 q004	Wikipedia「NANDゲート」（2022年4月版）
 q005	計算
-q006	-
-q007	-
+q006	Wikipedia「バイポーラトランジスタ」（2022年4月版）
+q007	Wikipedia「ツイストペアケーブル」（2022年4月版）
 q008	-
 q009	Wikipedia「インピーダンス整合」（2022年4月版）
 q010	Wikipedia「デジタルオーディオ」（2022年4月版）
 q011	計算
 q012	-
-q013	-
+q013	Wikipedia「光ファイバー」（2022年4月版）
 q014	Wikipedia「光波長多重通信」（2022年4月版）
 q015	計算
 q016	計算
@@ -27,19 +27,19 @@ q026	Wikipedia「ド・モルガンの法則」（2022年4月版）
 q027	Wikipedia「排他的論理和」（2022年4月版）
 q028	-
 q029	Wikipedia「ツェナーダイオード」（2022年4月版）
-q030	-
+q030	Wikipedia「フォトダイオード」（2022年4月版）
 q031	Wikipedia「標本化」（2022年4月版）
 q032	Wikipedia「アナログ-デジタル変換回路」（2022年4月版）
 q033	Wikipedia「時分割多重化」（2022年4月版）
 q034	Wikipedia「位相偏移変調」（2022年4月版）
-q035	-
+q035	Wikipedia「光ファイバー」（2022年4月版）
 q036	-
 q037	計算
 q038	計算
 q039	計算
 q040	計算
-q041	-
-q042	-
+q041	Wikipedia「N型半導体」（2022年4月版）
+q042	Wikipedia「ダイオード」（2022年4月版）
 q043	計算
 q044	計算
 q045	Wikipedia「分布定数回路」（2022年4月版）
@@ -50,13 +50,13 @@ q049	-
 q050	Wikipedia「IPv4」（2022年4月版）
 q051	Wikipedia「ネットワークアドレス変換」（2022年4月版）
 q052	Wikipedia「ネットワーク層」（2022年4月版）
-q053	-
+q053	Wikipedia「Power over Ethernet」（2022年4月版）
 q054	Wikipedia「ギガビット・イーサネット」（2022年4月版）
 q055	Wikipedia「Session Initiation Protocol」（2022年4月版）
-q056	-
+q056	Wikipedia「ジッター」（2022年4月版）
 q057	-
 q058	-
-q059	-
+q059	アンリツ「OTDRの基礎技術」 Vol.9 7頁
 q060	計算
 q061	計算
 q062	計算
@@ -64,18 +64,18 @@ q063	計算
 q064	-
 q065	Wikipedia「Address Resolution Protocol」（2022年4月版）
 q066	Wikipedia「MACアドレス」（2022年4月版）
-q067	-
+q067	Wikipedia「User Datagram Protocol」（2022年4月版）
 q068	Wikipedia「ダイナミックドメインネームシステム」（2022年4月版）
-q069	-
+q069	Wikipedia「HTTPS」（2022年4月版）
 q070	Wikipedia「Virtual Local Area Network」（2022年4月版）
 q071	-
 q072	Wikipedia「媒体アクセス制御」（2022年4月版）
 q073	Wikipedia「トランスポート層」（2022年4月版）
 q074	-
-q075	-
+q075	Wikipedia「FTTH」（2022年4月版）
 q076	Wikipedia「受動光ネットワーク」（2022年4月版）
-q077	-
-q078	-
+q077	Wikipedia「IEEE 802.11」（2022年4月版）
+q078	Wikipedia「Wi-Fi Protected Access」（2022年4月版）
 q079	-
 q080	Wikipedia「Power over Ethernet」（2022年4月版）
 q081	-
@@ -84,9 +84,9 @@ q083	Wikipedia「Real-time Transport Protocol」（2022年4月版）
 q084	-
 q085	Wikipedia「非武装地帯 (コンピュータセキュリティ)」（2022年4月版）
 q086	Wikipedia「DoS攻撃」（2022年4月版）
-q087	-
+q087	Wikipedia「フィッシング (詐欺)」（2022年4月版）
 q088	Wikipedia「公開鍵暗号」（2022年4月版）
-q089	-
+q089	Wikipedia「デジタル署名」（2022年4月版）
 q090	-
 q091	-
 q092	-
@@ -165,14 +165,14 @@ q164	不正アクセス行為の禁止等に関する法律3条・11条
 q165	不正アクセス行為の禁止等に関する法律5条
 q166	不正アクセス行為の禁止等に関する法律8条
 q167	Wikipedia「光通信工学」（2022年4月版）
-q168	-
+q168	Wikipedia「光増幅器」（2022年4月版）
 q169	-
-q170	-
+q170	Wikipedia「アバランシェフォトダイオード」（2022年4月版）
 q171	計算
 q172	計算
-q173	-
-q174	-
-q175	-
+q173	Wikipedia「ガードインターバル」（2022年4月版）
+q174	Wikipedia「符号誤り率」（2022年4月版）
+q175	Wikipedia「前方誤り訂正」（2022年4月版）
 q176	計算
 q177	計算
 q178	Wikipedia「Open Shortest Path First」（2022年4月版）
@@ -191,9 +191,9 @@ q192	-
 q193	-
 q194	Wikipedia「ハンドオーバー」（2022年4月版）
 q195	Wikipedia「MIMO」（2022年4月版）
-q196	-
+q196	Wikipedia「ダイバーシティ」（2022年4月版）
 q197	-
-q198	-
+q198	Wikipedia「Quality of Service」（2022年4月版）
 q199	Wikipedia「マルチキャスト」（2022年4月版）
 q200	Wikipedia「Time to live」（2022年4月版）
 q201	計算
@@ -201,9 +201,9 @@ q202	計算
 q203	Wikipedia「故障率曲線」（2022年4月版）
 q204	-
 q205	Wikipedia「フェイルソフト」（2022年4月版）
-q206	-
+q206	Wikipedia「無停電電源装置」（2022年4月版）
 q207	-
-q208	-
+q208	Wikipedia「情報セキュリティ」（2022年4月版）
 q209	計算
 q210	計算
 q211	計算
@@ -212,20 +212,20 @@ q213	計算
 q214	-
 q215	-
 q216	Wikipedia「RASIS」（2022年4月版）
-q217	-
+q217	Wikipedia「可用性」（2022年4月版）
 q218	-
 q219	-
 q220	Wikipedia「無停電電源装置」（2022年4月版）
-q221	-
+q221	Wikipedia「情報セキュリティ」（2022年4月版）
 q222	Wikipedia「多要素認証」（2022年4月版）
 q223	Wikipedia「特性要因図」（2022年4月版）
-q224	-
+q224	Wikipedia「クリティカルパス法」（2022年4月版）
 q225	Wikipedia「レイリー散乱」（2022年4月版）
 q226	Wikipedia「光通信工学」（2022年4月版）
 q227	-
 q228	計算
 q229	計算
-q230	-
+q230	Wikipedia「光増幅器」（2022年4月版）
 q232	-
 q233	-
 q234	計算
@@ -236,37 +236,37 @@ q238	-
 q239	-
 q240	-
 q241	-
-q242	-
+q242	Wikipedia「分布定数回路」（2022年4月版）
 q243	-
 q244	Wikipedia「洞道」（2022年4月版）
 q245	Wikipedia「電線類地中化」（2022年4月版）
 q246	-
 q247	-
-q248	-
+q248	計算で確認
 q249	-
 q250	-
 q251	-
 q252	-
 q253	-
 q254	-
-q255	-
+q255	Wikipedia「マンホール」（2022年4月版）
 q256	Wikipedia「小口径管推進工法」（2022年4月版）
 q257	-
 q258	-
 q259	-
 q260	-
-q261	-
+q261	Wikipedia「クマゼミ」（2022年4月版）
 q262	-
 q263	-
 q264	-
-q265	-
-q266	-
-q267	-
+q265	アンリツ「OTDRの基礎技術」 Vol.10 8〜9頁
+q266	アンリツ「OTDRの基礎技術」 Vol.10 8〜9頁
+q267	計算で確認
 q268	計算
 q269	Wikipedia「故障率曲線」（2022年4月版）
 q270	酸素欠乏症等防止規則3条・5条
-q271	-
-q272	-
+q271	アンリツ「OTDRの基礎技術」 Vol.9 7頁
+q272	アンリツ「OTDRの基礎技術」 Vol.11 6頁
 q273	-
 q274	-
 q275	-
