@@ -60,7 +60,8 @@ kadenadv
 tokushu|案内 https://www.eei.or.jp/specific/
 ninteidenki|案内 https://www.eei.or.jp/faq/
 @日本内燃力発電設備協会|公式 https://nega.or.jp/business/01.html|案内 https://nega.or.jp/juken/pdf/tebiki_shinki_R8.pdf
-自家用発電設備専門技術者;可搬形発電設備専門技術者
+jikahatsu
+可搬形発電設備専門技術者
 @日本計装工業会|公式 https://www.keiso.or.jp/|教材 https://www.keiso.or.jp/syoseki_subete/
 計装士（1級・2級）|過去問（実地） https://www.keiso.or.jp/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e8%a8%88%e8%a3%85%e5%a3%ab%e5%ae%9f%e5%9c%b0%e8%a9%a6%e9%a8%93%e8%a9%a6%e9%a8%93%e5%95%8f%e9%a1%8c%e5%85%ac%e8%a1%a8/
 @消防試験研究センター|公式 https://www.shoubo-shiken.or.jp/
