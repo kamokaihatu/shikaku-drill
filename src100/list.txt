@@ -121,6 +121,7 @@ sokuryoshi|測量士|建設・測量
 chosashi|土地家屋調査士|建設・測量
 gijutsudenki|技術士第1次試験（電気電子部門）|建設・測量
 gijutsukensetsu|技術士第1次試験（建設部門）|建設・測量
+gijutsukikai|技術士第1次試験（機械部門）|建設・測量
 sekisan|建築積算士|建設・測量
 sekimen|建築物石綿含有建材調査者|建設・測量
 interior|インテリアコーディネーター|建設・測量

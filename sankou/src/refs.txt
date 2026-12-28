@@ -205,7 +205,8 @@ sokuryoshi
 @日本技術士会|過去問 https://www.engineer.or.jp/c_categories/index02021.html
 gijutsudenki
 gijutsukensetsu
-技術士第1次試験（電気電子部門以外）
+gijutsukikai
+技術士第1次試験（電気電子・建設・機械部門以外）
 @インテリア産業協会|公式 https://www.interior.or.jp/examination/ic/overview/
 interior
 @インテリア産業協会（キッチン）|公式 https://www.interior.or.jp/examination-ks/|過去問 https://www.interior.or.jp/document/KSgakka_kakomon_20251110.pdf
