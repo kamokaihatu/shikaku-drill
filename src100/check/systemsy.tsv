@@ -1,70 +1,70 @@
-q001	-
-q002	-
+q001	Microsoft Learn教材 spec-driven-development-github-spec-kit-enterprise-developers/5-write-effective-spec-file
+q002	Microsoft .NETアーキテクチャガイド cloud-native/definition
 q003	-
 q004	-
-q005	-
-q006	-
+q005	Microsoft .NETアーキテクチャガイド microservices/data-sovereignty-per-microservice
+q006	Microsoft .NETアーキテクチャガイド cloud-native/relational-vs-nosql-data
 q007	-
-q008	-
+q008	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
 q009	-
-q010	-
-q011	-
-q012	-
+q010	Microsoft Learn教材 design-data-storage-solution-for-relational-data/5-recommend-database-scalability
+q011	Microsoft Learn教材 understand-concurrency-postgresql/3-understand-isolation-levels
+q012	PostgreSQL公式文書 backup
 q013	計算
 q014	計算
 q015	-
 q016	-
-q017	-
-q018	-
-q019	-
-q020	-
-q021	-
+q017	Microsoft .NETアーキテクチャガイド microservices/docker-defined
+q018	Kubernetes公式文書 concepts/_index
+q019	MDN Web Docs glossary/cdn
+q020	Microsoft Learn教材 introduction-to-secure-devops/1-introduction
+q021	Microsoft .NETアーキテクチャガイド cloud-native/devops
 q022	-
-q023	-
+q023	Microsoft .NETアーキテクチャガイド maui/unit-testing
 q024	-
 q025	-
-q026	-
-q027	-
-q028	-
+q026	Kubernetes公式文書 concepts/deployment
+q027	Azure公式文書 bicep/bicep
+q028	Microsoft Learn教材 operate-with-devops/6-explore-resiliency-with-site-reliability-engineering
 q029	-
-q030	-
+q030	Kubernetes公式文書 concepts/observability
 q031	-
 q032	-
 q033	-
-q034	-
-q035	-
-q036	-
-q037	-
-q038	-
+q034	Microsoft .NETアーキテクチャガイド cloud-native/distributed-data
+q035	Microsoft .NETアーキテクチャガイド cloud-native/distributed-data
+q036	Microsoft .NETアーキテクチャガイド cloud-native/infrastructure-as-code
+q037	MDN Web Docs web/http/reference/methods/get
+q038	Microsoft .NETアーキテクチャガイド cloud-native/infrastructure-resiliency-azure
 q039	計算
 q040	計算
 q041	計算
 q042	計算
-q043	-
+q043	Microsoft Learn教材 understand-concurrency-postgresql/3-understand-isolation-levels
 q044	-
 q045	-
-q046	-
+q046	Microsoft .NETアーキテクチャガイド cloud-native/scale-containers-serverless
 q047	計算
-q048	-
+q048	Azure公式文書 shared/shared
 q049	-
-q050	-
-q051	-
-q052	-
+q050	Microsoft .NETアーキテクチャガイド cloud-native/infrastructure-resiliency-azure
+q051	Microsoft .NETアーキテクチャガイド maui/authentication-and-authorization
+q052	Microsoft Learn教材 describe-how-git-manages-source-control/5-explain-function-intermediate-git-commands
 q053	計算
 q054	-
-q055	-
+q055	Microsoft Learn教材 introduction-to-devops/3-explore-devops-journey
 q056	-
-q057	-
+q057	Microsoft Learn教材 deliver-with-devops/4-explore-progressive-exposure-techniques
 q058	計算
-q059	-
-q060	-
+q059	Microsoft Learn教材 operate-with-devops/6-explore-resiliency-with-site-reliability-engineering
+q060	Microsoft Learn教材 manage-alerts-blameless-retrospectives-just-culture/1-introduction
 q061	PostgreSQL 16で実行
 q062	PostgreSQL 16 公式文書 ref/select
 q063	PostgreSQL 16 公式文書 ref/select
 q064	PostgreSQL 16 公式文書 func
 q065	PostgreSQL 16で実行
 q066	PostgreSQL 16 公式文書 queries
-q067	-
+q067	PostgreSQL公式文書 advanced
 q068	PostgreSQL 16で実行
 q069	PostgreSQL 16で実行
 q070	PostgreSQL 16 公式文書 func
@@ -75,7 +75,7 @@ q074	-
 q075	-
 q076	-
 q077	PostgreSQL 16 公式文書 indices
-q078	-
+q078	PostgreSQL公式文書 indices
 q079	PostgreSQL 16で実行
 q080	PostgreSQL 16で実行
 q081	PostgreSQL 16 公式文書 dml
@@ -85,7 +85,7 @@ q084	PostgreSQL 16で実行
 q085	PostgreSQL 16 公式文書 indices
 q086	計算
 q087	計算
-q088	-
+q088	PostgreSQL公式文書 mvcc
 q089	-
 q090	計算
 q091	計算
@@ -102,38 +102,38 @@ q101	MDN Web Docs glossary/cors
 q102	IPA「安全なウェブサイトの作り方」改訂第7版
 q103	-
 q104	フィッシング対策協議会「フィッシングレポート2024」
-q105	-
-q106	-
-q107	-
+q105	Microsoft Learn教材 explore-authentication
+q106	Microsoft .NETアーキテクチャガイド maui/authentication-and-authorization
+q107	Microsoft Learn教材 manage-security-controls-identity-access/14-microsoft-entra-pass-through-authentication
 q108	-
-q109	-
+q109	Microsoft Learn教材 describe-azure-identity-access-security/7-describe-zero-trust-model
 q110	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
-q111	-
-q112	-
+q111	Microsoft Learn教材 describe-azure-identity-access-security/8-describe-defense-depth
+q112	Kubernetes公式文書 concepts/cloud-native-security
 q113	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
 q114	-
 q115	-
 q116	-
-q117	-
+q117	Microsoft Learn教材 introduction-to-devops/3-explore-devops-journey
 q118	-
 q119	-
 q120	-
 q121	-
-q122	-
-q123	-
-q124	-
-q125	-
-q126	-
-q127	-
-q128	-
-q129	-
-q130	-
-q131	-
-q132	-
-q133	-
+q122	Microsoft .NETアーキテクチャガイド cloud-native/leverage-containers-orchestrators
+q123	Microsoft .NETアーキテクチャガイド microservices/communication-in-microservice-architecture
+q124	Microsoft .NETアーキテクチャガイド microservices/direct-client-to-microservice-communication-versus-the-api-gateway-pattern
+q125	Microsoft .NETアーキテクチャガイド cloud-native/service-to-service-communication
+q126	Microsoft .NETアーキテクチャガイド cloud-native/distributed-data
+q127	Microsoft .NETアーキテクチャガイド modern-web-apps-azure/common-web-application-architectures
+q128	MDN Web Docs glossary/mvc
+q129	Microsoft .NETアーキテクチャガイド microservices/domain-events-design-implementation
+q130	Microsoft Learn教材 design-resilient-code-interfaces/2-examine-interface-designs
+q131	Microsoft .NETアーキテクチャガイド modern-web-apps-azure/architectural-principles
+q132	Microsoft .NETアーキテクチャガイド maui/dependency-injection
+q133	Microsoft .NETアーキテクチャガイド microservices/integration-event-based-microservice-communications
 q134	-
-q135	-
-q136	-
+q135	Microsoft Learn教材 explore-package-dependencies/6-decompose-your-system
+q136	Microsoft Learn教材 explore-package-dependencies/6-decompose-your-system
 q137	-
 q138	-
 q139	-
@@ -144,46 +144,46 @@ q143	計算
 q144	計算
 q145	計算
 q146	-
-q147	-
-q148	-
+q147	Microsoft Learn教材 improve-code-performance-github-copilot-agent/2-examine-performance-profiling-code-efficiency
+q148	PostgreSQL公式文書 high-availability
 q149	-
-q150	-
-q151	-
+q150	PostgreSQL公式文書 ref/prepare_transaction
+q151	Microsoft .NETアーキテクチャガイド maui/accessing-remote-data
 q152	-
 q153	-
-q154	-
-q155	-
-q156	-
-q157	-
-q158	-
+q154	Microsoft .NETアーキテクチャガイド cloud-native/relational-vs-nosql-data
+q155	MDN Web Docs web/api/websockets_api
+q156	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
+q157	Kubernetes公式文書 concepts/job
+q158	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
 q159	-
-q160	-
+q160	Kubernetes公式文書 concepts/cloud-controller
 q161	計算
 q162	計算
-q163	-
+q163	Microsoft Learn教材 describe-cost-management-azure/7-describe-purpose-of-tags
 q164	-
 q165	-
-q166	-
+q166	Kubernetes公式文書 concepts/_index
 q167	-
-q168	-
+q168	Microsoft Learn教材 configure-provision-environments/4-configure-automated-integration-functional-test-automation
 q169	-
 q170	-
 q171	-
-q172	-
+q172	Microsoft Learn教材 configure-provision-environments/4-configure-automated-integration-functional-test-automation
 q173	計算
 q174	計算
 q175	計算
 q176	-
 q177	-
-q178	-
-q179	-
-q180	-
-q181	-
+q178	Microsoft .NETアーキテクチャガイド cloud-native/devops
+q179	Microsoft Learn教材 identify-technical-debt/4-introduction-technical-debt
+q180	Microsoft Learn教材 describe-how-git-manages-source-control/4-identify-function-basic-git-commands
+q181	Semantic Versioning 2.0.0 semver/semver
 q182	計算
-q183	-
-q184	-
-q185	-
-q186	-
+q183	Microsoft .NETアーキテクチャガイド cloud-native/feature-flags
+q184	Kubernetes公式文書 concepts/deployment
+q185	Microsoft Learn教材 operate-with-devops/3-explore-shift-right-testing
+q186	Microsoft .NETアーキテクチャガイド cloud-native/definition
 q187	-
 q188	-
 q189	-

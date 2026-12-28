@@ -1,56 +1,56 @@
-q001	-
-q002	-
-q003	-
-q004	-
+q001	Microsoft ML for Beginners 1-Introduction/README
+q002	Dive into Deep Learning chapter_introduction/index
+q003	Dive into Deep Learning chapter_introduction/index
+q004	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
 q005	-
-q006	-
-q007	-
-q008	-
-q009	-
-q010	-
-q011	-
-q012	-
+q006	Microsoft Generative AI for Beginners 01-introduction-to-genai/README
+q007	Hugging Face Course chapter1/4
+q008	Microsoft Generative AI for Beginners 09-building-image-applications/README
+q009	Hugging Face Course chapter1/2
+q010	Hugging Face Course chapter1/4
+q011	Hugging Face Transformers公式文書 community_integrations/axolotl
+q012	Microsoft Generative AI for Beginners 01-introduction-to-genai/README
 q013	-
-q014	-
-q015	-
-q016	-
-q017	-
-q018	-
-q019	-
-q020	-
+q014	Hugging Face Transformers公式文書 chat_content_patterns/chat_content_patterns
+q015	Microsoft Generative AI for Beginners 04-prompt-engineering-fundamentals/README
+q016	Microsoft Generative AI for Beginners 04-prompt-engineering-fundamentals/README
+q017	Microsoft Generative AI for Beginners 05-advanced-prompts/README
+q018	Microsoft Generative AI for Beginners 15-rag-and-vector-databases/README
+q019	Microsoft Generative AI for Beginners 06-text-generation-apps/README
+q020	Microsoft Generative AI for Beginners 17-ai-agents/README
 q021	-
-q022	-
-q023	-
+q022	Microsoft Generative AI for Beginners 04-prompt-engineering-fundamentals/README
+q023	Microsoft Generative AI for Beginners 03-using-generative-ai-responsibly/README
 q024	-
-q025	-
+q025	Microsoft Generative AI for Beginners 13-securing-ai-applications/README
 q026	-
 q027	著作権法2条
 q028	-
 q029	著作権法30条の4
 q030	-
 q031	-
-q032	-
-q033	-
-q034	-
-q035	-
+q032	Dive into Deep Learning chapter_introduction/index
+q033	Microsoft AI for Beginners lessons/README
+q034	Microsoft AI for Beginners lessons/README
+q035	Microsoft AI for Beginners lessons/README
 q036	-
-q037	-
-q038	-
-q039	-
-q040	-
-q041	-
-q042	-
+q037	Hugging Face Course chapter1/4
+q038	Hugging Face Transformers公式文書 main_classes/peft
+q039	Hugging Face Transformers公式文書 quantization/overview
+q040	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
+q041	Dive into Deep Learning chapter_generative-adversarial-networks/gan
+q042	Hugging Face Transformers公式文書 chat_response_parsing/chat_response_parsing
 q043	-
-q044	-
+q044	Microsoft Generative AI for Beginners 08-building-search-applications/README
 q045	-
-q046	-
+q046	Microsoft Generative AI for Beginners 05-advanced-prompts/README
 q047	-
-q048	-
-q049	-
+q048	Microsoft Generative AI for Beginners 06-text-generation-apps/README
+q049	Microsoft Generative AI for Beginners 10-building-low-code-ai-applications/README
 q050	-
 q051	-
 q052	-
-q053	-
+q053	Microsoft Generative AI for Beginners 13-securing-ai-applications/README
 q054	-
 q055	-
 q056	-
@@ -61,71 +61,71 @@ q060	著作権法2条
 q061	著作権法30条の4
 q062	個人情報保護法18条
 q063	-
-q064	-
-q065	-
-q066	-
-q067	-
-q068	-
-q069	-
+q064	Microsoft ML for Beginners 1-Introduction/README
+q065	Microsoft ML for Beginners 1-Introduction/README
+q066	scikit-learn公式文書 modules/clustering
+q067	scikit-learn公式文書 modules/decomposition
+q068	Dive into Deep Learning chapter_introduction/index
+q069	Dive into Deep Learning chapter_convolutional-modern/alexnet
 q070	-
-q071	-
+q071	Dive into Deep Learning chapter_introduction/index
 q072	-
 q073	-
-q074	-
-q075	-
+q074	Microsoft AI for Beginners lessons/README
+q075	Microsoft AI for Beginners lessons/README
 q076	-
-q077	-
-q078	-
-q079	-
+q077	Microsoft AI for Beginners lessons/README
+q078	Dive into Deep Learning chapter_introduction/index
+q079	Dive into Deep Learning chapter_introduction/index
 q080	-
-q081	-
-q082	-
-q083	-
-q084	-
-q085	-
-q086	-
-q087	-
-q088	-
-q089	-
-q090	-
-q091	-
-q092	-
-q093	-
-q094	-
-q095	-
-q096	-
-q097	-
-q098	-
-q099	-
-q100	-
-q101	-
-q102	-
-q103	-
-q104	-
-q105	-
-q106	-
-q107	-
-q108	-
-q109	-
-q110	-
-q111	-
-q112	-
+q081	Microsoft AI for Beginners lessons/README
+q082	Microsoft AI for Beginners lessons/README
+q083	Microsoft ML for Beginners 4-Classification/README
+q084	scikit-learn公式文書 modules/semi_supervised
+q085	Dive into Deep Learning chapter_introduction/index
+q086	Dive into Deep Learning chapter_introduction/index
+q087	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
+q088	Dive into Deep Learning chapter_multilayer-perceptrons/generalization-deep
+q089	Dive into Deep Learning chapter_multilayer-perceptrons/backprop
+q090	Dive into Deep Learning chapter_multilayer-perceptrons/numerical-stability-and-init
+q091	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/index
+q092	Dive into Deep Learning chapter_recurrent-modern/lstm
+q093	Dive into Deep Learning chapter_natural-language-processing-pretraining/word2vec-pretraining
+q094	Dive into Deep Learning chapter_natural-language-processing-pretraining/bert-dataset
+q095	Dive into Deep Learning chapter_multilayer-perceptrons/mlp
+q096	Dive into Deep Learning chapter_linear-classification/softmax-regression-scratch
+q097	Dive into Deep Learning chapter_optimization/gd
+q098	Dive into Deep Learning chapter_convolutional-neural-networks/pooling
+q099	Dive into Deep Learning chapter_computer-vision/semantic-segmentation-and-dataset
+q100	Dive into Deep Learning chapter_introduction/index
+q101	scikit-learn公式文書 modules/feature_extraction
+q102	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/self-attention-and-positional-encoding
+q103	Dive into Deep Learning chapter_recurrent-modern/encoder-decoder
+q104	Dive into Deep Learning chapter_introduction/index
+q105	Microsoft AI for Beginners lessons/README
+q106	Dive into Deep Learning chapter_optimization/gd
+q107	Dive into Deep Learning chapter_optimization/optimization-intro
+q108	Dive into Deep Learning chapter_computer-vision/bounding-box
+q109	Dive into Deep Learning chapter_recurrent-modern/lstm
+q110	Dive into Deep Learning chapter_recurrent-modern/gru
+q111	Microsoft AI for Beginners lessons/README
+q112	Microsoft AI for Beginners lessons/README
 q113	-
-q114	-
-q115	-
-q116	-
-q117	-
-q118	-
-q119	-
-q120	-
-q121	-
-q122	-
-q123	-
+q114	Dive into Deep Learning chapter_convolutional-modern/alexnet
+q115	Dive into Deep Learning chapter_introduction/index
+q116	scikit-learn公式文書 modules/feature_extraction
+q117	scikit-learn公式文書 modules/feature_extraction
+q118	Microsoft AI for Beginners lessons/README
+q119	Hugging Face Transformers公式文書 internal/audio_utils
+q120	Hugging Face Transformers公式文書 tasks/text-to-speech
+q121	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
+q122	Microsoft AI for Beginners lessons/README
+q123	Microsoft ML for Beginners 1-Introduction/README
 q124	-
 q125	-
-q126	-
+q126	Microsoft ML for Beginners 1-Introduction/README
 q127	-
-q128	-
+q128	Microsoft AI for Beginners lessons/README
 q129	-
 q130	-
 q131	個人情報保護法2条
@@ -167,15 +167,15 @@ q167	-
 q168	-
 q169	-
 q170	-
-q171	-
-q172	-
+q171	Microsoft Generative AI for Beginners 05-advanced-prompts/README
+q172	Microsoft Generative AI for Beginners 05-advanced-prompts/README
 q173	-
 q174	-
 q175	-
 q176	-
-q177	-
+q177	Microsoft Generative AI for Beginners 17-ai-agents/README
 q178	-
-q179	-
+q179	Microsoft Generative AI for Beginners 15-rag-and-vector-databases/README
 q180	-
 q181	-
 q182	-
@@ -189,12 +189,12 @@ q189	-
 q190	-
 q191	-
 q192	-
-q193	-
-q194	-
-q195	-
+q193	Microsoft Generative AI for Beginners 19-slm/README
+q194	Microsoft Generative AI for Beginners 16-open-source-models/README
+q195	Microsoft Generative AI for Beginners 19-slm/README
 q196	-
 q197	-
-q198	-
-q199	-
-q200	-
+q198	Hugging Face Transformers公式文書 chat_templating/chat_templating
+q199	Microsoft Generative AI for Beginners 20-mistral/README
+q200	Microsoft Generative AI for Beginners 02-exploring-and-comparing-different-llms/README
 q201	計算

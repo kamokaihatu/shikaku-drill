@@ -1,182 +1,182 @@
-q001	-
-q002	-
+q001	Microsoft ML for Beginners 1-Introduction/README
+q002	Microsoft ML for Beginners 1-Introduction/README
 q003	-
-q004	-
-q005	-
-q006	-
-q007	-
-q008	-
-q009	-
-q010	-
-q011	-
-q012	-
-q013	-
-q014	-
-q015	-
-q016	-
-q017	-
-q018	-
-q019	-
-q020	-
-q021	-
-q022	-
-q023	-
-q024	-
-q025	-
-q026	-
+q004	Dive into Deep Learning chapter_introduction/index
+q005	Dive into Deep Learning chapter_introduction/index
+q006	scikit-learn公式文書 modules/linear_model
+q007	scikit-learn公式文書 modules/ensemble
+q008	scikit-learn公式文書 modules/clustering
+q009	scikit-learn公式文書 modules/decomposition
+q010	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
+q011	scikit-learn公式文書 modules/model_evaluation
+q012	scikit-learn公式文書 modules/cross_validation
+q013	Dive into Deep Learning chapter_multilayer-perceptrons/backprop
+q014	Dive into Deep Learning chapter_multilayer-perceptrons/numerical-stability-and-init
+q015	Dive into Deep Learning chapter_multilayer-perceptrons/dropout
+q016	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/index
+q017	Dive into Deep Learning chapter_convolutional-modern/resnet
+q018	Dive into Deep Learning chapter_recurrent-modern/lstm
+q019	Dive into Deep Learning chapter_generative-adversarial-networks/gan
+q020	Microsoft Generative AI for Beginners 09-building-image-applications/README
+q021	Dive into Deep Learning chapter_computer-vision/fine-tuning
+q022	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
+q023	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/self-attention-and-positional-encoding
+q024	Dive into Deep Learning chapter_natural-language-processing-pretraining/word2vec-pretraining
+q025	Dive into Deep Learning chapter_natural-language-processing-pretraining/bert-dataset
+q026	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
 q027	-
-q028	-
+q028	Microsoft ML for Beginners 1-Introduction/README
 q029	-
 q030	-
-q031	-
-q032	-
-q033	-
-q034	-
+q031	Dive into Deep Learning chapter_introduction/index
+q032	Dive into Deep Learning chapter_introduction/index
+q033	scikit-learn公式文書 modules/ensemble
+q034	scikit-learn公式文書 modules/svm
 q035	計算
 q036	計算
 q037	計算
-q038	-
-q039	-
-q040	-
+q038	scikit-learn公式文書 modules/linear_model
+q039	scikit-learn公式文書 modules/grid_search
+q040	Dive into Deep Learning chapter_convolutional-modern/alexnet
 q041	-
-q042	-
+q042	Dive into Deep Learning chapter_introduction/index
 q043	-
-q044	-
-q045	-
-q046	-
-q047	-
+q044	Dive into Deep Learning chapter_multilayer-perceptrons/mlp
+q045	Dive into Deep Learning chapter_linear-classification/softmax-regression-scratch
+q046	Dive into Deep Learning chapter_optimization/gd
+q047	Dive into Deep Learning chapter_optimization/minibatch-sgd
 q048	計算
 q049	計算
-q050	-
-q051	-
-q052	-
-q053	-
-q054	-
-q055	-
-q056	-
-q057	-
-q058	-
-q059	-
-q060	-
+q050	Dive into Deep Learning chapter_convolutional-neural-networks/pooling
+q051	Dive into Deep Learning chapter_convolutional-modern/batch-norm
+q052	Dive into Deep Learning chapter_computer-vision/image-augmentation
+q053	Dive into Deep Learning chapter_computer-vision/semantic-segmentation-and-dataset
+q054	Dive into Deep Learning chapter_multilayer-perceptrons/generalization-deep
+q055	Dive into Deep Learning chapter_recommender-systems/autorec
+q056	Dive into Deep Learning chapter_introduction/index
+q057	scikit-learn公式文書 modules/feature_extraction
+q058	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/self-attention-and-positional-encoding
+q059	Dive into Deep Learning chapter_recurrent-modern/encoder-decoder
+q060	Dive into Deep Learning chapter_introduction/index
 q061	著作権法30条の4
 q062	個人情報保護法2条
 q063	不正競争防止法2条
 q064	-
 q065	-
-q066	-
+q066	Microsoft ML for Beginners 1-Introduction/README
 q067	-
-q068	-
-q069	-
+q068	Microsoft AI for Beginners lessons/README
+q069	Microsoft AI for Beginners lessons/README
 q070	-
-q071	-
-q072	-
-q073	-
+q071	Microsoft AI for Beginners lessons/README
+q072	Dive into Deep Learning chapter_introduction/index
+q073	Dive into Deep Learning chapter_introduction/index
 q074	-
 q075	-
-q076	-
-q077	-
-q078	-
+q076	Microsoft AI for Beginners lessons/README
+q077	Microsoft AI for Beginners lessons/README
+q078	Microsoft AI for Beginners lessons/README
 q079	-
 q080	-
 q081	-
-q082	-
-q083	-
-q084	-
-q085	-
-q086	-
-q087	-
-q088	-
-q089	-
-q090	-
-q091	-
-q092	-
-q093	-
-q094	-
-q095	-
-q096	-
+q082	Microsoft ML for Beginners 4-Classification/README
+q083	scikit-learn公式文書 modules/neighbors
+q084	scikit-learn公式文書 modules/tree
+q085	scikit-learn公式文書 modules/ensemble
+q086	scikit-learn公式文書 modules/ensemble
+q087	scikit-learn公式文書 modules/svm
+q088	scikit-learn公式文書 modules/clustering
+q089	Dive into Deep Learning chapter_recommender-systems/recsys-intro
+q090	scikit-learn公式文書 modules/decomposition
+q091	scikit-learn公式文書 modules/semi_supervised
+q092	Dive into Deep Learning chapter_introduction/index
+q093	Dive into Deep Learning chapter_introduction/index
+q094	Dive into Deep Learning chapter_reinforcement-learning/mdp
+q095	Dive into Deep Learning chapter_reinforcement-learning/qlearning
+q096	Dive into Deep Learning chapter_introduction/index
 q097	計算
 q098	計算
 q099	計算
 q100	計算
-q101	-
+q101	scikit-learn公式文書 modules/model_evaluation
 q102	-
-q103	-
+q103	scikit-learn公式文書 modules/model_evaluation
 q104	計算
 q105	計算
-q106	-
-q107	-
+q106	scikit-learn公式文書 modules/cross_validation
+q107	scikit-learn公式文書 modules/preprocessing
 q108	計算
 q109	計算
-q110	-
-q111	-
-q112	-
-q113	-
-q114	-
+q110	scikit-learn公式文書 modules/preprocessing
+q111	scikit-learn公式文書 modules/linear_model
+q112	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
+q113	scikit-learn公式文書 common_pitfalls/common_pitfalls
+q114	Dive into Deep Learning chapter_multilayer-perceptrons/generalization-deep
 q115	計算
 q116	計算
-q117	-
+q117	Microsoft AI for Beginners lessons/README
 q118	計算
 q119	計算
 q120	計算
-q121	-
-q122	-
-q123	-
-q124	-
+q121	Dive into Deep Learning chapter_multilayer-perceptrons/mlp
+q122	Dive into Deep Learning chapter_multilayer-perceptrons/mlp
+q123	Dive into Deep Learning chapter_linear-classification/softmax-regression-concise
+q124	Dive into Deep Learning chapter_optimization/gd
 q125	計算
-q126	-
-q127	-
-q128	-
-q129	-
+q126	Dive into Deep Learning chapter_optimization/optimization-intro
+q127	Dive into Deep Learning chapter_optimization/optimization-intro
+q128	Dive into Deep Learning chapter_optimization/adam
+q129	Dive into Deep Learning chapter_optimization/momentum
 q130	計算
 q131	計算
 q132	計算
 q133	計算
-q134	-
-q135	-
-q136	-
-q137	-
-q138	-
-q139	-
+q134	Dive into Deep Learning chapter_convolutional-neural-networks/padding-and-strides
+q135	Dive into Deep Learning chapter_convolutional-neural-networks/lenet
+q136	Dive into Deep Learning chapter_convolutional-neural-networks/why-conv
+q137	Dive into Deep Learning chapter_convolutional-modern/googlenet
+q138	Dive into Deep Learning chapter_convolutional-modern/vgg
+q139	Dive into Deep Learning chapter_computer-vision/bounding-box
 q140	-
-q141	-
+q141	Dive into Deep Learning chapter_computer-vision/semantic-segmentation-and-dataset
 q142	-
 q143	-
-q144	-
-q145	-
-q146	-
-q147	-
-q148	-
+q144	Dive into Deep Learning chapter_recurrent-modern/lstm
+q145	Dive into Deep Learning chapter_recurrent-modern/gru
+q146	Dive into Deep Learning chapter_recurrent-modern/bi-rnn
+q147	Microsoft AI for Beginners lessons/README
+q148	Microsoft AI for Beginners lessons/README
 q149	-
-q150	-
-q151	-
+q150	Microsoft AI for Beginners README/README
+q151	Hugging Face Transformers公式文書 quantization/overview
 q152	計算
-q153	-
-q154	-
-q155	-
-q156	-
+q153	Dive into Deep Learning chapter_convolutional-modern/alexnet
+q154	Dive into Deep Learning chapter_introduction/index
+q155	scikit-learn公式文書 modules/feature_extraction
+q156	scikit-learn公式文書 modules/feature_extraction
 q157	-
 q158	-
-q159	-
-q160	-
+q159	Microsoft AI for Beginners lessons/README
+q160	Dive into Deep Learning chapter_natural-language-processing-pretraining/word2vec
 q161	計算
-q162	-
+q162	Dive into Deep Learning chapter_natural-language-processing-applications/sentiment-analysis-and-dataset
 q163	-
-q164	-
-q165	-
-q166	-
-q167	-
-q168	-
-q169	-
-q170	-
-q171	-
+q164	Hugging Face Transformers公式文書 internal/audio_utils
+q165	Hugging Face Transformers公式文書 tasks/text-to-speech
+q166	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/index
+q167	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/self-attention-and-positional-encoding
+q168	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
+q169	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
+q170	Microsoft Generative AI for Beginners 01-introduction-to-genai/README
+q171	Microsoft Generative AI for Beginners 06-text-generation-apps/README
 q172	-
-q173	-
-q174	-
-q175	-
-q176	-
-q177	-
-q178	-
-q179	-
+q173	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
+q174	Microsoft Generative AI for Beginners 05-advanced-prompts/README
+q175	Microsoft Generative AI for Beginners 02-exploring-and-comparing-different-llms/README
+q176	Microsoft Generative AI for Beginners 18-fine-tuning/README
+q177	Hugging Face Transformers公式文書 chat_content_patterns/chat_content_patterns
+q178	Microsoft AI for Beginners lessons/README
+q179	Microsoft Generative AI for Beginners 17-ai-agents/README
 q180	著作権法2条
 q181	特許法2条
 q182	特許法67条
@@ -193,7 +193,7 @@ q192	-
 q193	-
 q194	-
 q195	-
-q196	-
+q196	Microsoft AI for Beginners lessons/README
 q197	-
 q198	-
 q199	-

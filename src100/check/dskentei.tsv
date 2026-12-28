@@ -6,26 +6,26 @@ q005	計算
 q006	-
 q007	計算
 q008	-
-q009	-
-q010	-
-q011	-
+q009	scikit-learn公式文書 modules/linear_model
+q010	scikit-learn公式文書 modules/decomposition
+q011	scikit-learn公式文書 modules/model_evaluation
 q012	計算
-q013	-
-q014	-
-q015	-
-q016	-
-q017	-
-q018	-
-q019	-
-q020	-
-q021	-
+q013	scikit-learn公式文書 modules/model_evaluation
+q014	scikit-learn公式文書 modules/model_evaluation
+q015	scikit-learn公式文書 modules/cross_validation
+q016	scikit-learn公式文書 modules/ensemble
+q017	scikit-learn公式文書 modules/linear_model
+q018	scikit-learn公式文書 common_pitfalls/common_pitfalls
+q019	scikit-learn公式文書 modules/impute
+q020	scikit-learn公式文書 modules/preprocessing
+q021	scikit-learn公式文書 modules/preprocessing
 q022	-
 q023	-
 q024	-
-q025	-
+q025	Microsoft Learn教材 design-data-integration/3-solution-azure-data-lake
 q026	-
-q027	-
-q028	-
+q027	pandas公式文書 getting_started/index
+q028	Microsoft Learn教材 manage-git-branches-workflows/8-version-control-git-azure-repos
 q029	-
 q030	-
 q031	-
@@ -37,15 +37,15 @@ q036	計算
 q037	計算
 q038	計算
 q039	計算
-q040	-
-q041	-
+q040	scikit-learn公式文書 modules/metrics
+q041	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
 q042	計算
 q043	計算
-q044	-
+q044	scikit-learn公式文書 modules/model_evaluation
 q045	-
-q046	-
-q047	-
-q048	-
+q046	scikit-learn公式文書 modules/model_evaluation
+q047	scikit-learn公式文書 modules/clustering
+q048	Microsoft Data Science for Beginners 1-Introduction/README
 q049	計算
 q050	計算
 q051	-
@@ -83,7 +83,7 @@ q082	PostgreSQL 16 公式文書 ref/select
 q083	PostgreSQL 16 公式文書 func
 q084	PostgreSQL 16で実行
 q085	PostgreSQL 16 公式文書 queries
-q086	-
+q086	PostgreSQL公式文書 advanced
 q087	PostgreSQL 16で実行
 q088	PostgreSQL 16で実行
 q089	PostgreSQL 16 公式文書 func
@@ -94,34 +94,34 @@ q093	-
 q094	-
 q095	-
 q096	PostgreSQL 16 公式文書 indices
-q097	-
-q098	-
-q099	-
-q100	-
-q101	-
-q102	-
+q097	PostgreSQL公式文書 indices
+q098	Dive into Deep Learning chapter_introduction/index
+q099	scikit-learn公式文書 modules/ensemble
+q100	scikit-learn公式文書 modules/svm
+q101	scikit-learn公式文書 modules/linear_model
+q102	scikit-learn公式文書 modules/grid_search
 q103	-
-q104	-
-q105	-
-q106	-
-q107	-
-q108	-
-q109	-
+q104	scikit-learn公式文書 modules/svm
+q105	scikit-learn公式文書 modules/clustering
+q106	Dive into Deep Learning chapter_recommender-systems/recsys-intro
+q107	scikit-learn公式文書 modules/decomposition
+q108	Dive into Deep Learning chapter_introduction/index
+q109	Dive into Deep Learning chapter_introduction/index
 q110	計算
 q111	計算
 q112	計算
-q113	-
+q113	scikit-learn公式文書 modules/model_evaluation
 q114	-
-q115	-
+q115	scikit-learn公式文書 modules/model_evaluation
 q116	計算
 q117	計算
-q118	-
-q119	-
+q118	scikit-learn公式文書 modules/cross_validation
+q119	scikit-learn公式文書 modules/preprocessing
 q121	計算
-q122	-
-q123	-
-q124	-
-q125	-
+q122	scikit-learn公式文書 modules/linear_model
+q123	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
+q124	scikit-learn公式文書 common_pitfalls/common_pitfalls
+q125	Dive into Deep Learning chapter_multilayer-perceptrons/generalization-deep
 q126	計算
 q127	計算
 q128	計算
@@ -160,7 +160,7 @@ q160	-
 q161	個人情報保護法41条
 q162	個人情報保護法27条
 q163	計算
-q164	-
+q164	Microsoft Data Science for Beginners 1-Introduction/README
 q165	-
 q166	-
 q167	-
@@ -187,7 +187,7 @@ q187	-
 q188	-
 q189	-
 q190	-
-q191	-
+q191	Microsoft Data Science for Beginners 3-Data-Visualization/README
 q192	-
 q193	計算
 q194	計算
@@ -198,16 +198,16 @@ q198	実行して確認
 q199	実行して確認
 q200	実行して確認
 q201	実行して確認
-q202	-
-q203	-
-q204	-
+q202	pandas公式文書 user_guide/missing_data
+q203	pandas公式文書 user_guide/merging
+q204	pandas公式文書 user_guide/basics
 q205	実行して確認
 q206	実行して確認
 q207	実行して確認
-q208	-
-q209	-
-q210	-
-q211	-
+q208	scikit-learn公式文書 getting_started/getting_started
+q209	Dive into Deep Learning chapter_preliminaries/calculus
+q210	Dive into Deep Learning README/README
+q211	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
 q212	-
 q213	-
 q214	-

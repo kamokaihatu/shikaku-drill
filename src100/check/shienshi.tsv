@@ -135,9 +135,9 @@ q134	計算
 q135	-
 q136	OWASP Cheat Sheet「Password Storage」
 q137	-
-q138	-
+q138	Microsoft Learn教材 explore-authentication
 q139	-
-q140	-
+q140	Microsoft .NETアーキテクチャガイド maui/authentication-and-authorization
 q141	-
 q142	-
 q143	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
@@ -160,11 +160,11 @@ q159	-
 q160	-
 q161	-
 q162	OWASP Cheat Sheet「Vulnerable Dependency Management」
-q163	-
+q163	Microsoft Learn教材 manage-security-controls-identity-access/14-microsoft-entra-pass-through-authentication
 q164	-
 q165	-
 q166	-
-q167	-
+q167	Microsoft Learn教材 describe-azure-identity-access-security/7-describe-zero-trust-model
 q168	-
 q169	-
 q170	MDN Web Docs glossary/dns_over_https
@@ -194,7 +194,7 @@ q193	-
 q194	-
 q195	-
 q196	経済産業省「ASM導入ガイダンス」
-q197	-
-q198	-
+q197	Microsoft Learn教材 describe-azure-identity-access-security/8-describe-defense-depth
+q198	Kubernetes公式文書 concepts/cloud-native-security
 q199	情報処理促進法24条
 q200	情報処理促進法26条
