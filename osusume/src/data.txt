@@ -41,6 +41,7 @@ ama1|musen,shumi|4|200|1|試|-|
 haisen|musen,denki|1|30|0|試|-|配線の実技試験があります。
 hozen|denki|3|100|1|試|x:hozen2/d:denki,kikai/?|実務2年以上、3級の合格、または機械保全に関係する学科の卒業が必要です。
 hozenkikai|denki|3|150|1|試|x:hozen2/d:denki,kikai/?|実務2年以上、3級の合格、または機械保全に関係する学科の卒業が必要です。
+hozenshindan|denki|3|150|1|試|x:hozen2/d:denki,kikai/?|実務2年以上、3級の合格、または機械保全に関係する学科の卒業が必要です。
 kadenadv|denki,keiei|2|60|1|試|-|
 teiatsu|denki,anzen|1|8|2|講|a18|特別教育です。学科のほかに実技もあります。18歳未満はこの業務に就けません。
 kouatsudenki|denki,anzen|1|12|1|講|a18|特別教育です。学科のほかに実技もあります。18歳未満はこの業務に就けません。
@@ -86,6 +87,7 @@ jokasosetsubi|mizu|3|150|0|試|o:kankoji1,kankoji2/x:setsubi8/e:hs+x:setsubi1+?|
 gesui3|mizu,kankyo|2|100|1|試|-|
 gesui2|mizu,kankyo|3|200|1|試|-|試験はだれでも受けられます。資格として使うには、別に実務経験が必要です。
 gesui1|mizu,kankyo|4|300|1|試|-|試験はだれでも受けられます。資格として使うには、別に実務経験が必要です。
+kanro|mizu,kankyo|3|150|1|試|-|管路施設の維持管理の仕事をしている人向けの試験です。
 haisui|mizu|2|40|1|試|d:doboku,kenchiku/x:setsubi2/e:hs+x:setsubi1/?|試験は都道府県などが行い、条件も地域で違います。東京都では、関係する学科の卒業か、排水設備の工事などの実務が必要です。
 kougaisui|kankyo|3|200|2|試|-|
 kougaitai|kankyo|3|200|2|試|-|

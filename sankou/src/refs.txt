@@ -52,7 +52,7 @@ koutsu
 @日本プラントメンテナンス協会|公式 https://www.kikaihozenshi.jp/|過去問 https://www.kikaihozenshi.jp/questions/|教材 https://www.kikaihozenshi.jp/book/
 hozen
 hozenkikai
-機械保全技能士（設備診断）
+hozenshindan
 @家電製品協会 認定センター|教材 https://www.aeha.or.jp/nintei-center/procedure/reference/
 kadenadv
 家電製品エンジニア;スマートマスター
@@ -148,7 +148,7 @@ kougaifunjin
 gesui3
 gesui2
 gesui1
-下水道管理技術認定試験（管路施設）
+kanro
 @日本下水道協会・各都道府県|公式 https://www.jswa.jp/works/management-public/test_format/|案内 https://www.jswa.jp/inquiry/test_prefectures_organ/
 haisui
 @経済産業省（計量士）|公式 https://www.meti.go.jp/policy/economy/hyojun/techno_infra/20_keiryoushi.html|過去問 https://www.meti.go.jp/policy/economy/hyojun/techno_infra/23_kakomon.html
