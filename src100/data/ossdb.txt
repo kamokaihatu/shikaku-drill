@@ -7,6 +7,18 @@ q033~PostgreSQLのライセンスの特徴は|無償で使え、改変や商用�
 q034~1つのマスターから、読み取り用の複製を作る、PostgreSQLの標準の仕組みは|ストリーミングレプリケーション|VACUUM|テーブル空間|トリガ|WALを送り続けて、複製の側で反映する。
 q035~PostgreSQL 16で「SELECT 7 / 2;」の結果は|3|3.5|4|エラーになる|整数どうしの割り算は、小数を切り捨てる。
 q036~PostgreSQLの版の番号で、「16.3」から「16.4」への更新は|不具合の修正が中心の、マイナーリリース|新しい機能が入る、メジャーリリース|互換性がなくなる更新|別の製品への移行|データの作り直しは、ふつう要らない。
+q104~OSS-DBの試験で扱うデータベースの、元になった、カリフォルニア大学バークレー校の研究の名前は|POSTGRES|Oracle|MySQL|System R|その前のIngresの後を継ぐものとして始まった。
+q105~PostgreSQLの開発の中心は|世界の開発者のコミュニティ|1つの会社|日本の政府|国際標準化機構|特定の会社が所有していない。
+q106~PostgreSQLのメジャーバージョンは、およそどのくらいの間隔で出るか|1年に1回|1か月に1回|5年に1回|10年に1回|それぞれの版は、公開から約5年間サポートされる。
+q107~PostgreSQLのメジャーバージョンが、不具合の修正を受けられる期間は、およそ|5年|1年|2年|10年|期間が終わる前に、新しい版に移る。
+q108~PostgreSQLの不具合を見つけたとき、報告する先は|pgsql-bugsのメーリングリストなど|OSの会社|IPA|認証局|使い方の質問は、pgsql-generalなど。
+q109~メジャーバージョンを上げるとき、必要なことは|データの移行（pg_dumpやpg_upgradeなど）|何もいらない|OSの入れ替え|データをすべて捨てる|データファイルの形が、版の間で変わることがあるため。
+q110~関係モデルで、表の「行」と「列」に当たる言葉は|タプルと属性|属性とタプル|ドメインとキー|関係とスキーマ|表そのものは、関係（リレーション）。
+q111~CREATE、ALTER、DROPは、SQLのどの分類か|DDL（データ定義言語）|DML（データ操作言語）|DCL（データ制御言語）|TCL（トランザクション制御）|INSERTやUPDATEは、DML。
+q112~トランザクションのACIDの「C」は|一貫性|同時性|可用性|圧縮|決めた制約などが、前後で守られる。
+q113~トランザクションのACIDの「D」は|永続性|分散性|定義性|多様性|確定した結果は、障害があっても失われない。
+q114~PostgreSQLで、読む処理と書く処理が互いに待たなくて済む仕組みは|MVCC（多版型同時実行制御）|2相ロックだけ|RAID|シャーディング|更新の前の版の行を残し、それぞれの時点の内容を見せる。
+q115~OSSの「コピーレフト」の性質を持たないライセンスは|PostgreSQLライセンス|GPL|AGPL|LGPL|改変したものを、公開しなくてもよい。
 #運用管理
 q005~データベースクラスタを初期化するコマンドは|initdb|createdb|pg_ctl start|psql|データディレクトリを作る。
 q006~サーバーを、起動や停止するコマンドは|pg_ctl|pg_dump|createuser|vacuumdb|停止のモードには、smart、fast、immediateがある。既定はfast。
@@ -37,6 +49,64 @@ q046~不要な領域の回収と、統計の更新を、自動で行う仕組み
 q047~pg_hba.confの認証の方法で、パスワードを使い、今すすめられるものは|scram-sha-256|trust|password|reject|trustは、確認なしで接続を許してしまう。
 q048~pg_ctl stop の、既定の停止のモードは|fast|smart|immediate|slow|つながっている処理を取り消して、正しく止める。
 q049~変更を、データファイルより先に記録するログは|WAL|サーバーログ|スロークエリログ|監査ログ|障害のとき、このログを使って復旧する。
+q116~PostgreSQL 16で、max_connectionsの既定の値は|100|10|1000|5432|同時に接続できる数。変えるには再起動が必要。
+q117~PostgreSQL 16で、shared_buffersの既定の値は、ふつう|128MB|4MB|1GB|16MB|専用のサーバでは、メモリの25％ほどが出発点とされる。
+q118~PostgreSQL 16で、work_memの既定の値は|4MB|128MB|64MB|1GB|並べ替えやハッシュなどの処理ごとに使われる。
+q119~PostgreSQL 16で、maintenance_work_memの既定の値は|64MB|4MB|128MB|1MB|VACUUMや索引の作成で使うメモリ。
+q120~PostgreSQL 16で、listen_addressesの既定の値は|localhost|*（すべて）|0.0.0.0|空（どこからも不可）|ほかの機械から接続させるには、変更が必要。
+q121~PostgreSQL 16で、checkpoint_timeoutの既定の値は|5分|30秒|1時間|1日|この間隔で、変更のあったページをディスクに書き出す。
+q122~PostgreSQL 16で、WALファイル1つの大きさは、既定で|16MB|8KB|1GB|128MB|initdbのときに変えることもできる。
+q123~PostgreSQLのデータのページ（ブロック）の大きさは、既定で|8KB|512バイト|16MB|1MB|表や索引は、この単位で読み書きされる。
+q124~PostgreSQL 16で、wal_levelの既定の値は|replica|minimal|logical|archive|論理レプリケーションをするには、logicalにする。
+q125~PostgreSQL 16で、autovacuumの既定の設定は|on|off|手動だけ|夜だけ|ふつうは、止めないことがすすめられる。
+q126~PostgreSQL 16で、autovacuumが動く目安の、更新や削除された行の割合の既定は、表の行数の|20％（に50行を加えた数）|1％|50％|80％|autovacuum_vacuum_scale_factorが0.2、thresholdが50。
+q127~PostgreSQL 16で、archive_modeの既定の値は|off|on|always|replica|PITRを使うには、onにしてWALを保管する。
+q128~PostgreSQL 16で、デッドロックを調べ始めるまで待つ時間の既定は|1秒|1分|10ミリ秒|1時間|deadlock_timeout。見つかると、片方が取り消される。
+q129~PostgreSQL 16で、password_encryptionの既定の方式は|scram-sha-256|md5|平文|AES-128|md5は、古い方式。
+q130~時間のかかるSQLをログに残す設定log_min_duration_statementの、既定の「-1」の意味は|記録しない|すべて記録する|1秒以上を記録する|1ミリ秒以上を記録する|0にすると、すべてを記録する。
+q131~search_pathの既定の値は|"$user", public|pg_catalogだけ|template1|postgres|スキーマの名前を付けないとき、この順に探す。
+q132~pg_ctl で、サーバーが動いているか調べる指定は|pg_ctl status|pg_ctl check|pg_ctl ps|pg_ctl info|起動はstart、停止はstop、設定の再読み込みはreload。
+q133~pg_ctl stop の「smart」モードの動きは|すべての接続が終わるのを待って止まる|接続を切り、すぐ正しく止まる|後始末をせず、すぐ止まる|再起動する|fastは、接続を切って止める。
+q134~pg_ctl stop の「immediate」モードの後、次の起動で行われるものは|WALによる回復の処理|initdb|すべての表の削除|メジャーバージョンの更新|後始末をせずに止めるため。ふだんは使わない。
+q135~データベースクラスタの場所を示す環境変数は|PGDATA|PGPORT|PGUSER|PGHOST|pg_ctlの -D でも指定できる。
+q136~initdbで、文字コードを指定するオプションは|-E（--encoding）|-D|-U|-p|例は「initdb -E UTF8 -D フォルダ」。
+q137~OSのコマンドで、データベースを作るものは|createdb|initdb|createuser|pg_ctl|SQLの CREATE DATABASE と同じ働き。
+q138~OSのコマンドで、データベースのユーザーを消すものは|dropuser|dropdb|deluser|vacuumdb|SQLの DROP ROLE と同じ働き。
+q139~CREATE USER と CREATE ROLE の違いは|USERは、ログインの権限が初めから付く|ROLEは、管理者にしかなれない|USERは、表を持てない|違いは全くない|CREATE USER は、CREATE ROLE … LOGIN と同じ。
+q140~psqlで、終わるためのメタコマンドは|\q|\d|\c|\i|\cは接続先の変更、\iはファイルの実行。
+q141~psqlで、別のデータベースに接続し直すメタコマンドは|\c|\l|\du|\q|\lは一覧、\duはロールの一覧。
+q142~psqlで、ロールの一覧を表示するメタコマンドは|\du|\dt|\di|\dn|\diは索引、\dnはスキーマ。
+q143~psqlで、ファイルに書いたSQLを実行するメタコマンドは|\i ファイル名|\o ファイル名|\e|\s|\oは、結果の出力先をファイルにする。
+q144~psqlで、SQLの実行にかかった時間を表示する切り替えは|\timing|\x|\watch|\set|\xは、縦に並べて表示する切り替え。
+q145~psqlで、手元のファイルのCSVを表に読み込むものは|\copy|COPYだけ|\i|\dt|COPYは、サーバーの側のファイルを読み書きする。
+q146~pg_hba.confの1行に書く項目の順は|接続の種類、データベース、ユーザー、アドレス、認証方法|ユーザー、パスワード、データベース、時刻|アドレス、ポート、版、認証方法|データベース、表、列、権限|上の行から調べ、最初に合った行が使われる。
+q147~pg_hba.confの認証方法「trust」の意味は|パスワードなしで接続を許す|必ず拒否する|証明書で認証する|OSのユーザー名で認証する|安全でないので、使う範囲を限る。
+q148~pg_hba.confの認証方法「peer」の意味は|OSのユーザー名と、データベースのユーザー名を照らす|常に許す|パスワードを平文で送る|常に拒否する|同じ機械の中の接続（local）で使う。
+q149~pg_hba.confの接続の種類「hostssl」が当てはまるのは|SSLで暗号化されたTCP/IPの接続|Unixドメインソケットの接続|暗号化しない接続だけ|レプリケーションだけ|localは、Unixドメインソケット。
+q150~postgresql.confを直さずに、SQLでサーバーの設定を変えて保存するものは|ALTER SYSTEM SET|UPDATE CONFIG|SET LOCAL|SHOW|postgresql.auto.confに書かれ、反映には再読み込みなどが必要。
+q151~SETで変えた設定が効く範囲は|そのセッションの中|すべてのサーバー|すべての利用者にずっと|次の起動の後だけ|SET LOCALは、そのトランザクションの中だけ。
+q152~データベースごとの大きさを調べる関数は|pg_database_size|pg_table_is_visible|version|current_user|pg_size_prettyで読みやすくできる。
+q153~表ごとの、読まれた回数や不要な行の数の統計を見るビューは|pg_stat_user_tables|pg_roles|pg_settings|pg_indexes|n_dead_tupが、不要な行の目安。
+q154~今、だれが何のロックを持っているかを見るビューは|pg_locks|pg_tables|pg_views|pg_user|pg_stat_activityと合わせて見る。
+q155~動いている問合せだけを、取り消す関数は|pg_cancel_backend|pg_terminate_backend|pg_reload_conf|pg_sleep|接続ごと切るのは、pg_terminate_backend。
+q156~表や列の一覧など、標準SQLで決められた情報の見方をまとめたスキーマは|information_schema|pg_toast|public|template0|PostgreSQL独自のものは、pg_catalog（システムカタログ）。
+q157~「template0」の説明で、正しいものは|変更せず、元のままに保つひな型|既定でコピーされるひな型|利用者の表を置く場所|一時表の置き場|文字コードを変えて新しく作るときなどに使う。
+q158~pg_dumpで、テキスト形式（SQL）で取ったものを戻すコマンドは|psql|pg_restore|pg_ctl|initdb|カスタム形式などは、pg_restoreで戻す。
+q159~pg_dumpで、表の定義だけを取り出すオプションは|-s（--schema-only）|-a（--data-only）|-Fc|-t|データだけは、-a。
+q160~pg_dumpで、決めた表だけを取り出すオプションは|-t 表名|-s|-j|-U|-jは、並列に動かす数（ディレクトリ形式のとき）。
+q161~pg_dumpを実行している間、ほかの利用者は|読み書きを続けられる|読むことも書くこともできない|接続できない|自動で切られる|始めた時点の、一貫した内容が取り出される。
+q162~サーバーを止めて、データのフォルダをそのままコピーするバックアップは|コールドバックアップ（物理）|論理バックアップ|増分ダンプ|ホットスタンバイ|同じメジャーバージョンで戻す必要がある。
+q163~PITRで、WALを保管場所に写すコマンドを書く設定は|archive_command|restore_command|primary_conninfo|recovery_target_time|戻すときにWALを取ってくるのが、restore_command。
+q164~PITRで、戻す時刻を指定する設定は|recovery_target_time|archive_timeout|checkpoint_timeout|statement_timeout|PostgreSQL 12からは、recovery.signalのファイルを置いて始める。
+q165~ストリーミングレプリケーションで、待機の側に送られるものは|WALの内容|SQLの文|表のCSV|ログのファイル|待機の側は、読み取り専用の問合せに使える。
+q166~待機のサーバーを、新しい主のサーバーに昇格させるコマンドは|pg_ctl promote|pg_ctl reload|pg_basebackup|vacuumdb|SQLの関数 pg_promote() でもできる。
+q167~VACUUMで、行の番号の周回の問題を防ぐために行う処理は|古い行を凍結する（FREEZE）|索引をすべて消す|表の名前を変える|WALを止める|トランザクションIDは、約42億で一周するため。
+q168~不要な領域でふくらんだ索引を、作り直すコマンドは|REINDEX|ANALYZE|CLUSTER ONLY|TRUNCATE|CONCURRENTLYを付けると、書込みを止めずに作り直せる。
+q169~表のデータの置き場所を、別のディスクに分けるための機能は|テーブルスペース|スキーマ|ドメイン|シーケンス|CREATE TABLESPACE … LOCATION で作る。
+q170~スキーマの役割は|データベースの中で、表などを分けてまとめる名前空間|データを暗号化する|接続の数を限る|バックアップを取る|「スキーマ名.表名」で指定する。
+q171~新しいスキーマsの中の表を使わせるため、利用者に、表の権限のほかに必要なものは|スキーマsのUSAGE権限|SUPERUSER|CREATEDB|LOGINの取消し|GRANT USAGE ON SCHEMA s TO 利用者。
+q172~与えた権限を取り消すSQLは|REVOKE|GRANT|DROP|ROLLBACK|例は「REVOKE SELECT ON t FROM bob」。
+q173~postmasterプロセスの役割は|接続を受け、接続ごとに処理のプロセスを作る|不要な行を消す|WALを保管する|統計を集める|1つの接続に、1つのプロセスが対応する。
 #開発・SQL
 q021~表のすべての行を、速く削除し、VACUUMが要らないものは|TRUNCATE|DELETE|DROP COLUMN|UPDATE|DELETEは、条件を付けられる。DROP TABLEは、表そのものを消す。
 q022~列の値が一意で、NULLも許さない制約は|PRIMARY KEY|UNIQUE|CHECK|FOREIGN KEY|UNIQUEは、NULLを許す。
@@ -68,3 +138,77 @@ q064~日付に7日を足す書き方で、正しいものは|DATE '2027-01-01' +
 q065~キーが重なったとき、エラーにせず更新するINSERTの書き方は|ON CONFLICT (id) DO UPDATE SET …|IF EXISTS UPDATE …|ON ERROR RESUME …|OR REPLACE VALUES …|何もしないときはDO NOTHING。
 q066~トランザクションの途中の、戻れる位置を作るものは|SAVEPOINT|COMMIT|BEGIN|LOCK|ROLLBACK TO で、その位置まで戻る。
 q067~索引（インデックス）を作るとき、特に指定しないと使われる方式は|B-tree|Hash|GIN|BRIN|等しい値の検索と、範囲の検索に使える。
+q068~表emp（name, dept, sal）の行は、A,10,300／B,10,400／C,20,350／D,NULL,500／E,20,NULL。「SELECT COUNT(*) FROM emp」の結果は|5行|4行|3行|2行|COUNT(*)は、NULLを含めたすべての行を数える。
+q069~表emp（name, dept, sal）の行は、A,10,300／B,10,400／C,20,350／D,NULL,500／E,20,NULL。「SELECT COUNT(sal) FROM emp」の結果は|4|5|3|0|COUNT(列)は、NULLの行を数えない。
+q070~表emp（name, dept, sal）の行は、A,10,300／B,10,400／C,20,350／D,NULL,500／E,20,NULL。「SELECT AVG(sal) FROM emp」の結果は|387.5|310|350|NULL|NULLを除いた4件の平均。1,550÷4。
+q071~表emp（name, dept, sal）の行は、A,10,300／B,10,400／C,20,350／D,NULL,500／E,20,NULL。「WHERE dept <> 10」で選ばれる行の数は|2|3|1|5|NULLとの比較は真にならないので、Dは選ばれない。
+q072~表emp（name, dept, sal）の行は、A,10,300／B,10,400／C,20,350／D,NULL,500／E,20,NULL。「WHERE sal BETWEEN 300 AND 400」で選ばれる行の数は|3|1|2|4|両端の300と400も含む。
+q073~表emp（name, dept, sal）の行は、A,10,300／B,10,400／C,20,350／D,NULL,500／E,20,NULL。平均のsalより高い人を選ぶと|BとD|Dだけ|B、C、D|AとC|平均は387.5。副問合せ「sal > (SELECT AVG(sal) FROM emp)」で書ける。
+q074~社員5人（部署10が2人、20が2人、NULLが1人）の表と、部署10、20、30の表を、部署で内部結合した行の数は|4|5|6|15|部署がNULLの人と、社員のいない30は、残らない。
+q075~社員5人（部署10が2人、20が2人、NULLが1人）の表を左、部署10、20、30の表を右にして、LEFT JOINした行の数は|5行|4行|6行|3行|社員の表の行は、相手がなくてもすべて残る。
+q076~社員5人（部署10が2人、20が2人、NULLが1人）の表と、部署10、20、30の表を、FULL JOINした行の数は|6行|5行|4行|15行|内部結合の4行に、片方だけの行（NULLの人と部署30）を加える。
+q077~社員5人の表と、部署3件の表を、結合の条件なしでCROSS JOINした行の数は|15行|8行|5行|3行|すべての組合せになる。5×3。
+q078~部署10が2人、20が2人、NULLが1人の表で、「SELECT DISTINCT dept」の行の数は|3行|2行|5行|4行|DISTINCTでは、NULLも1つの値としてまとめて残る。
+q079~部署10が2人、20が2人、NULLが1人の表で、「SELECT COUNT(DISTINCT dept)」の結果は|2|3|5|4|COUNTは、NULLを数えない。
+q080~「5 / 2」と「5 / 2.0」の結果の組で、正しいものは（PostgreSQL）|2と2.5|2.5と2.5|2と2|3と2.5|整数どうしの割り算は、小数点以下が切り捨てられる。
+q081~条件「TRUE OR NULL」の評価の結果は|真|偽|NULL（不明）|エラー|片方が真なら、もう片方に関係なく真になる。
+q082~条件「TRUE AND NULL」の評価の結果は|NULL（不明）|真|偽|エラー|もう片方が分からないと、決められない。
+q083~文字列'abc'に合わない、LIKEの条件は|LIKE 'b%'|LIKE 'a%'|LIKE '_b_'|LIKE '%c'|「%」は0文字以上、「_」は1文字に当たる。
+q084~列の値が{10, 20, NULL}のとき、「WHERE 30 NOT IN (その列)」の結果は|1行も選ばれない|すべて選ばれる|NULLの行だけ選ばれる|エラーになる|NULLとの比較が不明になるため、真にならない。NOT EXISTSを使うとよい。
+q085~{10, 20, NULL}と{10, 20, 30}をUNIONした行の数は|4行|6行|3行|2行|重なりを除き、10、20、30、NULLが残る。
+q086~{10, 20, NULL}と{10, 20, 30}をINTERSECTした行の数は|2行|3行|4行|1行|両方にある10と20が残る。
+q087~2つの問合せの結果で、最初にあって、後ろにないものを残す演算は|EXCEPT（差）|INTERSECT（積）|UNION（和）|CROSS JOIN|両方にあるものを残すのが、INTERSECT。
+q088~SQLのSELECT文が処理される、論理的な順は|FROM、WHERE、GROUP BY、HAVING、SELECT、ORDER BY|SELECT、FROM、WHERE、ORDER BY、GROUP BY|WHERE、SELECT、FROM、HAVING|ORDER BY、SELECT、FROM、WHERE|WHEREで集約関数が使えないのは、まとめる前に処理されるため。
+q089~条件によって値を変える「CASE WHEN 点数 >= 60 THEN '合格' ELSE '不合格' END」で、点数が60のとき|合格|不合格|NULL|エラー|60以上なので、最初の条件に合う。
+q090~「WITH RECURSIVE t(n) AS (SELECT 1 UNION ALL SELECT n+1 FROM t WHERE n < 5) SELECT SUM(n) FROM t」の結果は|15|10|5|21|1から5までの行を作り、足す。
+q091~問合せの中で、一時的に名前を付けた結果を使う「WITH句」の呼び名は|共通表式（CTE）|マテリアライズドビュー|ストアドプロシージャ|カーソル|長い問合せを読みやすくする。
+q092~行をまとめずに、グループの合計や順位を各行に付ける機能は|ウィンドウ関数|トリガー|シーケンス|外部結合|OVER句を使う。
+q093~値が100、90、90、80のとき、大きい順のRANK()の結果は|1、2、2、4|1、2、2、3|1、2、3、4|1、1、2、3|同じ順位の数だけ、次の番号が飛ぶ。
+q094~値が100、90、90、80のとき、大きい順のDENSE_RANK()の結果は|1、2、2、3|1、2、2、4|1、2、3、4|4、3、3、1|同じ順位があっても、次の番号は飛ばない。
+q095~ウィンドウ関数で、1つ前の行の値を取り出すものは|LAG|LEAD|FIRST_VALUE|NTILE|1つ後ろは、LEAD。前の月との差などに使う。
+q096~主キーに使う列の条件は|値が重ならず、NULLでない|必ず数字である|必ず1列だけである|値が毎日変わる|2つ以上の列を組にした、複合主キーもある。
+q097~外部キーの「ON DELETE CASCADE」の働きは|親の行を消すと、参照する子の行も消える|親の行を消せなくする|子の列をNULLにする|子の行を別の表に写す|消す範囲が広がるので、使う所を選ぶ。
+q098~1件の注文に多くの商品、1つの商品が多くの注文に含まれる関係を、表で表す方法は|間に、注文と商品の番号の組を持つ表を置く|注文の表に、商品の列をたくさん作る|商品の表に、注文の番号を1列だけ加える|2つの表を1つの列にまとめる|多対多の関係は、連関エンティティで表す。
+q099~「注文番号と商品番号」が主キーの表に「商品名」がある。商品名は商品番号だけで決まる。これは|部分関数従属で、第2正規形でない|推移的関数従属で、第2正規形だが第3正規形でない|第3正規形|繰り返しの項目があり、第1正規形でない|商品名を、商品の表に分ける。
+q100~「社員番号」が主キーの表に「部署番号」と「部署名」がある。部署名は部署番号で決まる。この表は|第2正規形だが、第3正規形でない|第1正規形でもない|第3正規形|第2正規形でない|主キー以外の列を通して決まる、推移的関数従属がある。
+q101~正規化した表を、検索を速くするために、あえて重複を持たせて結合を減らすことは|非正規化|暗号化|断片化|直列化|更新の手間や、矛盾の危険が増える。
+q102~索引（インデックス）を増やしすぎる欠点は|更新が遅くなり、容量も増える|検索がすべてできなくなる|主キーが使えなくなる|表の行が減る|よく検索に使う列に絞って作る。
+q103~索引が最も役に立ちやすい検索は|多くの行から、少しの行を取り出す|すべての行を読む|とても小さい表を読む|行の数を1件ずつ増やす|全体を読むなら、索引を使わないほうが速いことが多い。
+q174~PostgreSQLで「SELECT NULLIF(3, 3)」の結果は|NULL|3|0|真|2つが等しいときNULL、違うときは1つ目の値を返す。
+q175~PostgreSQLで「SELECT length('データ')」の結果は（UTF-8）|3|9|6|1|文字の数。バイト数は、octet_lengthで9になる。
+q176~PostgreSQLで「SELECT substring('PostgreSQL' from 1 for 4)」の結果は|Post|Postg|ostg|SQL|位置は1から数える。
+q177~PostgreSQLで「SELECT split_part('a,b,c', ',', 2)」の結果は|b|a|c|a,b|区切りで分けた、2番目を返す。
+q178~PostgreSQLで「SELECT lpad('7', 3, '0')」の結果は|007|700|7|0007|左に0を補い、3文字にする。
+q179~PostgreSQLで「SELECT trunc(12.999)」の結果は|12|13|12.99|0|小数点以下を切り捨てる。四捨五入は、round。
+q180~PostgreSQLで「SELECT date '2027-01-31' + interval '1 month'」の日付は|2027年2月28日|2027年3月3日|2027年3月2日|エラー|その月の最後の日に直される。
+q181~PostgreSQLで「SELECT date '2027-03-01' - date '2027-02-01'」の結果は|28|1|30|1か月|日付どうしの引き算は、日数（整数）になる。
+q182~PostgreSQLで、2027年1月15日10時20分に「date_trunc('month', …)」を使った結果は|2027年1月1日0時0分|2027年1月15日0時0分|1|2027年1月31日0時0分|月より細かい所を切り捨てる。
+q183~大文字と小文字を区別しない、PostgreSQL独自のLIKEは|ILIKE|RLIKE|NLIKE|LIKE BINARY|'ABC' ILIKE 'a%' は、真になる。
+q184~文字列の値を整数に変える、PostgreSQL独自の書き方は|'12'::int|int->'12'|(int)'12'|'12' AS int|標準SQLでは、CAST('12' AS int)。
+q185~グループの文字列を「,」でつなげて1つにする集約関数は|string_agg|concat_ws|array_length|split_part|string_agg(name, ',' ORDER BY id) のように使う。
+q186~「(ARRAY[10,20,30])[1]」の結果は|10|20|30|NULL|PostgreSQLの配列の番号は、1から始まる。
+q187~昇順・降順だけを指定した「ORDER BY sal DESC」で、NULLの行が並ぶ位置は|最初|最後|平均の位置|表示されない|降順では、NULLが先に来る。NULLS LASTで変えられる。
+q188~データの更新で、変わった後の行の内容を返させる句は|RETURNING|RETURN|OUTPUT|RESULT|INSERT、UPDATE、DELETEで使える。
+q189~問合せの結果を保存し、REFRESHで更新するビューは|マテリアライズドビュー|一時ビュー|再帰ビュー|更新可能ビュー|元の表が変わっても、自動では新しくならない。
+q190~接続を切ると、自動で消える表は|一時表（TEMPORARY）|外部表|パーティション表|UNLOGGED表|ほかの接続からは見えない。
+q191~大きな表を、日付の範囲などで分けて持つ機能は|パーティショニング|レプリケーション|正規化|クラスタリング|RANGE、LIST、HASHの分け方がある。
+q192~PostgreSQLで、JSONを分解した形で保存し、索引も使えるデータ型は|jsonb|json|text|bytea|jsonは、入力した文字のまま保存する。
+q193~jsonbの値から、キーaの値を「文字列」として取り出す演算子は|->>|->|=>|@@|「->」は、jsonbのまま返す。
+q194~配列や全文検索、jsonbの検索に向く索引の種類は|GIN|B-tree|Hash|BRIN|BRINは、並び順のそろった大きな表に向く。
+q195~等しいかどうかの比較だけに使える索引の種類は|Hash|B-tree|GiST|GIN|範囲や並べ替えには、B-tree。
+q196~「WHERE lower(name) = 'abc'」を速くするための索引は|lower(name)に対する式の索引|nameの長さの索引|主キーの追加|lowerを使わない別の表|CREATE INDEX … ON t (lower(name))。
+q197~「有効な行だけ」のように、条件に合う行だけに作る索引は|部分索引|複合索引|一意索引|カバリング索引|CREATE INDEX … WHERE 条件。
+q198~書込みを止めずに索引を作る書き方は|CREATE INDEX CONCURRENTLY|CREATE INDEX FAST|CREATE UNIQUE INDEX|REINDEX TABLE|時間は長くかかり、トランザクションの中では使えない。
+q199~EXPLAINの結果の「Seq Scan」の意味は|表を最初から最後まで読む|索引で行を探す|2つの表を結合する|並べ替える|索引を使うのは、Index Scan。
+q200~EXPLAINとEXPLAIN ANALYZEの違いは|ANALYZEは、実際に実行して時間を測る|EXPLAINは、必ず表を更新する|ANALYZEは、統計を消す|違いはない|更新の文にANALYZEを付けると、本当に更新されるので注意する。
+q201~2つのトランザクションが、互いに相手のロックを待ち続ける状態は|デッドロック|ダーティリード|ファントムリード|チェックポイント|表や行を更新する順番をそろえると、起きにくい。
+q202~選んだ行を、更新するまでほかに変えられないようにするSQLは|SELECT … FOR UPDATE|SELECT … LIMIT 1|SELECT DISTINCT|LOCK DATABASE|行のロックを取る。
+q203~PostgreSQLで、READ UNCOMMITTEDを指定したときの動きは|READ COMMITTEDと同じになる|ダーティリードが起こる|SERIALIZABLEになる|エラーになる|PostgreSQLでは、確定していないデータは見えない。
+q204~同じトランザクションの中で、同じ行を2回読むと値が変わっている現象は|反復不能読み取り（ノンリピータブルリード）|ダーティリード|デッドロック|ロストアップデート|REPEATABLE READ以上で防げる。
+q205~シーケンスから、次の値を取り出す関数は|nextval|currval|lastval|setval|currvalは、その接続で最後に取った値。
+q206~トランザクションを取り消したとき、nextvalで進んだ番号は|元に戻らない|元に戻る|0になる|次の番号と入れ替わる|番号が飛ぶことがある。
+q207~自動の連番の列を作る、標準SQLに沿った書き方は|GENERATED ALWAYS AS IDENTITY|AUTO_INCREMENT|SERIALだけ|DEFAULT UUID|PostgreSQL 10から使える。
+q208~PL/pgSQLで関数を作るときの、SQLの文は|CREATE FUNCTION|CREATE SEQUENCE|CREATE DOMAIN|CREATE EXTENSION|手続き（COMMITも使える）は、CREATE PROCEDURE。
+q209~追加の機能を、データベースに組み込むSQLは|CREATE EXTENSION|CREATE SCHEMA|ALTER SYSTEM|INSTALL PLUGIN|pg_stat_statementsなどを加える。
+q210~numeric型とdouble precision型の使い分けで、正しいものは|お金のように正確さが要る値は、numericを使う|お金には、必ずdouble precisionを使う|どちらも全く同じ|numericは、整数しか入らない|double precisionは、近似の値になる。
+q211~char(5)の列に'ab'を入れたとき、保存される値は|空白を補って5文字になる|2文字のまま|エラーになる|NULLになる|varchar(5)なら、2文字のまま。
