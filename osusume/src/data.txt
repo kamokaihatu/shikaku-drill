@@ -85,6 +85,7 @@ jokaso|mizu,kankyo|3|150|1|試|-|
 jokasosetsubi|mizu|3|150|0|試|o:kankoji1,kankoji2/x:setsubi8/e:hs+x:setsubi1+?|管工事施工管理技士（二次検定まで合格）か、浄化槽工事の実務が必要です。実務の年数は学歴と学科で変わり、学歴を問わない場合は8年以上です。
 gesui3|mizu,kankyo|2|100|1|試|-|
 gesui2|mizu,kankyo|3|200|1|試|-|試験はだれでも受けられます。資格として使うには、別に実務経験が必要です。
+gesui1|mizu,kankyo|4|300|1|試|-|試験はだれでも受けられます。資格として使うには、別に実務経験が必要です。
 haisui|mizu|2|40|1|試|d:doboku,kenchiku/x:setsubi2/e:hs+x:setsubi1/?|試験は都道府県などが行い、条件も地域で違います。東京都では、関係する学科の卒業か、排水設備の工事などの実務が必要です。
 kougaisui|kankyo|3|200|2|試|-|
 kougaitai|kankyo|3|200|2|試|-|
