@@ -19,6 +19,55 @@ q039~Mary is good (  ) playing the piano.|at|in|on|with|be good at 〜ing＝〜�
 q040~Kate takes (  ) of her little brother after school.|care|part|place|time|take care of＝〜の世話をする。
 q041~This bag is different (  ) mine.|from|of|by|at|be different from＝〜と違う。
 q042~We have to (  ) for the bus here.|wait|catch|visit|arrive|wait for＝〜を待つ。
+q061~It's cold outside. Please (  ) your coat.|put on|turn off|get up|throw away|「外は寒いので、コートを着てください。」put on は「身に着ける」。
+q062~My favorite (  ) is math. I want to be a math teacher.|subject|season|sport|color|subject は「教科」。
+q063~Let's meet in (  ) of the station at three.|front|top|middle|next|in front of で「〜の前で」。
+q064~I (  ) up at six every morning and walk my dog.|get|turn|look|put|get up で「起きる」。
+q065~The bakery (  ) delicious bread, so many people buy it there.|sells|wears|draws|loses|sell は「売る」。
+q066~We were (  ) to hear the good news.|glad|angry|hungry|sick|be glad to 〜 で「〜してうれしい」。
+q067~My uncle lives in a small (  ) with only fifty people.|village|kitchen|garden|street|village は「村」。
+q068~Please be (  ) in the library. People are studying.|quiet|noisy|early|strong|quiet は「静かな」。
+q069~She speaks English very (  ), so I can understand her easily.|clearly|heavily|suddenly|angrily|clearly は「はっきりと」。
+q070~Can I (  ) your pen? I left mine at home.|borrow|lend|return|break|borrow は「借りる」、lend は「貸す」。
+q071~My father can (  ) me his camera for the trip.|lend|borrow|forget|lose|lend は「貸す」。
+q072~It was raining hard, so the baseball game was (  ) off.|called|given|taken|looked|call off で「中止する」。
+q073~Turn (  ) the light when you leave the room.|off|up|in|over|turn off で「消す」。
+q074~Turn (  ) at the next corner, and you'll see the bank.|left|wrong|early|under|turn left で「左に曲がる」。
+q075~My grandparents have a big (  ) and grow rice and vegetables.|farm|hospital|office|theater|farm は「農場」。
+q076~He (  ) an e-mail to his friend in Australia last night.|sent|heard|caught|wore|send（送る）の過去形。
+q077~I want to (  ) a doctor in the future.|become|bring|begin|believe|become は「〜になる」。
+q078~Emi is (  ) in Japanese history. She reads many books about it.|interested|afraid|famous|ready|be interested in で「〜に興味がある」。
+q079~Many people are afraid (  ) snakes.|of|at|with|to|be afraid of で「〜をこわがる」。
+q080~The bus was full (  ) students.|of|with|by|from|be full of で「〜でいっぱいである」。
+q081~Thank you for (  ) me to your birthday party.|inviting|arriving|losing|studying|invite は「招待する」。
+q082~First of (  ), I'd like to introduce myself.|all|one|each|every|first of all で「まず最初に」。
+q083~I'll (  ) you up at the airport at noon.|pick|look|stand|grow|pick up で「車で迎えに行く」。
+q084~My shoes are too (  ). I need bigger ones.|small|clean|new|cheap|「小さすぎるので、もっと大きいものが必要だ。」
+q085~We should (  ) the environment for our children.|protect|waste|drop|miss|protect は「守る」。
+q086~She was sick, so she was (  ) from school yesterday.|absent|different|famous|late|be absent from で「〜を欠席する」。
+q087~I met Yuki by (  ) at the supermarket.|chance|car|bus|hand|by chance で「偶然に」。
+q088~Can you (  ) this word? I don't know its meaning.|explain|cook|climb|fill|explain は「説明する」。
+q089~My brother and I (  ) turns washing the dishes.|take|make|have|give|take turns で「交代でする」。
+q090~Please write your name at the (  ) of the page, not at the bottom.|top|end|side|left|top（上）と bottom（下）は反対の語。
+q091~He ran fast and caught the train (  ) time.|in|by|to|with|in time で「間に合って」。
+q092~There were (  ) of people at the festival.|hundreds|hundred|many|much|hundreds of で「何百もの」。
+q093~I'm (  ) to go. Let's leave now.|ready|sorry|wrong|late|be ready to で「〜する準備ができている」。
+q094~What is your (  ) about this plan? Please tell us.|opinion|birthday|weather|distance|opinion は「意見」。
+q095~My sister (  ) up her mind to study abroad.|made|did|took|had|make up one's mind で「決心する」。
+q096~I couldn't (  ) the last question on the test because it was too difficult.|answer|ask for|win|visit|answer は「答える」。
+q097~It took a long time to get here because of the heavy (  ).|traffic|holiday|language|dream|traffic は「交通」。
+q098~This soup (  ) good. Can I have some more?|tastes|hears|watches|listens|taste は「〜の味がする」。
+q099~She (  ) sad when she read the letter.|looked|saw|watched|made|look＋形容詞で「〜に見える」。
+q100~The (  ) today is sunny and warm.|weather|season|time|month|weather は「天気」。
+q101~A (  ) is a person who cooks food in a restaurant.|chef|driver|scientist|dentist|chef は「料理人」。
+q102~There are twelve (  ) in a year.|months|weeks|days|hours|month は「月」。
+q103~My aunt is my mother's (  ).|sister|daughter|brother|son|aunt は「おば」。
+q104~I usually go to school (  ) foot.|on|by|with|in|on foot で「歩いて」。
+q105~She helped me (  ) my homework.|with|to|by|of|help＋人＋with で「人の〜を手伝う」。
+q106~Kenta did his (  ) in the race, but he couldn't win.|best|most|good|hard|do one's best で「最善を尽くす」。
+q107~The river is very (  ), so small children should not swim there.|deep|thin|kind|short|deep は「深い」。
+q108~My plane (  ) at Narita at noon, so I had lunch at the airport.|arrived|reached|got|visited|arrive at で「〜に着く」。reach は at が付かない。
+q109~We're going to have a birthday party. Can you (  ) some balloons?|bring|believe|become|belong|bring は「持ってくる」。
 #文法
 q011~I have (  ) in Osaka for ten years.|lived|live|living|lives|現在完了の継続。have+過去分詞。
 q012~This picture was (  ) by my father.|painted|paint|painting|paints|受け身。be動詞+過去分詞。
@@ -40,6 +89,53 @@ q047~She went to the library (  ) some books.|to borrow|borrow|borrowed|borrows|
 q048~The girl (  ) under the tree is my sister.|sitting|sits|sat|to sit|名詞の後ろの〜ingで「〜している」。
 q049~I don't know (  ) to say.|what|who|which one|where|what to say＝何を言えばよいか。
 q050~This is the book (  ) my uncle gave me.|which|who|whose|what|物を説明する関係代名詞は which（または that）。
+q110~She (  ) dinner when I called her.|was cooking|cooks|has cooked|is cooked|過去の、ある時点でしていたことは過去進行形。
+q111~This computer is not (  ) expensive as that one.|as|so|more|than|not as 〜 as で「…ほど〜ではない」。
+q112~English is easier (  ) me than science.|for|of|than|by|for me で「私にとって」。
+q113~If you (  ) free tomorrow, please come to my house.|are|will be|were|be|条件を表す if の中では、未来のことも現在形で表す。
+q114~He finished (  ) the book last night.|reading|to read|read|reads|finish の後は、動名詞（〜ing）。
+q115~I want (  ) a new bike.|to buy|buying|buy|bought|want の後は、to＋動詞の原形。
+q116~My mother is the busiest (  ) my family.|in|of|than|at|場所や集団の中では in を使う。
+q117~This question is the easiest (  ) the five.|of|in|than|from|複数を表す語の中では of を使う。
+q118~The window was (  ) by Tom yesterday.|broken|broke|breaking|break|受け身は、be 動詞＋過去分詞。
+q119~How long (  ) you known Mr. Brown?|have|do|are|did|現在完了の疑問文。
+q120~I have never (  ) such a beautiful sunset.|seen|saw|see|seeing|現在完了は have＋過去分詞。
+q121~She has been in London (  ) last April.|since|for|from|during|始まった時を表すのは since、長さは for。
+q122~They have lived here (  ) five years.|for|since|during|by|長さを表すのは for。
+q123~Tell me (  ) to use this machine.|how|what|who|which|how to で「〜のしかた」。
+q124~I know a boy (  ) can speak three languages.|who|which|whose|what|人を説明する関係代名詞は who。
+q125~This is a bus (  ) goes to the airport.|which|who|where|what|物を説明する関係代名詞は which か that。
+q126~The language (  ) in Brazil is Portuguese.|spoken|speaking|speaks|spoke|「話されている言語」。過去分詞が後ろから説明する。
+q127~The man (  ) a newspaper on the bench is my teacher.|reading|reads|read by|to read|「新聞を読んでいる男の人」。
+q128~I was so tired (  ) I couldn't walk any more.|that|as|than|to|so 〜 that … で「とても〜なので…」。
+q129~This tea is too hot (  ).|to drink|drinking|drink|for drinking it|too 〜 to … で「〜すぎて…できない」。
+q130~He is old enough (  ) a car.|to drive|driving|drive|for drive|enough to で「〜するのに十分」。
+q131~Ms. Green asked me (  ) the door.|to close|closing|closed|close|ask＋人＋to で「人に〜するよう頼む」。
+q132~Let's play tennis, (  ) we?|shall|will|do|are|Let's の付加疑問は shall we?。
+q133~You are from Canada, (  ) you?|aren't|don't|isn't|weren't|be 動詞の付加疑問。
+q134~Do you know what time (  )?|the train leaves|does the train leave|leaves the train|the train leave|文の中の疑問文は、主語＋動詞の順。
+q135~(  ) careful when you cross the street.|Be|Do|Is|Are|命令文は、動詞の原形で始める。
+q136~(  ) up, or you will be late.|Hurry|Hurrying|To hurry|Hurried|命令文, or 〜 で「〜しなさい、さもないと」。
+q137~My dog is (  ) than yours.|bigger|big|biggest|more big|1音節の語は -er を付ける。
+q138~Soccer is one of the most popular (  ) in the world.|sports|sport|a sport|sporting|one of の後は、複数形。
+q139~I don't have (  ) money with me now.|any|a|many|few|否定文では any を使う。money は数えられない。
+q140~There (  ) a lot of books on the desk.|are|is|has|be|複数の物があるときは There are。
+q141~(  ) breakfast is important for your health.|Eating|Eat|Ate|Eats|動名詞が主語になる。
+q142~I'm sorry (  ) you waiting.|to keep|keep|kept|for to keep|to keep you waiting で「待たせて」。
+q143~My father made me (  ) my homework again.|do|to do|doing|did|make＋人＋動詞の原形で「〜させる」。
+q144~This song makes me (  ).|happy|happily|happiness|to happy|make＋人＋形容詞で「人を〜にする」。
+q145~People call this flower (  ).|sakura|as sakura|to sakura|is sakura|call A B で「A を B と呼ぶ」。
+q146~She can play not only the piano (  ) also the guitar.|but|and|or|so|not only A but also B。
+q147~Both Ken (  ) Yuta like curry.|and|or|but|with|both A and B で「A も B も」。
+q148~I (  ) TV when the phone rang.|was watching|am watching|watch|have watched|過去進行形。
+q149~(  ) it was raining, we went out.|Although|Because|If|So|although は「〜だけれども」。
+q150~Mr. Sato teaches (  ) English.|us|we|our|ours|「私たちに」は目的格の us。
+q151~This is not my umbrella. It's (  ).|hers|her|she|him|hers は「彼女のもの」。
+q152~We will go hiking if it (  ) fine tomorrow.|is|will be|was|be|条件の if の中は、現在形で未来を表す。
+q153~My sister is not good at (  ).|swimming|swim|to swim|swam|前置詞の後は、動名詞。
+q154~He gave the book (  ) me.|to|for|of|at|give＋物＋to＋人。
+q155~I bought a present (  ) my mother.|for|to|of|with|buy＋物＋for＋人。
+q156~The pictures (  ) in Kyoto were beautiful.|taken|taking|took|take|「京都で撮られた写真」。
 #会話
 q023~A: How about going to a movie?　B: (  ) What time shall we meet?|Sounds good.|I'm sorry, I can't.|Here you are.|You're welcome.|後で待ち合わせの時間を聞いているので、賛成の返事。
 q024~A: May I help you?　B: (  ) I'm just looking.|No, thank you.|Yes, please.|That's too bad.|See you.|店員に「見ているだけです」と答えるとき。
@@ -54,6 +150,35 @@ q053~A: Would you like some more tea?　B: (  ) I'm full.|No, thank you.|Yes, pl
 q054~A: How was your trip to Hokkaido?　B: (  )|It was wonderful.|By plane.|For three days.|With my family.|How was 〜? は感想をたずねる。
 q055~A: How much is this T-shirt?　B: (  )|It's fifteen dollars.|It's blue.|It's from Japan.|It's too small.|How much は値段をたずねる。
 q056~A: What's wrong?　B: (  )|I have a headache.|I'm fourteen years old.|I like music.|I live in Nagoya.|What's wrong?＝どうしたの。
+q157~A: Excuse me. Where is the post office?　B: (  )|It's next to the bank.|It's five hundred yen.|It's on Monday.|It was my letter.|場所を答える。
+q158~A: What do you do on weekends?　B: (  )|I usually go fishing.|I'm a student now.|It's Saturday.|I went there twice.|ふだんすることを答える。
+q159~A: Shall I carry your bag?　B: (  )|Yes, please.|Yes, let's.|No, I don't.|I'm a teacher.|「運びましょうか」への返事。
+q160~A: Shall we go out for lunch?　B: (  )|Yes, let's.|Yes, you are.|No, I'm not.|It's lunch.|「出かけましょうか」への返事。
+q161~A: Why were you late?　B: (  )|Because I missed the bus.|To the station.|At nine o'clock.|By bus.|理由を答える。
+q162~A: I passed the test!　B: (  )|Congratulations!|I'm sorry.|Never mind.|Take care.|「おめでとう」。
+q163~A: I'm going to have an operation tomorrow.　B: (  )|I hope you get well soon.|That sounds fun.|You're welcome.|Here you are.|早くよくなるよう願う言い方。
+q164~A: May I use your dictionary?　B: (  )|Sure. Here you are.|Yes, I am.|No, you can.|It's a dictionary.|「どうぞ」と渡す言い方。
+q165~A: Can I take a message?　B: (  )|Please ask him to call me back.|I took a picture.|Yes, he can.|It's a long message.|電話で、伝言を頼む。
+q166~A: How do you like this song?　B: (  )|I like it very much.|By singing.|Yes, I do.|It's four minutes.|感想を答える。
+q167~A: How far is it from here to the zoo?　B: (  )|About two kilometers.|Two hours ago.|Twenty dollars.|Two times.|距離を答える。
+q168~A: How many people are there in your family?　B: (  )|There are four.|They are fine.|I'm the oldest.|He is ten.|人数を答える。
+q169~A: What would you like to drink?　B: (  )|Orange juice, please.|Yes, I would.|I'm thirsty.|I drank it.|飲みたい物を答える。
+q170~A: What day is it today?　B: (  )|It's Friday.|It's May 5.|It's sunny.|It's noon.|day は曜日、date は日付。
+q171~A: What's the date today?　B: (  )|It's June 10.|It's Tuesday.|It's cloudy.|It's ten thirty.|date は日付。
+q172~A: I've lost my key.　B: (  ) I'll help you look for it.|Don't worry.|Good job.|Not yet.|See you.|「心配しないで」。
+q173~A: Have you finished your report yet?　B: (  )|No, not yet.|Yes, I did it tomorrow.|No, I don't.|Yes, I am.|まだのとき。
+q174~A: Would you like to come with us?　B: (  )|I'd love to.|I like you.|You're right.|It's mine.|喜んで誘いを受ける。
+q175~A: See you tomorrow.　B: (  )|See you. Take care.|Nice to meet you.|I'm home.|Good morning.|別れのあいさつ。
+q176~A: Is this your first visit to Japan?　B: (  )|No, it's my second.|Yes, it was second.|No, I'm not.|For two weeks.|訪問の回数を答える。
+q177~A: Which do you like better, tea or coffee?　B: (  )|I like tea better.|Yes, I do.|Both are hot.|I'm better.|比べて選ぶ。
+q178~A: Could you say that again?　B: (  )|Sure. I'll speak more slowly.|Yes, you did.|No, thank you.|I said yes.|聞き返されたとき。
+q179~A: What time does the store open?　B: (  )|At ten.|For ten hours.|On Sunday.|Near the park.|時刻を答える。
+q180~A: Who made this cake?　B: (  )|My sister did.|My sister is.|It's delicious.|By oven.|動詞が made なので、did で答える。
+q181~A: Can I try this on?　B: (  )|Sure. The fitting room is over there.|Yes, it's open.|No, I can't.|It's your turn.|try on は「試着する」。
+q182~A: Do you mind if I sit here?　B: (  )|Not at all.|Yes, please sit.|I sat there.|It's a chair.|mind は「気にする」。「全く気にしません」と答える。
+q183~A: I'm nervous about my speech.　B: (  ) You'll do fine.|Take it easy.|It's yours.|No, thank you.|Hurry up.|「気楽にね」。
+q184~A: Excuse me, is this seat taken?　B: (  )|No, go ahead.|Yes, you can sit.|I took it home.|It's a nice seat.|「空いていますか」。空いているときは No。
+q185~A: What happened to your leg?　B: (  )|I broke it while skiing.|I have two legs.|I'll go skiing.|It happens every day.|けがの理由を答える。
 #読解
 q030~掲示「The library will be closed from May 3 to May 5.」から分かることは|5月4日は図書館が休み|5月3日だけ開いている|5月5日から開く|毎日開いている|from A to Bは「AからBまで」。
 q031~「Emma was too busy to eat lunch.」の意味は|忙しすぎて、昼食を食べられなかった|忙しいのに、昼食を食べた|昼食の後、忙しかった|昼食を作るのに忙しかった|too ～ to …は「～すぎて…できない」。
@@ -62,3 +187,21 @@ q057~「Tom has never eaten sushi.」の意味は|すしを一度も食べたこ
 q058~メモ「Dinner is in the fridge. Please heat it up.」から、読む人がすることは|冷蔵庫の夕食を温める|夕食の材料を買う|夕食を作り始める|食器を洗う|fridge＝冷蔵庫、heat up＝温める。
 q059~掲示「Members can use the gym for free.」の意味は|会員は体育館を無料で使える|会員だけが料金を払う|だれでも無料で使える|会員は体育館を使えない|for free＝無料で。
 q060~「The meeting starts at ten. Be there fifteen minutes early.」のとき、行く時刻は|9時45分|10時|10時15分|9時15分|10時の15分前。
+q186~掲示「No food or drinks in the museum.」の意味は|館内で飲食はできない|館内に食堂がある|飲み物だけは飲める|食べ物を売っている|No 〜 は禁止を表す。
+q187~掲示「50% off this week only」の意味は|今週だけ半額|来週から半額|今週は休み|50個限定|only は「〜だけ」。
+q188~掲示「Out of order」が、自動販売機に貼られていたときの意味は|故障中|売切れ|準備中|無料|「調子が悪い、故障している」。
+q189~「Lisa is two years younger than Mike. Mike is fifteen.」のとき、Lisa の年齢は|13歳|15歳|17歳|12歳|15−2＝13。
+q190~「The train leaves at 9:40. It takes twenty minutes to walk to the station.」のとき、間に合うために家を出る、最も遅い時刻は|9時20分|9時40分|9時30分|10時|9時40分の20分前。
+q191~「The shop is open every day except Wednesday.」の意味は|水曜日だけ休み|水曜日だけ開く|毎日開く|毎日休み|except は「〜を除いて」。
+q192~「Children under six can enter for free.」のとき、無料で入れるのは|5歳の子|6歳の子|7歳の子|大人|under six は、6歳未満。
+q193~「You don't have to bring lunch.」の意味は|昼食を持ってこなくてよい|昼食を持ってきてはいけない|昼食を必ず持ってくる|昼食を買ってくる|don't have to は「〜する必要がない」。
+q194~「You must not swim here.」の意味は|ここで泳いではいけない|ここで泳がなくてもよい|ここで泳ぐべきだ|ここで泳げるはずだ|must not は「〜してはいけない」。
+q195~「Sam used to play the guitar.」の意味は|以前はギターを弾いていた|ギターを弾くのに慣れている|今もギターを弾いている|ギターを使って遊んだ|used to は「以前は〜していた」。
+q196~「Few students knew the answer.」の意味は|答えを知る生徒は、ほとんどいなかった|数人の生徒が、答えを知っていた|多くの生徒が、答えを知っていた|全員が、答えを知っていた|few は「ほとんど〜ない」。a few は「少しの」。
+q197~メール「I'm sorry, but I can't go to the party on Sunday. I have to visit my grandmother.」の、用件は|誘いを断ること|祖母を招くこと|日時を尋ねること|お礼を言うこと|日曜日は祖母を訪ねるため行けない。
+q198~「Please return the book by Friday.」の意味は|金曜日までに、本を返す|金曜日から、本を借りる|金曜日まで、本を読み続ける|金曜日だけ、本を返せる|by は期限。until は「〜までずっと」。
+q199~「Anna got up late, so she didn't have time for breakfast.」で、Anna が朝食を食べなかった理由は|寝坊したから|おなかがすいていないから|食べ物がないから|病気だったから|got up late は「遅く起きた」。
+q200~「Jim is the tallest boy in his class.」と同じ意味になるものは|No other boy in his class is taller than Jim.|Jim is not as tall as the other boys.|Every boy is taller than Jim.|Jim is as short as the others.|「ほかのどの男子も、ジムより高くない」。
+q201~「Mary has been waiting for an hour.」の意味は|1時間、待ち続けている|1時間後に、待ち始める|1時間前に、着いた人に会った|1時間だけ、待つつもりだ|have been 〜ing は、今も続く動作。
+q202~「The concert was put off until next Saturday.」の意味は|次の土曜日に延期された|次の土曜日に中止が決まる|前の土曜日に終わった|毎週土曜日に開かれる|put off は「延期する」。
+q203~「Turn right at the second light.」の意味は|2つ目の信号を右に曲がる|2つ目の信号を左に曲がる|信号を2回渡る|右側の明かりを2つつける|light は、ここでは信号。
