@@ -1,9 +1,9 @@
 q001	-
 q002	-
 q003	-
-q004	-
-q005	-
-q006	-
+q004	サンワサプライ「LANケーブル検索 用語集」
+q005	Wikipedia「ツイストペアケーブル」（2022年4月版）
+q006	日本製線 総合カタログ 技術資料
 q007	Wikipedia「シールドケーブル」（2022年4月版）
 q008	-
 q009	-
@@ -14,13 +14,13 @@ q013	公共建築工事標準仕様書（電気設備工事編）令和7年版 6
 q014	公共建築工事標準仕様書（電気設備工事編）令和7年版 6編2.7節
 q015	-
 q016	-
-q017	-
-q018	-
-q019	-
+q017	FOA「OSP Fiber Optics: Termination and Splicing」
+q018	FOA「OSP Fiber Optics: Termination and Splicing」
+q019	FOA「Fiber Optic Safety」
 q020	Wikipedia「OAフロア」（2022年4月版）
 q021	公共建築工事標準仕様書（電気設備工事編）令和7年版 2編2.1.5
-q022	-
-q023	-
+q022	Megger「Structured Cable Certification Tests」
+q023	Megger「Structured Cable Certification Tests」
 q024	-
 q025	-
 q026	Wikipedia「Dynamic Host Configuration Protocol」（2022年4月版）
@@ -30,21 +30,21 @@ q029	-
 q030	-
 q031	電気通信事業法71条
 q032	Wikipedia「IEEE 802.11」（2022年4月版）
-q033	-
-q034	-
-q035	-
-q036	-
+q033	Wikipedia「光ファイバー」（2022年4月版）
+q034	FOA「Fiber Optic Connector Identifier」
+q035	FOA「Fiber Optic Connector Identifier」
+q036	Fluke Networks「Twisted Pair Cabling and 10 Gigabit Cabling」
 q037	Wikipedia「ギガビット・イーサネット」（2022年4月版）
 q038	-
-q039	-
+q039	日本製線 総合カタログ 技術資料
 q040	-
-q041	-
+q041	Fluke Networks「Cable Testing 101: Understanding Near and Far End Crosstalk」
 q042	-
 q043	Wikipedia「19インチラック」（2022年4月版）
 q044	-
 q045	公共建築工事標準仕様書（電気設備工事編）令和7年版 2編2.1.10
-q046	-
-q047	-
+q046	DigiKey TechForum「光ファイバケーブルのスプライシング」
+q047	DigiKey TechForum「光ファイバケーブルのスプライシング」
 q048	フジクラ「90S+ 融着接続機カタログ」
 q049	-
 q050	計算
@@ -52,22 +52,22 @@ q051	計算
 q052	計算
 q053	計算
 q054	計算
-q055	-
+q055	RFC 1918
 q056	Wikipedia「Address Resolution Protocol」（2022年4月版）
 q057	Wikipedia「MACアドレス」（2022年4月版）
 q058	Wikipedia「User Datagram Protocol」（2022年4月版）
 q059	Wikipedia「ダイナミックドメインネームシステム」（2022年4月版）
 q060	Wikipedia「Virtual Local Area Network」（2022年4月版）
-q061	-
+q061	Wikipedia「ルーター」（2022年4月版）
 q062	Wikipedia「Power over Ethernet」（2022年4月版）
 q063	-
-q064	-
-q065	-
+q064	Megger「Structured Cable Certification Tests」
+q065	Megger「Structured Cable Certification Tests」
 q066	計算
 q067	Wikipedia「挿入損失」（2022年4月版）
-q068	-
+q068	Megger「Structured Cable Certification Tests」
 q069	-
-q070	-
+q070	Wikipedia「リンクローカルアドレス」（2022年4月版）
 q071	端末設備等規則8条
 q072	有線電気通信法3条
 q073	有線電気通信設備令17条
@@ -76,17 +76,17 @@ q075	労働安全衛生規則518条
 q076	労働安全衛生規則528条
 q077	労働安全衛生規則527条
 q078	電気工事士法3条
-q079	-
-q080	-
-q081	-
+q079	FOA「Fiber Optic Safety」
+q080	FOA「Fiber Optic Safety」
+q081	Wikipedia「危険予知訓練」（2022年4月版）
 q082	-
 q083	Wikipedia「IPv4」（2022年4月版）
 q084	Wikipedia「ネットワークアドレス変換」（2022年4月版）
 q085	Wikipedia「ネットワーク層」（2022年4月版）
 q087	Wikipedia「ギガビット・イーサネット」（2022年4月版）
 q088	Wikipedia「ジッター」（2022年4月版）
-q089	-
-q090	-
+q089	Fluke Networks「Cable Testing 101: Understanding Near and Far End Crosstalk」
+q090	DigiKey TechForum「光ファイバケーブルのスプライシング」
 q091	アンリツ「OTDRの基礎技術」 Vol.9 7頁
 q092	Wikipedia「HTTPS」（2022年4月版）
 q093	Wikipedia「媒体アクセス制御」（2022年4月版）
@@ -95,7 +95,7 @@ q095	-
 q096	Wikipedia「FTTH」（2022年4月版）
 q097	Wikipedia「受動光ネットワーク」（2022年4月版）
 q098	Wikipedia「Wi-Fi Protected Access」（2022年4月版）
-q099	-
+q099	Wikipedia「CSMA/CA」（2022年4月版）
 q100	Wikipedia「非武装地帯 (コンピュータセキュリティ)」（2022年4月版）
 q101	Wikipedia「DoS攻撃」（2022年4月版）
 q102	Wikipedia「フィッシング (詐欺)」（2022年4月版）
@@ -108,7 +108,7 @@ q108	計算
 q109	計算
 q110	Wikipedia「光増幅器」（2022年4月版）
 q111	Wikipedia「光波長多重通信」（2022年4月版）
-q112	-
+q112	Fluke Networks「Cable Testing 101: Understanding Near and Far End Crosstalk」
 q113	Wikipedia「ツイストペアケーブル」（2022年4月版）
 q114	計算
 q115	計算
@@ -165,22 +165,22 @@ q166	計算
 q167	計算
 q168	計算
 q169	Wikipedia「Maximum Transmission Unit」（2022年4月版）
-q170	-
+q170	RFC 8200
 q171	Wikipedia「Localhost」（2022年4月版）
 q172	Wikipedia「リンクローカルアドレス」（2022年4月版）
-q173	-
+q173	RFC 4632
 q174	Wikipedia「ブロードキャストアドレス」（2022年4月版）
 q175	Wikipedia「Traceroute」（2022年4月版）
-q176	-
+q176	RFC 9293
 q177	Wikipedia「DNSCrypt」（2022年4月版）
 q178	Wikipedia「Simple Mail Transfer Protocol」（2022年4月版）
-q179	-
+q179	Wikipedia「リピータ」（2022年4月版）
 q180	-
 q181	-
-q182	-
+q182	Wikipedia「IEEE 802.1Q」（2022年4月版）
 q183	-
 q184	Wikipedia「サービスセット識別子」（2022年4月版）
-q185	-
+q185	Wikipedia「IEEE 802.11」（2022年4月版）
 q186	Wikipedia「Virtual Private Network」（2022年4月版）
 q187	Wikipedia「侵入検知システム」（2022年4月版）
 q188	Wikipedia「ランサムウェア」（2022年4月版）
@@ -188,7 +188,7 @@ q189	総務省 サイバーセキュリティサイト 用語辞典
 q190	Wikipedia「Registered jack」（2022年4月版）
 q191	-
 q192	Wikipedia「光ファイバー」（2022年4月版）
-q193	-
+q193	FOA「OSP Fiber Optics: Termination and Splicing」
 q194	-
 q195	-
 q196	Wikipedia「米国ワイヤゲージ規格」（2022年4月版）
@@ -196,8 +196,8 @@ q197	計算
 q198	計算
 q199	酸素欠乏症等防止規則3条
 q200	-
-q201	-
-q202	-
+q201	労働安全衛生規則194条の22
+q202	DigiKey TechForum「光ファイバケーブルのスプライシング」
 q203	フジクラ「90S+ 融着接続機カタログ」
 q204	-
 q205	Wikipedia「保安器」（2022年4月版）

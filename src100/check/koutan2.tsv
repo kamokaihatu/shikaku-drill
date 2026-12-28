@@ -55,14 +55,14 @@ q054	計算
 q055	計算
 q056	計算
 q057	計算
-q058	-
+q058	RFC 1918
 q059	Wikipedia「Address Resolution Protocol」（2022年4月版）
 q060	Wikipedia「MACアドレス」（2022年4月版）
 q061	Wikipedia「User Datagram Protocol」（2022年4月版）
 q062	Wikipedia「ダイナミックドメインネームシステム」（2022年4月版）
 q063	Wikipedia「HTTPS」（2022年4月版）
 q064	Wikipedia「Virtual Local Area Network」（2022年4月版）
-q065	-
+q065	Wikipedia「ルーター」（2022年4月版）
 q066	Wikipedia「媒体アクセス制御」（2022年4月版）
 q067	Wikipedia「トランスポート層」（2022年4月版）
 q068	-
@@ -70,7 +70,7 @@ q069	Wikipedia「FTTH」（2022年4月版）
 q070	Wikipedia「受動光ネットワーク」（2022年4月版）
 q071	Wikipedia「IEEE 802.11」（2022年4月版）
 q072	Wikipedia「Wi-Fi Protected Access」（2022年4月版）
-q073	-
+q073	Wikipedia「CSMA/CA」（2022年4月版）
 q074	Wikipedia「Power over Ethernet」（2022年4月版）
 q075	-
 q076	-
@@ -81,9 +81,9 @@ q080	Wikipedia「DoS攻撃」（2022年4月版）
 q081	Wikipedia「フィッシング (詐欺)」（2022年4月版）
 q082	Wikipedia「公開鍵暗号」（2022年4月版）
 q083	Wikipedia「デジタル署名」（2022年4月版）
-q084	-
-q085	-
-q086	-
+q084	Megger「Structured Cable Certification Tests」
+q085	Megger「Structured Cable Certification Tests」
+q086	Fluke Networks「Cable Testing 101: Understanding Near and Far End Crosstalk」
 q087	電気通信事業法3条
 q088	電気通信事業法4条
 q089	電気通信事業法2条
@@ -188,22 +188,22 @@ q193	計算
 q194	計算
 q195	計算
 q196	Wikipedia「Maximum Transmission Unit」（2022年4月版）
-q197	-
+q197	RFC 8200
 q198	Wikipedia「Localhost」（2022年4月版）
 q199	Wikipedia「リンクローカルアドレス」（2022年4月版）
-q200	-
+q200	RFC 4632
 q201	Wikipedia「ブロードキャストアドレス」（2022年4月版）
 q202	Wikipedia「Traceroute」（2022年4月版）
-q203	-
+q203	RFC 9293
 q204	Wikipedia「DNSCrypt」（2022年4月版）
 q205	Wikipedia「Simple Mail Transfer Protocol」（2022年4月版）
-q206	-
+q206	Wikipedia「リピータ」（2022年4月版）
 q207	-
 q208	-
-q209	-
+q209	Wikipedia「IEEE 802.1Q」（2022年4月版）
 q210	-
 q211	Wikipedia「サービスセット識別子」（2022年4月版）
-q212	-
+q212	Wikipedia「IEEE 802.11」（2022年4月版）
 q213	Wikipedia「Virtual Private Network」（2022年4月版）
 q214	Wikipedia「侵入検知システム」（2022年4月版）
 q215	Wikipedia「ランサムウェア」（2022年4月版）
