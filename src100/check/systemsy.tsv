@@ -94,11 +94,11 @@ q093	-
 q094	計算
 q095	IPA「安全なウェブサイトの作り方」改訂第7版
 q096	IPA「安全なウェブサイトの作り方」改訂第7版
-q097	-
-q098	-
+q097	MDN Web Docs web/security/attacks/csrf
+q098	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q099	-
-q100	-
-q101	-
+q100	MDN Web Docs web/http/reference/headers/set-cookie
+q101	MDN Web Docs glossary/cors
 q102	IPA「安全なウェブサイトの作り方」改訂第7版
 q103	-
 q104	フィッシング対策協議会「フィッシングレポート2024」
@@ -107,7 +107,7 @@ q106	-
 q107	-
 q108	-
 q109	-
-q110	-
+q110	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q111	-
 q112	-
 q113	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
