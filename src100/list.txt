@@ -309,6 +309,7 @@ kanken2|漢検2級|教養
 kisho|気象予報士|教養
 syuryo|狩猟免許（網猟・わな猟・銃猟）|教養
 soutei|装蹄師（2級認定）|教養
+casino|カジノディーラー|教養
 nagoyakanko|名古屋観光検定|レア検定
 jinja|神社検定|レア検定
 kouko|考古検定|レア検定

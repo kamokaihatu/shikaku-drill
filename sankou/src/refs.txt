@@ -599,6 +599,8 @@ SAKE DIPLOMA|公式 https://www.sommelier.jp/exam/sake-diploma
 ワイン検定;SAKE検定|公式 https://www.sommelier.jp/certifications
 @日本酒サービス研究会・酒匠研究会連合会|例題 https://ssi-w.com/sales/exam-example/
 kikisake
+@日本カジノスクール（ディーラーの資格試験の案内）|公式 https://casino-dealer.jp/qualfication/
+casino
 @日本ビール検定|公式 https://beerken.jp/|例題 https://beerken.jp/exercise/|教材 https://beerken.jp/books/
 日本ビール検定
 @全日本コーヒー商工組合連合会|公式 https://kentei.jcqa.org/

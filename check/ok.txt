@@ -58,3 +58,6 @@ dojochosa|q031|niteru|トリクロロエチレンとテトラクロロエチレ�
 dojochosa|q028|kuichigai|ふっ素とほう素は別の物質で、値が違う（施行規則別表第四）
 kenkokisho|q027|gotou|0.6を15倍すると9℃下がる、という途中の値で、正解は21℃で正しい
 shukatsu|q048|niteru|q020と同じ内容。公開後の番号は変えない決まりなので残す
+kikisake|q001|kanji|唎酒師は資格の正式な表記
+casino|q131|gotou|賭金の損10,000円とインシュランスの得10,000円で、差し引き0円
+casino|q155|niteru|赤と偶数の別の賭けの問題
