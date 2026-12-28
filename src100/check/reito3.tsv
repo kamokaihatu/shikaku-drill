@@ -1,26 +1,26 @@
 q001	Wikipedia「蒸気圧縮冷凍サイクル」（2022年4月版）
 q002	計算
 q003	計算
-q004	-
-q005	-
-q006	-
-q007	-
+q004	計算で確認
+q005	SWEP「Technical handbook for Refrigeration Applications」 3.4
+q006	SWEP「Technical handbook for Refrigeration Applications」 2.3
+q007	SWEP「Technical handbook for Refrigeration Applications」 3.1
 q008	-
-q009	-
-q010	-
+q009	冷凍保安規則関係例示基準 20.1、Wikipedia「アンモニア」（2022年4月版）
+q010	経済産業省 冷媒ガスの変更を安全に行うためのガイドライン
 q011	Wikipedia「蒸気圧縮冷凍サイクル」（2022年4月版）
-q012	-
+q012	SWEP「Technical handbook for Refrigeration Applications」 4.2
 q013	-
-q014	-
+q014	FMLink「Troubleshooting Refrigeration System Problems」
 q015	Wikipedia「冷却塔」（2022年4月版）
-q016	-
+q016	ACHR News「More Troubleshooting Tips」（J. Tomczyk）
 q017	-
 q018	-
-q019	-
+q019	冷凍保安規則関係例示基準 8.11
 q020	茨城県の冷凍の手引き（four.pdf）
 q021	茨城県の冷凍の手引き（four.pdf）
 q022	-
-q023	-
+q023	SWEP「Technical handbook for Refrigeration Applications」 2.4
 q024	高圧ガス保安法2条
 q025	高圧ガス保安法施行令4条
 q026	冷凍保安規則38条
@@ -99,17 +99,17 @@ q099	計算
 q100	計算
 q101	計算
 q102	計算
-q103	-
+q103	SWEP「Technical handbook for Refrigeration Applications」 2.3
 q104	-
-q105	-
-q106	-
+q105	SWEP「Technical handbook for Refrigeration Applications」 3.4
+q106	SWEP「Technical handbook for Refrigeration Applications」 2.4
 q107	Wikipedia「熱交換器」（2022年4月版）
 q108	-
 q109	東京都環境局の自然冷媒ガイド（nr-guide）
 q110	ASHRAE Handbook—Refrigeration 2018 2章
-q111	-
+q111	SWEP「Technical handbook for Refrigeration Applications」5.4
 q112	-
-q113	-
+q113	SWEP「Technical handbook for Refrigeration Applications」 3.2
 q114	-
 q115	Danfoss「Industrial Refrigeration」1.2.1
 q116	-
@@ -118,15 +118,15 @@ q118	-
 q119	-
 q120	-
 q121	-
-q122	-
+q122	ACHR News「More Troubleshooting Tips」（J. Tomczyk）
 q123	-
 q124	-
 q125	-
 q126	-
 q127	-
-q128	-
-q129	-
-q130	-
+q128	SWEP「Technical handbook for Refrigeration Applications」 2.5
+q129	SWEP「Technical handbook for Refrigeration Applications」 2.5
+q130	Wikipedia「シリカゲル」（2022年4月版）
 q131	-
 q132	-
 q133	-
@@ -136,14 +136,14 @@ q136	経済産業省 冷凍関係の例示基準の資料（kisei2-6-1.pdf）
 q137	-
 q138	-
 q139	-
-q140	-
-q141	-
+q140	冷凍保安規則関係例示基準 20.1、20.2
+q141	冷凍保安規則関係例示基準 20.2
 q142	-
 q143	-
-q144	-
-q145	-
-q146	-
-q147	-
+q144	冷凍保安規則関係例示基準 8.8
+q145	冷凍保安規則関係例示基準 8.2
+q146	冷凍保安規則関係例示基準 8.15
+q147	冷凍保安規則関係例示基準 6
 q148	-
 q149	-
 q150	-
@@ -170,7 +170,7 @@ q171	計算
 q172	計算
 q173	計算
 q174	Wikipedia「蒸気圧縮冷凍サイクル」（2022年4月版）
-q175	-
+q175	SWEP「Technical handbook for Refrigeration Applications」 2.1
 q176	-
 q177	計算
 q178	計算
@@ -180,30 +180,30 @@ q181	-
 q182	-
 q183	-
 q184	-
-q185	-
+q185	SWEP「Technical handbook for Refrigeration Applications」 4.2
 q186	-
 q187	茨城県の冷凍の手引き（four.pdf）
-q188	-
-q189	-
+q188	冷凍保安規則関係例示基準 20.1
+q189	SWEP「Technical handbook for Refrigeration Applications」 2.5
 q190	-
 q191	計算
 q192	計算
 q193	計算
 q194	計算
 q195	-
-q196	-
-q197	-
+q196	SWEP「Technical handbook for Refrigeration Applications」 1.3
+q197	SWEP「Technical handbook for Refrigeration Applications」 4.2
 q198	-
-q199	-
-q200	-
-q201	-
+q199	SWEP「Technical handbook for Refrigeration Applications」 3.2
+q200	SWEP「Technical handbook for Refrigeration Applications」 3.2
+q201	SWEP「Technical handbook for Refrigeration Applications」 3.2
 q202	-
-q203	-
+q203	SWEP「Technical handbook for Refrigeration Applications」 4.1
 q204	Wikipedia「熱伝導」（2022年4月版）
 q205	-
 q206	-
 q207	-
 q208	-
 q209	-
-q210	-
+q210	Danfoss「Refrigeration - an introduction to the basics」
 q211	-
