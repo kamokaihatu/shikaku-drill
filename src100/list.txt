@@ -256,6 +256,7 @@ genai|生成AIパスポート|IT・データ
 gken|G検定|IT・データ
 dskentei|データサイエンティスト検定（DS検定）|IT・データ
 toukei3|統計検定3級|IT・データ
+toukei4|統計検定4級|IT・データ
 toukei2|統計検定2級|IT・データ
 linuc1|LinuCレベル1／LPIC-1|IT・データ
 ccna|CCNA|IT・データ
