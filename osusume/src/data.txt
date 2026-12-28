@@ -326,6 +326,7 @@ kimono|biyo,shumi|1|30|1|試|-|
 hoseki|biyo,shumi|1|20|0|試|-|
 neko|shumi|1|15|1|試|-|
 ohaka|shumi|2|40|1|試|?|2級は、お墓やお墓に関連する仕事をしている人が受けられます。実務の年数は問われません。1級は2級の合格者が受けられます。
+petsou|shumi,fukushi|1|15|1|試|a18/?|25問の四択の検定です。東京と大阪で、年に1回あります。協会のテキストから出題されます。
 tori|shumi|1|20|0|試|-|
 bosai|shobo,shumi|1|20|1|試|-|
 kocha|shoku,shumi|1|20|1|試|-|
