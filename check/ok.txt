@@ -44,3 +44,7 @@ python|q191|hint|deepcopyでaが変わらないことを問う問題で、初め
 keisoushi|q033|gotou|6,000L＝6m³で、単位を直した値として正しい
 keisoushi|q096|gotou|64個から2つを除くと62個で正しい
 gijutsukankyo|q133|kuichigai|健康被害のおそれがある土地と、ない土地で、指定の名が違うので正しい
+kanken3|q159|kanji|部首の形をそのまま示すため
+kanken3|q160|kanji|部首の形をそのまま示すため
+kanken3|q170|kanji|部首の形をそのまま示すため
+kanken2|q190|kanji|部首の形をそのまま示すため
