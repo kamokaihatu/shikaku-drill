@@ -1,6 +1,6 @@
 q001	Microsoft ML for Beginners 1-Introduction/README
 q002	Microsoft ML for Beginners 1-Introduction/README
-q003	-
+q003	Wikipedia「フレーム問題」（2022年4月版）
 q004	Dive into Deep Learning chapter_introduction/index
 q005	Dive into Deep Learning chapter_introduction/index
 q006	scikit-learn公式文書 modules/linear_model
@@ -40,7 +40,7 @@ q039	scikit-learn公式文書 modules/grid_search
 q040	Dive into Deep Learning chapter_convolutional-modern/alexnet
 q041	-
 q042	Dive into Deep Learning chapter_introduction/index
-q043	-
+q043	Wikipedia「次元の呪い」（2022年4月版）
 q044	Dive into Deep Learning chapter_multilayer-perceptrons/mlp
 q045	Dive into Deep Learning chapter_linear-classification/softmax-regression-scratch
 q046	Dive into Deep Learning chapter_optimization/gd
@@ -71,14 +71,14 @@ q070	-
 q071	Microsoft AI for Beginners lessons/README
 q072	Dive into Deep Learning chapter_introduction/index
 q073	Dive into Deep Learning chapter_introduction/index
-q074	-
-q075	-
+q074	Wikipedia「技術的特異点」（2022年4月版）
+q075	Wikipedia「中国語の部屋」（2022年4月版）
 q076	Microsoft AI for Beginners lessons/README
 q077	Microsoft AI for Beginners lessons/README
 q078	Microsoft AI for Beginners lessons/README
-q079	-
-q080	-
-q081	-
+q079	Wikipedia「幅優先探索」（2022年4月版）
+q080	Wikipedia「ミニマックス法」（2022年4月版）
+q081	Wikipedia「モンテカルロ法」（2022年4月版）
 q082	Microsoft ML for Beginners 4-Classification/README
 q083	scikit-learn公式文書 modules/neighbors
 q084	scikit-learn公式文書 modules/tree
@@ -155,12 +155,12 @@ q154	Dive into Deep Learning chapter_introduction/index
 q155	scikit-learn公式文書 modules/feature_extraction
 q156	scikit-learn公式文書 modules/feature_extraction
 q157	-
-q158	-
+q158	Wikipedia「構文解析」（2022年4月版）
 q159	Microsoft AI for Beginners lessons/README
 q160	Dive into Deep Learning chapter_natural-language-processing-pretraining/word2vec
 q161	計算
 q162	Dive into Deep Learning chapter_natural-language-processing-applications/sentiment-analysis-and-dataset
-q163	-
+q163	Wikipedia「固有表現抽出」（2022年4月版）
 q164	Hugging Face Transformers公式文書 internal/audio_utils
 q165	Hugging Face Transformers公式文書 tasks/text-to-speech
 q166	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/index
@@ -192,7 +192,7 @@ q191	-
 q192	-
 q193	-
 q194	-
-q195	-
+q195	Wikipedia「フィルターバブル」（2022年4月版）
 q196	Microsoft AI for Beginners lessons/README
 q197	-
 q198	-

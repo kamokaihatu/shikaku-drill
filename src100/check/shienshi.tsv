@@ -2,9 +2,9 @@ q001	-
 q002	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q003	OWASP Cheat Sheet「Password Storage」
 q004	フィッシング対策協議会「フィッシングレポート2024」（パスキー・DMARC）
-q005	-
+q005	Wikipedia「シングルサインオン」（2022年4月版）
 q006	RFC 7636
-q007	-
+q007	Wikipedia「Online Certificate Status Protocol」（2022年4月版）
 q008	-
 q009	IPA「安全なウェブサイトの作り方」改訂第7版
 q010	IPA「安全なウェブサイトの作り方」改訂第7版
@@ -15,10 +15,10 @@ q014	IPA「安全なウェブサイトの作り方」改訂第7版
 q015	IPA「安全なウェブサイトの作り方」改訂第7版
 q016	-
 q017	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
-q018	-
+q018	Wikipedia「DNS Security Extensions」（2022年4月版）
 q019	-
 q020	-
-q021	-
+q021	Wikipedia「IPsec」（2022年4月版）
 q022	-
 q023	IPA「共通脆弱性評価システムCVSS v3概説」
 q024	-
@@ -26,7 +26,7 @@ q025	デジタル・フォレンジック研究会「証拠保全ガイドライ
 q026	-
 q027	-
 q028	-
-q029	-
+q029	Wikipedia「ハニーポット」（2022年4月版）
 q030	情報処理促進法21条〜23条
 q031	OWASP Cheat Sheet「Credential Stuffing Prevention」
 q032	MDN用語集 Digital signature
@@ -53,16 +53,16 @@ q052	-
 q053	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q054	フィッシング対策協議会「フィッシングレポート2024」（パスキー・DMARC）
 q055	IPA「情報セキュリティ10大脅威 2026 組織編」解説書
-q056	-
-q057	-
+q056	Wikipedia「DoS攻撃」（2022年4月版）
+q057	Wikipedia「ARPスプーフィング」（2022年4月版）
 q058	-
 q059	-
-q060	-
+q060	Wikipedia「IPsec」（2022年4月版）
 q061	IPA「共通脆弱性識別子CVE概説」
 q062	IPA「共通脆弱性評価システムCVSS v3概説」
 q063	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q064	-
-q065	-
+q065	Wikipedia「ペネトレーションテスト」（2022年4月版）
 q066	-
 q067	OWASP Cheat Sheet「Logging」
 q068	-
@@ -83,23 +83,23 @@ q082	IPA「安全なウェブサイトの作り方」改訂第7版
 q083	IPA「情報セキュリティ10大脅威 2026 組織編」解説書
 q084	フィッシング対策協議会「フィッシングレポート2024」
 q085	OWASP Cheat Sheet「Multifactor Authentication」（MFA Fatigue）
-q086	-
-q087	-
+q086	Wikipedia「サイドチャネル攻撃」（2022年4月版）
+q087	Wikipedia「リバースプロキシ」（2022年4月版）
 q088	-
-q089	-
+q089	Wikipedia「IEEE 802.1X」（2022年4月版）
 q090	-
 q091	-
 q092	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q093	総務省「迷惑メール対策技術の導入状況」（OP25B・SMTP AUTH）
 q094	総務省「迷惑メール対策技術の導入状況」（OP25B・SMTP AUTH）
-q095	-
+q095	Wikipedia「STARTTLS」（2022年4月版）
 q096	内閣官房「インターネットの安全・安心ハンドブック」用語集（復元・S/MIME）
 q097	IPA「中小企業のためのセキュリティインシデント対応の手引き」（2026年6月）
 q098	IPA「中小企業のためのセキュリティインシデント対応の手引き」（2026年6月）
 q099	-
 q100	-
 q101	経済産業省 産業サイバーセキュリティ研究会 用語集（ぜい弱性・脅威・真正性・耐タンパ・タイムスタンプ・ハッシュ値・SOC）
-q102	-
+q102	Wikipedia「JPCERT/CC」（2022年4月版）
 q103	-
 q104	-
 q105	IPA「組織における内部不正防止ガイドライン」第5版
@@ -123,7 +123,7 @@ q122	個人情報保護法24条
 q123	個人情報保護法25条
 q124	-
 q125	-
-q126	-
+q126	Wikipedia「RSA暗号」（2022年4月版）
 q127	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
 q128	-
 q129	MDN用語集 Digital signature
@@ -149,15 +149,15 @@ q148	OWASP Cheat Sheet「SQL Injection Prevention」（Least Privilege）
 q149	OWASP Cheat Sheet「File Upload」
 q150	OWASP Cheat Sheet「Deserialization」
 q151	OWASP Cheat Sheet「Unvalidated Redirects and Forwards」
-q152	-
+q152	Wikipedia「競合状態」（2022年4月版）
 q153	-
-q154	-
+q154	Wikipedia「ファジング」（2022年4月版）
 q155	OWASP Cheat Sheet「Threat Modeling」
 q156	-
 q157	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
 q158	OWASP Cheat Sheet「Error Handling」
-q159	-
-q160	-
+q159	Wikipedia「データ実行防止」（2022年4月版）
+q160	Wikipedia「PaX」（2022年4月版）
 q161	-
 q162	OWASP Cheat Sheet「Vulnerable Dependency Management」
 q163	Microsoft Learn教材 manage-security-controls-identity-access/14-microsoft-entra-pass-through-authentication
@@ -168,8 +168,8 @@ q167	Microsoft Learn教材 describe-azure-identity-access-security/7-describe-ze
 q168	-
 q169	-
 q170	MDN Web Docs glossary/dns_over_https
-q171	-
-q172	-
+q171	Wikipedia「IPsec」（2022年4月版）
+q172	Wikipedia「IPsec」（2022年4月版）
 q173	-
 q174	-
 q175	-

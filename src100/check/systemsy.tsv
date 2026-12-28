@@ -6,7 +6,7 @@ q005	Microsoft .NETアーキテクチャガイド microservices/data-sovereignty
 q006	Microsoft .NETアーキテクチャガイド cloud-native/relational-vs-nosql-data
 q007	-
 q008	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
-q009	-
+q009	Wikipedia「索引 (データベース)」（2022年4月版）
 q010	Microsoft Learn教材 design-data-storage-solution-for-relational-data/5-recommend-database-scalability
 q011	Microsoft Learn教材 understand-concurrency-postgresql/3-understand-isolation-levels
 q012	PostgreSQL公式文書 backup
@@ -19,17 +19,17 @@ q018	Kubernetes公式文書 concepts/_index
 q019	MDN Web Docs glossary/cdn
 q020	Microsoft Learn教材 introduction-to-secure-devops/1-introduction
 q021	Microsoft .NETアーキテクチャガイド cloud-native/devops
-q022	-
+q022	Wikipedia「リファクタリング (プログラミング)」（2022年4月版）
 q023	Microsoft .NETアーキテクチャガイド maui/unit-testing
 q024	-
-q025	-
+q025	Wikipedia「スクラム (ソフトウェア開発)」（2022年4月版）
 q026	Kubernetes公式文書 concepts/deployment
 q027	Azure公式文書 bicep/bicep
 q028	Microsoft Learn教材 operate-with-devops/6-explore-resiliency-with-site-reliability-engineering
 q029	-
 q030	Kubernetes公式文書 concepts/observability
 q031	-
-q032	-
+q032	Wikipedia「可用性」（2022年4月版）
 q033	-
 q034	Microsoft .NETアーキテクチャガイド cloud-native/distributed-data
 q035	Microsoft .NETアーキテクチャガイド cloud-native/distributed-data
@@ -53,7 +53,7 @@ q052	Microsoft Learn教材 describe-how-git-manages-source-control/5-explain-fun
 q053	計算
 q054	-
 q055	Microsoft Learn教材 introduction-to-devops/3-explore-devops-journey
-q056	-
+q056	Wikipedia「Lint」（2022年4月版）
 q057	Microsoft Learn教材 deliver-with-devops/4-explore-progressive-exposure-techniques
 q058	計算
 q059	Microsoft Learn教材 operate-with-devops/6-explore-resiliency-with-site-reliability-engineering
@@ -90,7 +90,7 @@ q089	-
 q090	計算
 q091	計算
 q092	-
-q093	-
+q093	Wikipedia「ページフォールト」（2022年4月版）
 q094	計算
 q095	IPA「安全なウェブサイトの作り方」改訂第7版
 q096	IPA「安全なウェブサイトの作り方」改訂第7版
@@ -112,13 +112,13 @@ q111	Microsoft Learn教材 describe-azure-identity-access-security/8-describe-de
 q112	Kubernetes公式文書 concepts/cloud-native-security
 q113	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
 q114	-
-q115	-
+q115	Wikipedia「非機能要件」（2022年4月版）
 q116	-
 q117	Microsoft Learn教材 introduction-to-devops/3-explore-devops-journey
-q118	-
-q119	-
-q120	-
-q121	-
+q118	Wikipedia「ユースケース図」（2022年4月版）
+q119	Wikipedia「シーケンス図」（2022年4月版）
+q120	Wikipedia「状態遷移図」（2022年4月版）
+q121	Wikipedia「データフロー図」（2022年4月版）
 q122	Microsoft .NETアーキテクチャガイド cloud-native/leverage-containers-orchestrators
 q123	Microsoft .NETアーキテクチャガイド microservices/communication-in-microservice-architecture
 q124	Microsoft .NETアーキテクチャガイド microservices/direct-client-to-microservice-communication-versus-the-api-gateway-pattern
@@ -131,11 +131,11 @@ q130	Microsoft Learn教材 design-resilient-code-interfaces/2-examine-interface-
 q131	Microsoft .NETアーキテクチャガイド modern-web-apps-azure/architectural-principles
 q132	Microsoft .NETアーキテクチャガイド maui/dependency-injection
 q133	Microsoft .NETアーキテクチャガイド microservices/integration-event-based-microservice-communications
-q134	-
+q134	Wikipedia「Strategy パターン」（2022年4月版）
 q135	Microsoft Learn教材 explore-package-dependencies/6-decompose-your-system
 q136	Microsoft Learn教材 explore-package-dependencies/6-decompose-your-system
 q137	-
-q138	-
+q138	Wikipedia「リバースエンジニアリング」（2022年4月版）
 q139	-
 q140	-
 q141	計算
@@ -146,17 +146,17 @@ q145	計算
 q146	-
 q147	Microsoft Learn教材 improve-code-performance-github-copilot-agent/2-examine-performance-profiling-code-efficiency
 q148	PostgreSQL公式文書 high-availability
-q149	-
+q149	Wikipedia「結果整合性」（2022年4月版）
 q150	PostgreSQL公式文書 ref/prepare_transaction
 q151	Microsoft .NETアーキテクチャガイド maui/accessing-remote-data
 q152	-
-q153	-
+q153	Wikipedia「楽観的並行性制御」（2022年4月版）
 q154	Microsoft .NETアーキテクチャガイド cloud-native/relational-vs-nosql-data
 q155	MDN Web Docs web/api/websockets_api
 q156	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
 q157	Kubernetes公式文書 concepts/job
 q158	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
-q159	-
+q159	Wikipedia「DNSラウンドロビン」（2022年4月版）
 q160	Kubernetes公式文書 concepts/cloud-controller
 q161	計算
 q162	計算
@@ -167,14 +167,14 @@ q166	Kubernetes公式文書 concepts/_index
 q167	-
 q168	Microsoft Learn教材 configure-provision-environments/4-configure-automated-integration-functional-test-automation
 q169	-
-q170	-
-q171	-
+q170	Wikipedia「回帰テスト」（2022年4月版）
+q171	Wikipedia「負荷テスト」（2022年4月版）
 q172	Microsoft Learn教材 configure-provision-environments/4-configure-automated-integration-functional-test-automation
 q173	計算
 q174	計算
 q175	計算
 q176	-
-q177	-
+q177	Wikipedia「コードレビュー」（2022年4月版）
 q178	Microsoft .NETアーキテクチャガイド cloud-native/devops
 q179	Microsoft Learn教材 identify-technical-debt/4-introduction-technical-debt
 q180	Microsoft Learn教材 describe-how-git-manages-source-control/4-identify-function-basic-git-commands
@@ -197,6 +197,6 @@ q196	計算
 q197	計算
 q198	-
 q199	-
-q200	-
-q201	-
-q202	-
+q200	Wikipedia「スタブ」（2022年4月版）
+q201	Wikipedia「ユーザビリティテスト」（2022年4月版）
+q202	Wikipedia「バージョン管理システム」（2022年4月版）
