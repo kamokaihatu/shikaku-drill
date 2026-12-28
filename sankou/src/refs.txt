@@ -184,7 +184,7 @@ tokukan
 @日本生態系協会|公式 https://www.biotop-kanrishi.org/|過去問（会員用） https://www.biotop-kanrishi.org/biokan_05.htm
 ビオトープ管理士
 @全国ビルメンテナンス協会
-ビルクリーニング技能士|公式 https://www.j-bma.or.jp/qualification-training/building-cleaning|過去問 https://www.j-bma.or.jp/notice/114164
+bldgclean|公式 https://www.j-bma.or.jp/qualification-training/building-cleaning|過去問 https://www.j-bma.or.jp/notice/114164
 @建築技術教育普及センター|公式 https://www.jaeic.or.jp/
 kenchikushi1|過去問 https://www.jaeic.or.jp/shiken/1k/1k-mondai.html
 kenchikushi2|過去問 https://www.jaeic.or.jp/shiken/2k/2k-mondai.html
