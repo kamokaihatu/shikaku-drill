@@ -10,7 +10,7 @@ q/<試験>.txt の形
 番号は ids.tsv で決まる（学習記録のキー）。問いの文を直すときは ids.tsv の文も同じに直す。新しい問いには続きの番号が付く。"""
 import json,os,sys
 S=os.path.dirname(os.path.abspath(__file__))
-ORDER=[('口述・面接',['anzen','eisei','kaijidairi','shoshi','chosashi','benrishi','drone','fp1','eiken2','eiken3']),
+ORDER=[('口述・面接',['anzen','eisei','kaijidairi','shoshi','chosashi','benrishi','drone','glider','fp1','eiken2','eiken3']),
        ('施工管理の2次検定（記述）',['keiken','sekokyotsu','sekodoboku','sekokenchiku','sekodenki','sekotsushin','sekokan','sekozoen','sekokenki'])]
 ids={}
 if os.path.exists(S+'/ids.tsv'):

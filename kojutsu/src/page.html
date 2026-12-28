@@ -79,7 +79,7 @@ const link=s=>esc(s).replace(/https:\/\/[A-Za-z0-9.\/_-]+/g,u=>`<a href="${u}">$
 const today=()=>{const d=new Date();return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
 const byId=Object.fromEntries(ALL.map(o=>[o.id,o])),exOf=x=>EX.find(e=>e.x===x);
 
-const REL={roudouanzen:"労働安全コンサルタント",eiseicon:"労働衛生コンサルタント",kaijidairi:"海事代理士",shoshi:"司法書士",chosashi:"土地家屋調査士",benrishi:"弁理士",drone1:"1等無人航空機操縦士",drone2:"2等無人航空機操縦士",fp1:"FP技能検定1級",eiken2:"英検2級",eiken3:"英検3級",doboku1:"1級土木",doboku2:"2級土木",kenseko1:"1級建築",kenseko2:"2級建築",denkiseko1:"1級電気",denkiseko2:"2級電気",tsushinseko1:"1級電気通信",tsushinseko2:"2級電気通信",kankoji1:"1級管",kankoji2:"2級管",zoen1:"1級造園",zoen2:"2級造園",kenki1:"1級建設機械"};
+const REL={glider:"上級滑空機（ピュアグライダー）",roudouanzen:"労働安全コンサルタント",eiseicon:"労働衛生コンサルタント",kaijidairi:"海事代理士",shoshi:"司法書士",chosashi:"土地家屋調査士",benrishi:"弁理士",drone1:"1等無人航空機操縦士",drone2:"2等無人航空機操縦士",fp1:"FP技能検定1級",eiken2:"英検2級",eiken3:"英検3級",doboku1:"1級土木",doboku2:"2級土木",kenseko1:"1級建築",kenseko2:"2級建築",denkiseko1:"1級電気",denkiseko2:"2級電気",tsushinseko1:"1級電気通信",tsushinseko2:"2級電気通信",kankoji1:"1級管",kankoji2:"2級管",zoen1:"1級造園",zoen2:"2級造園",kenki1:"1級建設機械"};
 
 /* ---- 記録 ---- */
 const fresh=()=>({v:1,rec:{},memo:{},hide:false,auto:true,rate:1,voice:""});
