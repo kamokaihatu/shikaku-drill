@@ -47,8 +47,9 @@ ama3
 ama4
 rikumu2
 kaitsu4
+kaitsu3
 koutsu
-第1級総合無線通信士;第2級総合無線通信士;第3級総合無線通信士;第1級海上無線通信士;第2級海上無線通信士;第3級海上無線通信士;国内電信級陸上特殊無線技士
+第1級総合無線通信士;第2級総合無線通信士;第3級総合無線通信士;第1級海上無線通信士;第2級海上無線通信士;国内電信級陸上特殊無線技士
 @日本プラントメンテナンス協会|公式 https://www.kikaihozenshi.jp/|過去問 https://www.kikaihozenshi.jp/questions/|教材 https://www.kikaihozenshi.jp/book/
 hozen
 hozenkikai

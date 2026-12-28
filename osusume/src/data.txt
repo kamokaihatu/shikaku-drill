@@ -27,6 +27,7 @@ rikutoku2|musen|1|20|1|試|-|
 rikutoku1|musen|3|80|2|試|-|
 kaitoku1|musen,norimono|2|50|1|試|-|英語と、電気通信術（通話表を使う電話の送受話）の試験もあります。
 kaitsu4|musen,norimono|2|80|1|試|-|
+kaitsu3|musen,norimono|3|150|1|試|-|英会話の試験と、電気通信術（電話の送受話と、直接印刷電信の送信）の試験もあります。
 rikumu1|musen|5|700|1|試|-|
 rikumu2|musen|4|400|1|試|-|
 kaitoku2|musen,norimono|1|20|1|試|-|
