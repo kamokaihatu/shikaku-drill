@@ -1,0 +1,28 @@
+@英検3級（面接）|口述|eiken3
+>形式|面接委員は1人で、約5分です。20秒の黙読、音読、カードの文についての質問1つ、絵についての質問2つ、自分のことについての質問2つの順です（英検の公式ページ）。
+>答え方|主語と動詞のある文で答えます。聞き取れないときは Pardon? や Could you say that again, please? と言ってかまいません。
+>この練習|カードの文も質問も、このページのために作ったものです。絵の質問は、絵の代わりに場面を日本語で書いてあります。
+#カード1　図書館
+~Card 1: City Libraries|Many cities in Japan have large libraries. People can borrow books and magazines there. Some libraries have story time for children, so many families visit them on weekends. Libraries are useful places for everyone.
+[en]Please read the passage aloud.|声に出して最後まで読めれば大丈夫です。タイトルから読みます。長い単語は magazines（マガズィーンズ）、families（ファミリーズ）に気をつけます。|タイトルから読む；止まらずに読む；文の終わりで区切る|音読
+[en]Please look at the passage. Why do many families visit some libraries on weekends?|Because they have story time for children.|Because で始める；some libraries を they に言いかえる|パッセージの質問
+[en]（絵：女の人がカウンターの前で、本を3冊持っています）How many books is the woman holding?|She is holding three books.|She is holding；three books（複数のs）|絵の質問
+[en]（絵：男の子が、いすにすわろうとしています）What is the boy going to do?|He is going to sit on a chair.|He is going to；動詞は原形|絵の質問
+[en]What do you like to do in your free time?|I like to listen to music. （I like reading comic books. など）|I like to ＋動詞；自分のことを1文で|自分のこと
+[en]Have you ever been to a zoo? — Yes. / No. (Yes) Please tell me more. (No) Where do you want to go next summer?|Yes の例：I went to a zoo with my family last month. I saw some lions. No の例：I want to go to Okinawa.|Yes か No を先に言う；追加の質問に2文で|自分のこと
+#カード2　お弁当
+~Card 2: Lunch Boxes|Many people in Japan bring lunch boxes to work or school. They often put rice, fish and vegetables in them. Making lunch at home is cheaper than eating at a restaurant, so it is popular with many people.
+[en]Please read the passage aloud.|タイトルから読みます。vegetables（ヴェジタブルズ）、cheaper（チーパー）、restaurant（レストラント）に気をつけます。|タイトルから読む；止まらずに読む|音読
+[en]Please look at the passage. Why is making lunch at home popular with many people?|Because it is cheaper than eating at a restaurant.|Because；it に言いかえる；cheaper than|パッセージの質問
+[en]（絵：テーブルの上に、りんごが4つあります）How many apples are there on the table?|There are four apples on the table.|There are；four apples|絵の質問
+[en]（絵：女の子が、冷蔵庫の前で水を飲んでいます）What is the girl doing?|She is drinking water.|She is ＋ing|絵の質問
+[en]What time do you usually go to bed?|I usually go to bed at eleven.|I usually；at ＋時刻|自分のこと
+[en]Do you like cooking? — Yes. / No. (Yes) What do you like to cook? (No) What is your favorite food?|Yes の例：I like to cook curry and rice. No の例：My favorite food is ramen.|Yes か No を先に；文で答える|自分のこと
+#カード3　夏まつり
+~Card 3: Summer Festivals|There are many summer festivals in Japan. People enjoy dancing, music and food from small shops. Fireworks are beautiful at night, so a lot of people take pictures of them. Summer festivals are fun for both children and adults.
+[en]Please read the passage aloud.|タイトルから読みます。fireworks（ファイアワークス）、beautiful（ビューティフル）、adults（アダルツ）に気をつけます。|タイトルから読む；止まらずに読む|音読
+[en]Please look at the passage. Why do a lot of people take pictures of fireworks?|Because they are beautiful at night.|Because；fireworks を they に|パッセージの質問
+[en]（絵：男の人が、店で焼きそばを作っています）What is the man doing?|He is cooking noodles.|He is ＋ing|絵の質問
+[en]（絵：ベンチの下に、犬がいます）Where is the dog?|It is under the bench.|It is；under the bench|絵の質問
+[en]How do you usually go to the station?|I usually go there by bike. （I walk to the station. など）|by ＋乗り物；a をつけない|自分のこと
+[en]Do you like to travel? — Yes. / No. (Yes) Where do you want to go? (No) What do you do on Sundays?|Yes の例：I want to go to Hokkaido because I like snow. No の例：I usually watch TV at home.|Yes か No を先に；理由を足せると良い|自分のこと

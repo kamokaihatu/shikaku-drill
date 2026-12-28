@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>口述・面接・2次記述の練習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#1d2625;--sub:#5d6b69;--line:#d9dfdc;--acc:#0f766e;--onacc:#fff;--accbg:#e1f2ef;--ok:#15803d;--ng:#b42318;--ngbg:#fde8e6}
+@media (prefers-color-scheme:dark){:root{--bg:#141918;--card:#1d2423;--ink:#e8eeec;--sub:#9fb0ad;--line:#33403e;--acc:#4fd1c0;--onacc:#10201d;--accbg:#173431;--ok:#6fdc8c;--ng:#ff8a7d;--ngbg:#3a1d1a}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.65;padding:max(10px,env(safe-area-inset-top)) 12px 32px}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:17px;margin:2px 0 10px}
+h2{font-size:16px;margin:20px 0 6px}
+p{margin:0 0 10px}
+a{color:var(--acc)}
+.home{font-size:13px;font-weight:400;margin-right:8px}
+button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.main{width:100%;background:var(--acc);color:var(--onacc);border-color:var(--acc);font-weight:700;min-height:50px}
+.wide{width:100%;margin-top:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+.small{font-size:13px;color:var(--sub)}
+.pick{display:grid;gap:8px}
+.pick button{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;width:100%}
+.pick b{overflow-wrap:anywhere}
+.pick span{font-size:13px;color:var(--sub);white-space:nowrap}
+.info{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:14px;margin:0}
+.info dt{font-weight:700;white-space:nowrap}
+.info dd{margin:0;overflow-wrap:anywhere}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.top button{min-height:44px;padding:4px 12px;font-size:14px}
+.q{font-size:19px;font-weight:700;line-height:1.55;margin:0 0 12px;overflow-wrap:anywhere}
+.q:focus,h2:focus{outline:0}
+.ctx{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.ctx b{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.three button{padding:8px 4px}
+.clock{font-variant-numeric:tabular-nums}
+.ans{white-space:pre-line;margin:0 0 12px;overflow-wrap:anywhere}
+.pts label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.pts input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--acc)}
+.src{font-size:13px;color:var(--sub);margin:12px 0}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:var(--acc)}
+textarea{width:100%;min-height:120px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+audio{width:100%;margin:0 0 12px}
+.set label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0}
+.set input{width:22px;height:22px;accent-color:var(--acc)}
+.set select{max-width:60%}
+summary{cursor:pointer;padding:10px 0;font-weight:700}
+.list summary{font-weight:400;border-top:1px solid var(--line)}
+.list summary i{font-style:normal;font-size:13px;color:var(--sub);margin-right:6px}
+.warnbox{border:1px solid var(--ng);background:var(--ngbg);border-radius:10px;padding:10px 12px;margin:12px 0;font-size:14px}
+.foot{margin-top:24px;font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><a class="home" href="../">一覧</a>口述・面接・2次記述の練習</h1>
+<div class="warnbox" id="warn" role="status" hidden></div>
+<main id="app"></main>
+<div class="foot">問題と解答例は、公表されている資料と法令をもとにAIが作りました。専門家の確認は受けていません。解答例は一つの例で、試験の採点基準ではありません。受ける前に、試験を行う団体の最新の案内と、いまの法令を確かめてください。海事代理士の問題は、国土交通省が公表した口述試験の問題と模範解答を加工したものです。録音は保存も送信もしません。学習の記録と書いた文は、この端末のブラウザの中だけに残ります。</div>
+</div>
+<script>
+"use strict";
+const EX={{EX}};
+const ALL={{ALL}};
+const KEY="kojutsu-drill-v1",GAP=[0,1,3,7,14,30,60],SET=10;
+const $=id=>document.getElementById(id),app=$("app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const link=s=>esc(s).replace(/https:\/\/[A-Za-z0-9.\/_-]+/g,u=>`<a href="${u}">${u}</a>`);
+const today=()=>{const d=new Date();return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const byId=Object.fromEntries(ALL.map(o=>[o.id,o])),exOf=x=>EX.find(e=>e.x===x);
+
+const REL={roudouanzen:"労働安全コンサルタント",eiseicon:"労働衛生コンサルタント",kaijidairi:"海事代理士",shoshi:"司法書士",chosashi:"土地家屋調査士",benrishi:"弁理士",drone1:"1等無人航空機操縦士",drone2:"2等無人航空機操縦士",fp1:"FP技能検定1級",eiken2:"英検2級",eiken3:"英検3級",doboku1:"1級土木",doboku2:"2級土木",kenseko1:"1級建築",kenseko2:"2級建築",denkiseko1:"1級電気",denkiseko2:"2級電気",tsushinseko1:"1級電気通信",tsushinseko2:"2級電気通信",kankoji1:"1級管",kankoji2:"2級管",zoen1:"1級造園",zoen2:"2級造園",kenki1:"1級建設機械"};
+
+/* ---- 記録 ---- */
+const fresh=()=>({v:1,rec:{},memo:{},hide:false,auto:true,rate:1,voice:""});
+function clean(o){
+  const s=fresh();if(!o||typeof o!=="object")return s;
+  for(const [k,r] of Object.entries(o.rec||{}))if(byId[k]&&r&&Number.isFinite(r.n)&&Number.isFinite(r.d))s.rec[k]={n:Math.min(Math.max(0,Math.trunc(r.n)),GAP.length-1),d:Math.trunc(r.d),g:[0,1,2].includes(r.g)?r.g:0};
+  for(const [k,m] of Object.entries(o.memo||{}))if(byId[k]&&typeof m==="string"&&m)s.memo[k]=m;
+  s.hide=!!o.hide;s.auto=o.auto!==false;s.rate=[.8,1,1.2].includes(o.rate)?o.rate:1;s.voice=typeof o.voice==="string"?o.voice:"";return s}
+let S=fresh(),broken=false;
+try{S=clean(JSON.parse(localStorage.getItem(KEY)||"null"))}catch(e){broken=true}
+function warn(t){$("warn").textContent=t;$("warn").hidden=!t}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));if(!broken)warn("")}catch(e){warn("この端末に記録を保存できません。書いた文は、別の所にも写しておいてください。")}}
+if(broken)warn("前の記録を読み込めませんでした。新しい記録で始めます。");
+const due=o=>{const r=S.rec[o.id];return r&&r.d<=today()};
+function grade(o,g){const r=S.rec[o.id]||{n:0,d:0};r.n=g===2?Math.min(r.n+1,GAP.length-1):g===1?Math.min(r.n,1):0;r.d=today()+GAP[r.n]+(g===1&&r.n===0?1:0);r.g=g;S.rec[o.id]=r;save()}
+
+/* ---- 読み上げ ---- */
+const TTS="speechSynthesis" in window&&"SpeechSynthesisUtterance" in window;let utter=null;
+const voices=l=>TTS?speechSynthesis.getVoices().filter(v=>v.lang.slice(0,2).toLowerCase()===l):[];
+const spoken=o=>o.l==="en"?o.q.replace(/（[^）]*）/g,"").replace(/\s—.*$/,""):o.q;
+function hush(){utter=null;if(TTS)speechSynthesis.cancel()}
+function say(t,l){
+  if(!TTS)return;hush();const u=utter=new SpeechSynthesisUtterance(t);l=l||"ja";
+  u.lang=l==="en"?"en-US":"ja-JP";const v=voices(l),w=(l==="ja"&&v.find(x=>x.voiceURI===S.voice))||v.find(x=>x.lang.replace("_","-")===u.lang)||v[0];
+  if(w)u.voice=w;u.rate=S.rate;setTimeout(()=>{if(utter===u)speechSynthesis.speak(u)},80)}
+
+/* ---- 録音（この画面の中だけ） ---- */
+let rec=null,clip="",recNo=0;
+const canRec=()=>!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+function dropRec(){recNo++;if(rec){const r=rec;rec=null;r.stream.getTracks().forEach(t=>t.stop());if(r.state!=="inactive")r.stop()}if(clip){URL.revokeObjectURL(clip);clip=""}}
+function putClip(){const a=$("clip");if(a&&clip){a.src=clip;a.hidden=false}}
+async function toggleRec(b){
+  if(rec){rec.stop();return}
+  hush();const no=++recNo;let st;b.disabled=true;
+  try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){if(no===recNo){b.disabled=false;b.textContent="マイクを使えません"}return}
+  if(no!==recNo){st.getTracks().forEach(t=>t.stop());return}
+  if(clip){URL.revokeObjectURL(clip);clip="";$("clip").hidden=true}
+  const r=rec=new MediaRecorder(st),bits=[];r.ondataavailable=e=>bits.push(e.data);
+  r.onstop=()=>{st.getTracks().forEach(t=>t.stop());if(no!==recNo)return;rec=null;clip=URL.createObjectURL(new Blob(bits,{type:r.mimeType}));const x=$("rec");if(x)x.textContent="録音しなおす";putClip()};
+  r.start();b.disabled=false;b.textContent="録音を止める"}
+
+/* ---- 画面 ---- */
+let cur="",sec="",ses=null,t0=0,timer=0;
+const mmss=n=>Math.floor(n/60)+":"+String(n%60).padStart(2,"0");
+function clock(from){clearInterval(timer);t0=from||Date.now();const f=()=>{const c=$("clock");if(c)c.textContent=mmss(Math.floor((Date.now()-t0)/1000));else clearInterval(timer)};f();timer=setInterval(f,500)}
+function leave(){hush();dropRec();clearInterval(timer)}
+function show(h,focus){app.innerHTML=h;window.scrollTo(0,0);if(focus&&$(focus))$(focus).focus({preventScroll:true})}
+const items=x=>ALL.filter(o=>o.x===x&&(!sec||o.t===sec));
+function url(){try{history.replaceState(null,"",cur?"?x="+cur:location.pathname)}catch(e){}}
+
+function home(){
+  leave();ses=null;cur=sec="";url();let h="<p>質問に自分の言葉で答えてから、解答例と要点を見くらべて、自分で採点します。</p>";
+  for(const g of [...new Set(EX.map(e=>e.g))]){
+    h+=`<h2>${esc(g)}</h2><div class="pick">`+EX.filter(e=>e.g===g).map(e=>{const a=ALL.filter(o=>o.x===e.x),n=a.filter(o=>S.rec[o.id]).length,d=a.filter(due).length;
+      return `<button data-x="${e.x}"><b>${esc(e.name)}</b><span>${d?"復習"+d+"問 ":""}${n?n+"／":""}${e.n}問</span></button>`}).join("")+"</div>"}
+  h+=`<details class="card set"><summary>設定と記録の引っ越し</summary>
+<label>質問を自動で読み上げる（口述）<input type="checkbox" id="auto"${S.auto?" checked":""}></label>
+<label>質問の文字をかくす（耳だけで練習）<input type="checkbox" id="hide"${S.hide?" checked":""}></label>
+<label>読む速さ<select id="rate">${[[.8,"ゆっくり"],[1,"ふつう"],[1.2,"はやい"]].map(([v,n])=>`<option value="${v}"${v===S.rate?" selected":""}>${n}</option>`).join("")}</select></label>
+${voices("ja").length?`<label>日本語の声<select id="voice"><option value="">おまかせ</option>${voices("ja").map(v=>`<option value="${esc(v.voiceURI)}"${v.voiceURI===S.voice?" selected":""}>${esc(v.name)}</option>`).join("")}</select></label>`:""}
+<p class="small">別の端末に移すときは、「記録を書き出す」の文字をコピーし、新しい端末で貼り付けて「読み込む」を押します。書いた文も入ります。</p>
+<textarea id="io" aria-label="記録の文字"></textarea><div class="two" style="margin-top:8px"><button data-a="out">記録を書き出す</button><button data-a="in">読み込む</button></div><p class="small" id="iomsg" role="status"></p></details>`;
+  show(h)}
+
+function exam(x){
+  leave();ses=null;cur=x;url();const e=exOf(x),a=items(x),d=a.filter(due).length,nw=a.filter(o=>!S.rec[o.id]).length,k=e.kind==="記述";
+  const next=a.map(o=>S.rec[o.id]).filter(Boolean).map(r=>r.d).sort((p,q)=>p-q)[0];
+  show(`<div class="top"><button data-a="home">試験をえらぶ</button><span class="small">${a.length-nw}／${a.length}問に取り組みずみ</span></div>
+<h2 id="h" tabindex="-1">${esc(e.name)}</h2>
+<div class="card">
+<label class="small" for="sec">範囲</label><select id="sec" style="width:100%;margin-bottom:10px"><option value="">すべて（${e.n}問）</option>${e.secs.map(s=>`<option${s===sec?" selected":""}>${esc(s)}</option>`).join("")}</select>
+<button class="main" data-a="go">${d||nw?`練習する（復習${Math.min(d,SET)}問・新しい問題${Math.min(nw,SET-Math.min(d,SET))}問）`:"もう一度練習する"}</button>
+${!d&&!nw?`<p class="small" style="margin:8px 0 0">今日の分は終わりです。次の復習は${next-today()}日後です。</p>`:""}
+${x==="keiken"?"":`<button class="wide" data-a="mock">${k?"本番の練習（4問続けて書く）":x.startsWith("eiken")?"模擬面接（カード1枚を通す）":"模擬面接（6問続けて答える）"}</button>`}</div>
+<div class="card"><dl class="info">${e.info.map(([p,q])=>`<dt>${esc(p)}</dt><dd>${link(q)}</dd>`).join("")}</dl></div>
+<details class="card list"><summary style="border:0;font-weight:700">問題の一覧</summary>${a.map(o=>`<details data-id="${o.id}"><summary><i>${S.rec[o.id]?["まだ","あいまい","できた"][S.rec[o.id].g]:"未"}</i>${esc(o.q)}</summary></details>`).join("")}</details>
+${e.rel.length?`<p class="small" style="margin-top:14px">知識の問題集：${e.rel.map(r=>`<a href="../${r}/">${esc(REL[r]||r)}</a>`).join("、")}</p>`:""}`,"h")}
+
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function start(){
+  const a=items(cur),d=a.filter(due).slice(0,SET),n=a.filter(o=>!S.rec[o.id]).slice(0,SET-d.length);let q=[...d,...n];
+  if(!q.length)q=shuffle(a).slice(0,SET);
+  ses={m:0,q,i:0,open:false,g:[0,0,0],again:new Set()};ask()}
+function mock(){
+  let a=items(cur),q;
+  if(cur.startsWith("eiken")){const cs=[...new Set(a.map(o=>o.c))],c=cs[Math.floor(Math.random()*cs.length)];q=a.filter(o=>o.c===c)}
+  else{const n=exOf(cur).kind==="記述"?4:6;const g={};for(const o of shuffle(a))(g[o.t]=g[o.t]||[]).push(o);
+    const pools=shuffle(Object.values(g));q=[];while(q.length<Math.min(n,a.length))for(const p of pools)if(p.length&&q.length<n)q.push(p.pop());
+    const at=o=>ALL.indexOf(o);q.sort((p,r)=>at(p)-at(r))}
+  ses={m:1,q,i:0,open:false,g:[0,0,0],t:Date.now()};ask()}
+
+function ctx(o){if(o.c===undefined)return "";const [t,b]=exOf(o.x).ctx[o.c];
+  return `<div class="ctx"${o.l==="en"||/^Card/.test(t)?' lang="en"':""}><b>${esc(t)}</b>${esc(b)}</div>`}
+function memo(o,k){const m=S.memo[o.id]||"",box=`<textarea id="memo" data-id="${o.id}" aria-label="自分の答え" placeholder="${k?"ここに答えを書く（紙に書いてもかまいません）":"自分の言葉で書いておくと、次に見返せます"}">${esc(m)}</textarea><p class="small"><span id="cnt">${m.length}</span>字。この端末の中だけに残ります。</p>`;
+  return k?box:`<details${m?" open":""}><summary>自分の答えを書いておく</summary>${box}</details>`}
+function answer(o,k){
+  return `${o.s?"":`<h2 style="margin-top:4px">解答例</h2><p class="ans"${o.l==="en"&&!/[ぁ-ん]/.test(o.a)?' lang="en"':""}>${esc(o.a)}</p>`}
+<div class="pts"><b>${o.s?"模範解答":k?"書けたか、確かめる":"言えたか、確かめる"}</b>${o.p.map(p=>`<label><input type="checkbox"><span>${esc(p)}</span></label>`).join("")}</div><p class="src">${esc(o.e)}</p>`}
+function ask(){
+  leave();const o=ses.q[ses.i],k=exOf(o.x).kind==="記述",hid=S.hide&&!k&&TTS&&!/（.*絵/.test(o.q);
+  if(!o)return done();ses.open=false;
+  const last=ses.i===ses.q.length-1;
+  show(`<div class="top"><button data-a="quit">やめる</button><span class="small">${ses.i+1}／${ses.q.length}　<span class="clock" id="clock">0:00</span></span></div>
+<div class="bar" style="margin-top:10px"><i style="width:${ses.i/ses.q.length*100}%"></i></div>
+<div class="card"><p class="small">${esc(o.t)}</p>${ctx(o)}<p class="q" id="q" tabindex="-1"${o.l==="en"&&!hid?' lang="en"':""}>${hid?"（質問を聞いて答えてください）":esc(o.q)}</p>
+<div class="two">${TTS&&!k?`<button data-a="say">質問を聞く</button>`:""}${canRec()&&!k?`<button id="rec" data-a="rec">録音する</button>`:""}</div>
+<audio id="clip" controls hidden></audio>
+${k?memo(o,1):""}
+<div id="res"></div><div id="next">${ses.m?`<button class="main" data-a="nextq">${last?"終わって答え合わせをする":"次の質問へ"}</button>`:`<button class="main" data-a="open">答えを見る</button>`}</div></div>`,"q");
+  clock(ses.m?ses.t:0);if(S.auto&&!k)say(spoken(o),o.l)}
+function open_(){
+  const o=ses.q[ses.i],k=exOf(o.x).kind==="記述";ses.open=true;hush();clearInterval(timer);if(rec)rec.stop();
+  const q=$("q");q.textContent=o.q;if(o.l==="en")q.lang="en";
+  const e=o.x.startsWith("eiken");
+  $("res").innerHTML=answer(o,k)+(e&&TTS?`<div class="two">${/[ぁ-ん]/.test(o.a)&&o.t&&o.e==="音読"?`<button data-a="sayctx">文の読みを聞く</button>`:`<button data-a="sayans">解答例を聞く</button>`}</div>`:"")+(k?"":memo(o,0));
+  const w=k?"書け":"言え";
+  $("next").innerHTML=`<div class="three"><button data-g="0">まだ</button><button data-g="1">あいまい</button><button data-g="2">${w}た</button></div>`;
+  $("res").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+function mark(g){
+  const o=ses.q[ses.i];if(!ses.again.has(o.id)){grade(o,g);ses.g[g]++}
+  if(g===0&&!ses.again.has(o.id)){ses.again.add(o.id);ses.q.push(o)}
+  ses.i++;ses.i<ses.q.length?ask():done()}
+function done(){
+  leave();const [n,m,y]=ses.g;ses=null;
+  show(`<div class="card"><h2 id="h" tabindex="-1" style="margin-top:0">おつかれさまでした</h2><p>できた ${y}問、あいまい ${m}問、できなかった ${n}問</p><p class="small">できた問題ほど、次に出るまでの日を長くします。</p>
+<button class="main" data-a="go">続けて練習する</button><button class="wide" data-a="exam">この試験の画面にもどる</button></div>`,"h")}
+function review(){
+  leave();const s=Math.floor((Date.now()-ses.t)/1000);ses.done=true;ses.gr={};
+  const k=exOf(cur).kind==="記述",w=k?"書け":"言え";
+  show(`<div class="card"><h2 id="h" tabindex="-1" style="margin-top:0">答え合わせ</h2><p>${ses.q.length}問に、${mmss(s)}かかりました（1問あたり${mmss(Math.round(s/ses.q.length))}）。1問ずつ見くらべて、採点してください。</p></div>
+${ses.q.map((o,i)=>`<div class="card"><p class="small">${i+1}　${esc(o.t)}</p><p class="q"${o.l==="en"?' lang="en"':""}>${esc(o.q)}</p>${k&&S.memo[o.id]?`<div class="ctx"><b>自分の答え</b><span class="ans">${esc(S.memo[o.id])}</span></div>`:""}${answer(o,k)}<div class="three" data-i="${i}"><button data-r="0" aria-pressed="false">まだ</button><button data-r="1" aria-pressed="false">あいまい</button><button data-r="2" aria-pressed="false">${w}た</button></div></div>`).join("")}
+<button class="main" style="margin-top:14px" data-a="exam">終わる</button>`,"h")}
+
+/* ---- 操作 ---- */
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.x){sec="";return exam(d.x)}
+  if(d.g!==undefined)return mark(+d.g);
+  if(d.r!==undefined){const i=+b.parentNode.dataset.i,o=ses.q[i];
+    if(!(i in ses.gr))ses.gr[i]=S.rec[o.id]?{...S.rec[o.id]}:null;             // 押し直したときは、元の記録から付け直す
+    if(ses.gr[i])S.rec[o.id]={...ses.gr[i]};else delete S.rec[o.id];
+    grade(o,+d.r);b.parentNode.querySelectorAll("button").forEach(x=>{const on=x===b;x.setAttribute("aria-pressed",on);x.style.cssText=on?"background:var(--accbg);border-color:var(--acc);font-weight:700":""});return}
+  const o=ses&&ses.q[ses.i];
+  ({home,exam:()=>exam(cur),quit:()=>exam(cur),go:start,mock,open:open_,say:()=>say(spoken(o),o.l),rec:()=>toggleRec(b),
+    sayans:()=>say(o.a.replace(/（[^）]*）/g,"").replace(/[ぁ-んァ-ヶ一-龠]+：?/g," "),"en"),sayctx:()=>say(exOf(o.x).ctx[o.c].join(". ").replace(/^Card \d: /,""),"en"),
+    nextq:()=>{ses.i++;ses.i<ses.q.length?ask():review()},
+    out:()=>{$("io").value=JSON.stringify(S);$("io").select();$("iomsg").textContent="上の文字を全部コピーしてください。"},
+    in:()=>{let v;try{v=JSON.parse($("io").value);if(!v||v.v!==1||typeof v.rec!=="object")throw 0}catch(e){$("iomsg").textContent="読み込めませんでした。書き出した文字を、全部貼り付けてください。";return}
+      S=clean(v);save();home();warn("記録を読み込みました。")}
+  }[d.a]||(()=>{}))()});
+document.addEventListener("change",ev=>{const t=ev.target;
+  if(t.id==="sec"){sec=t.value;exam(cur)}
+  else if(t.id==="auto"){S.auto=t.checked;save()}else if(t.id==="hide"){S.hide=t.checked;save()}
+  else if(t.id==="rate"){S.rate=+t.value;save();say("これくらいの速さです。")}
+  else if(t.id==="voice"){S.voice=t.value;save();say("この声で質問を読みます。")}});
+document.addEventListener("input",ev=>{const t=ev.target;if(t.id!=="memo")return;
+  if(t.value)S.memo[t.dataset.id]=t.value;else delete S.memo[t.dataset.id];$("cnt").textContent=t.value.length;save()});
+document.addEventListener("toggle",ev=>{const t=ev.target;if(!t.open||!t.dataset||!t.dataset.id||t.dataset.on)return;
+  t.dataset.on=1;const o=byId[t.dataset.id];t.insertAdjacentHTML("beforeend",`<div style="padding-bottom:12px">${ctx(o)}${answer(o,exOf(o.x).kind==="記述")}${S.memo[o.id]?`<div class="ctx"><b>自分の答え</b><span class="ans">${esc(S.memo[o.id])}</span></div>`:""}</div>`)},true);
+const x0=new URLSearchParams(location.search).get("x");
+x0&&exOf(x0)?exam(x0):home();
+</script>
+</body>
+</html>

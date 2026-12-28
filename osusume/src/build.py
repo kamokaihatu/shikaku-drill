@@ -32,7 +32,7 @@ def rows(path):
 names, field = {}, {}
 for _, line in rows(ROOT / 'src100/list.txt'):
     slug, name, f = line.split('|')[:3]
-    if slug == 'kaiwa':  # 試験ではないので診断に出さない
+    if slug in ('kaiwa', 'kojutsu'):  # 試験ではないので診断に出さない
         continue
     names[slug], field[slug] = name, f
 
