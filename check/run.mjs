@@ -21,9 +21,9 @@ const sets={},res={},cnt={};let ne=0,nw=0;
 for(const {slug} of L){
   const f=`src100/data/${slug}.txt`,tx=has(f);if(s100&&!tx)continue;
   try{
-    if(tx){sets[slug]=K.fromTxt(rd(f));res[slug]=K.check(sets[slug]);cnt[slug]=sets[slug].length;
-      if(!pick.length||pick.includes(slug)){const o=git(f);if(o)res[slug].push(...K.compare(K.fromTxt(o),sets[slug]))}
-      const same=D=>{const m=new Map(D.ALL.map(q=>[q.id,q])),d=sets[slug].filter(x=>{const y=m.get(x.id);return !y||y.q!==x.q||y.o[0]!==x.a||y.e!==x.e||y.o.slice(1).join('|')!==x.o.join('|')});if(d.length)res[slug].push({r:'kazu',id:'全体',q:'',d:`直した${d.length}問（${d.slice(0,3).map(x=>x.id)}）が画面に入っていない。python3 src100/build.py で作り直す`})};
+    if(tx){const full=K.fromTxt(rd(f)),kf=`src100/keep/${slug}.txt`;sets[slug]=K.keep(full,has(kf)?rd(kf):null);res[slug]=K.check(sets[slug]);cnt[slug]=sets[slug].length;
+      if(!pick.length||pick.includes(slug)){const o=git(f);if(o)res[slug].push(...K.compare(K.fromTxt(o),full))}
+      const same=D=>{const m=new Map(D.ALL.map(q=>[q.id,q])),d=sets[slug].filter(x=>{const y=m.get(x.id);return !y||y.q!==x.q||y.o[0]!==x.a||y.e!==x.e||y.o.slice(1).join('|')!==x.o.join('|')});if(d.length||has(kf)&&D.ALL.length!==sets[slug].length)res[slug].push({r:'kazu',id:'全体',q:'',d:`直した${d.length}問（${d.slice(0,3).map(x=>x.id)}）が画面に入っていない。python3 src100/build.py で作り直す`})};
       if(!s100&&has(slug+'/img')){const D=page(rd(slug+'/index.html'));same(D);cnt[slug]=D.ALL.length;
         for(const q of D.ALL)for(const k of ['img','fig'])if(typeof q[k]==='string'&&/\.webp$/.test(q[k])&&!has(slug+'/'+q[k]))res[slug].push({r:'yomu',id:q.id,q:q.q,d:'画像がない '+q[k]})}
       else if(!s100)same(page(rd(slug+'/index.html')))

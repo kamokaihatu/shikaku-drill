@@ -52,12 +52,19 @@ def checked(slug,ids):
     if lost:bad.append(f'{slug}: 照合の記録がない {lost[:5]}')
     ng=sum(c.get(i,'-')=='-' for i in ids)
     return f'自作の{len(ids)}問のうち{len(ids)-ng}問は、法令の条文、公表された試験問題、計算などで正解を確かめました。'+(f'残りの{ng}問は、公的な資料での確認がまだです。' if ng else '')
+# しぼる一覧: src100/keep/<slug>.txt があるドリルは、書いてある id の問題だけをページに出す。元データと照合の記録は全問残すので、一覧を消して作り直せば元に戻る
+def keep(slug,data):
+    p=f'{R}/src100/keep/{slug}.txt'
+    if not os.path.exists(p):return data
+    k=set(open(p,encoding='utf-8').read().split());lost=k-{x[0] for x in data}
+    if lost:bad.append(f'{slug}: しぼる一覧にあるが、元データにない {sorted(lost)[:5]}')
+    return [x for x in data if x[0] in k]
 count={}
 for slug,(name,field) in names.items():
     p=D+slug+'.txt'
     if not os.path.exists(p):continue
     out=[];data=[];unit='';ids=[int(m) for m in re.findall(r'^q(\d+)~',open(p,encoding='utf-8').read(),re.M)]
-    nx=max(ids,default=0);assert len(ids)==len(set(ids)),slug;seen=set();longest=0
+    nx=max(ids,default=0);assert len(ids)==len(set(ids)),slug;seen=set()
     for n,l in enumerate(open(p,encoding='utf-8'),1):
         l=l.rstrip('\n')
         if not l.strip():continue
@@ -70,9 +77,10 @@ for slug,(name,field) in names.items():
         if len(set(f[1:5]))!=4:bad.append(f'{slug}:{n} 選択肢が重複 {b[:40]}')
         if f[0] in seen:bad.append(f'{slug}:{n} 同じ問題文 {f[0][:40]}')
         if not unit:bad.append(f'{slug}:{n} 単元なし')
-        seen.add(f[0]);longest+=len(f[1])>max(map(len,f[2:5]))
+        seen.add(f[0])
         out.append(f'q{i:03d}~{b}');data.append([f'q{i:03d}',unit,f[0],f[1:5],f[5]])
     open(p,'w',encoding='utf-8').write('\n'.join(out)+'\n')
+    data=keep(slug,data);longest=sum(len(x[3][0])>max(map(len,x[3][1:4])) for x in data)
     if longest>len(data)*.5:print(f'注意 {slug}: 正解が最長の問題 {longest}/{len(data)}')
     note=checked(slug,[x[0] for x in data])+notes.get(slug,'')
     if slug in PAST:data+=past(slug)

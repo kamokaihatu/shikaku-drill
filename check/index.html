@@ -87,7 +87,7 @@ async function run(){
   const sets={};let n=0,at=0;R=L.map(x=>({...x,l:[],n:0}));$('#pg').max=L.length;
   const one=async r=>{const s=r.slug,m=new RegExp('<a href="'+s+'/">.*?<em>([\\d,]+)問').exec(home);r.n=m?+m[1].replace(/,/g,''):0;
     try{const tx=await get('src100/data/'+s+'.txt',1);
-      if(tx!==null){sets[s]=K.fromTxt(tx);const c=await get('src100/check/'+s+'.tsv',1);if(c){r.h=K.shogo(c,sets[s]);const m=new Map(c.split('\n').map(l=>l.split('\t')));r.mi=sets[s].filter(x=>(m.get(x.id)||'-')==='-')}
+      if(tx!==null){sets[s]=K.keep(K.fromTxt(tx),await get('src100/keep/'+s+'.txt',1));const c=await get('src100/check/'+s+'.tsv',1);if(c){r.h=K.shogo(c,sets[s]);const m=new Map(c.split('\n').map(l=>l.split('\t')));r.mi=sets[s].filter(x=>(m.get(x.id)||'-')==='-')}
         r.own=sets[s].length;if(r.n<r.own)r.l.push({r:'kazu',id:'全体',q:'',d:'一覧は'+r.n+'問、実際は'+r.own+'問'})}
       else{const D=await page(await get(s+'/index.html'));D.slug=s;sets[s]=K.fromPage(D);if(D.ALL.length!==r.n)r.l.push({r:'kazu',id:'全体',q:'',d:'一覧は'+r.n+'問、実際は'+D.ALL.length+'問'})}
       r.l.push(...K.check(sets[s]))}

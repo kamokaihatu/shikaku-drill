@@ -88,6 +88,8 @@ function fromTxt(txt){
     const m=/^(q\d+)~(.*)$/.exec(l),f=(m?m[2]:l).split('|').map(x=>x.trim());
     out.push({id:m?m[1]:'行'+(n+1),t,q:f[0],a:f[1],o:f.slice(2,5),e:f[5],n:f.length})});
   return out}
+// しぼる一覧（src100/keep/<フォルダ>.txt、1行に1つの番号）があれば、その問題だけを残す。なければ全問
+function keep(items,txt){if(txt===null||txt===undefined)return items;const k=new Set(txt.split(/\s+/).filter(Boolean));return items.filter(x=>k.has(x.id))}
 // 単独で作ったドリルは、読み込んだ中身 D={ALL,QB,QT,QJ,IT,COURSE} から
 function fromPage(D){
   const out=[];
@@ -194,5 +196,5 @@ function shogo(tsv,items){const m=new Map(tsv.split('\n').filter(Boolean).map(l=
 // 単独ドリルのHTMLに、問題の配列を外へ渡す1行を足す
 function inject(h){return h.replace(/^(const ALL=.*)$/m,'$1\n;window.__ALL=ALL;')}
 const NAMES=['ALL','QB','QT','QJ','IT','COURSE'];
-root.Kensa={RULES,check,cross,compare,fromTxt,fromPage,parseOk,list,shogo,inject,NAMES,calcs};
+root.Kensa={RULES,check,cross,compare,fromTxt,keep,fromPage,parseOk,list,shogo,inject,NAMES,calcs};
 })(typeof window==='undefined'?globalThis:window);
