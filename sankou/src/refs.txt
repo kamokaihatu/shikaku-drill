@@ -601,6 +601,8 @@ SAKE DIPLOMA|公式 https://www.sommelier.jp/exam/sake-diploma
 kikisake
 @日本カジノスクール（ディーラーの資格試験の案内）|公式 https://casino-dealer.jp/qualfication/
 casino
+@JSIA寿司インストラクター協会（飾り巻き寿司）|公式 https://www.sushi.ne.jp/skills-course-1|案内 https://www.sushi.ne.jp/skills-course-2|資料 https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/futomaki_zushi_chiba.html
+kazarisushi
 @日本ビール検定|公式 https://beerken.jp/|例題 https://beerken.jp/exercise/|教材 https://beerken.jp/books/
 日本ビール検定
 @全日本コーヒー商工組合連合会|公式 https://kentei.jcqa.org/
