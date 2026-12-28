@@ -48,3 +48,5 @@ kanken3|q159|kanji|部首の形をそのまま示すため
 kanken3|q160|kanji|部首の形をそのまま示すため
 kanken3|q170|kanji|部首の形をそのまま示すため
 kanken2|q190|kanji|部首の形をそのまま示すため
+shochu|q115|gotou|解説の1,500mLは計算の途中の量で正しい
+shochu|q120|gotou|解説の980mLは計算の途中の量で正しい
