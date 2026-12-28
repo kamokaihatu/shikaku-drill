@@ -50,3 +50,5 @@ kanken3|q170|kanji|部首の形をそのまま示すため
 kanken2|q190|kanji|部首の形をそのまま示すため
 shochu|q115|gotou|解説の1,500mLは計算の途中の量で正しい
 shochu|q120|gotou|解説の980mLは計算の途中の量で正しい
+kocha|q117|kanji|中国の紅茶の名（滇紅）
+kocha|q164|kanji|中国語の飲み物の名（珍珠奶茶）
