@@ -1,12 +1,12 @@
 q001	Wikipedia「メタデータ」（2022年4月版）
-q002	-
+q002	Wikipedia英語版「Master data」
 q003	Wikipedia「非構造化データ」（2022年4月版）
 q004	-
-q005	-
+q005	Wikipedia英語版「Data lake」
 q006	Wikipedia「データウェアハウス」（2022年4月版）
 q007	Wikipedia「Extract/Transform/Load」（2022年4月版）
 q008	AISI・IPA「データ品質マネジメントガイドブック」1.02版
-q009	-
+q009	Wikipedia英語版「Information silo」
 q010	AISI・IPA「データ品質マネジメントガイドブック」1.02版
 q011	-
 q012	AISI・IPA「データ品質マネジメントガイドブック」1.02版
@@ -25,16 +25,16 @@ q024	Wikipedia「折れ線グラフ」（2022年4月版）
 q025	Wikipedia「A/Bテスト」（2022年4月版）
 q026	-
 q027	Wikipedia「概念実証」（2022年4月版）
-q028	-
+q028	Wikipedia英語版「Retrieval-augmented generation」
 q029	-
 q030	-
-q031	-
+q031	Wikipedia英語版「Data dictionary」
 q032	-
-q033	-
+q033	Wikipedia英語版「Semi-structured data」
 q034	Wikipedia「実体関連モデル」（2022年4月版）
 q035	Wikipedia「データマート」（2022年4月版）
 q036	Wikipedia「スタースキーマ」（2022年4月版）
-q037	-
+q037	Wikipedia英語版「Extract, load, transform」
 q038	Wikipedia「アプリケーションプログラミングインタフェース」（2022年4月版）
 q039	AISI・IPA「データ品質マネジメントガイドブック」1.02版
 q040	AISI・IPA「データ品質マネジメントガイドブック」1.02版
@@ -58,7 +58,7 @@ q057	計算
 q058	Wikipedia「箱ひげ図」（2022年4月版）
 q059	Wikipedia「擬似相関」（2022年4月版）
 q060	Microsoft Data Science for Beginners 1-Introduction/README
-q061	-
+q061	Wikipedia英語版「Misleading graph」
 q062	-
 q063	Wikipedia「デジタルダッシュボード」（2022年4月版）
 q064	Microsoft Generative AI for Beginners 08-building-search-applications/README
@@ -95,10 +95,10 @@ q094	PostgreSQL 16で実行
 q095	PostgreSQL 16 公式文書 func
 q096	PostgreSQL 16 公式文書 ddl
 q097	PostgreSQL 16 公式文書 ddl
-q098	-
-q099	-
-q100	-
-q101	-
+q098	Wikipedia英語版「Associative entity」
+q099	Wikipedia英語版「Second normal form」
+q100	Wikipedia英語版「Third normal form」
+q101	Wikipedia英語版「Denormalization」
 q102	PostgreSQL 16 公式文書 indices
 q103	PostgreSQL公式文書 indices
 q104	計算
@@ -161,27 +161,27 @@ q163	-
 q164	-
 q165	-
 q166	-
-q167	-
+q167	Wikipedia英語版「Chief data officer」
 q168	-
 q169	AISI・IPA「データ品質マネジメントガイドブック」1.02版
 q170	-
-q171	-
-q172	-
+q171	Wikipedia英語版「Stream processing」
+q172	Wikipedia英語版「Data orientation」
 q173	Wikipedia「冪等」（2022年4月版）
 q174	-
 q175	Wikipedia「UTF-8」（2022年4月版）
 q176	Wikipedia「Comma-Separated Values」（2022年4月版）
 q177	Wikipedia「協定世界時」（2022年4月版）
 q178	Wikipedia「データモデル」（2022年4月版）
-q179	-
-q180	-
+q179	Wikipedia英語版「Physical schema」
+q180	Wikipedia英語版「Slowly changing dimension」
 q181	-
 q182	AISI・IPA「データ品質マネジメントガイドブック」1.02版
-q183	-
-q184	-
+q183	計算で確認
+q184	Wikipedia英語版「Missing data」
 q185	計算
 q186	-
-q187	-
+q187	計算で確認
 q188	Wikipedia「パレート図」（2022年4月版）
 q189	Wikipedia「レーダーチャート」（2022年4月版）
 q190	Wikipedia「ヒートマップ」（2022年4月版）
@@ -189,10 +189,10 @@ q191	Microsoft Data Science for Beginners 3-Data-Visualization/README
 q192	-
 q193	計算
 q194	計算
-q195	-
-q196	-
+q195	Wikipedia英語版「RFM (market research)」
+q196	Wikipedia英語版「Cohort analysis」
 q197	-
-q198	-
+q198	Wikipedia英語版「Self-selection bias」
 q199	-
 q200	-
 q201	計算

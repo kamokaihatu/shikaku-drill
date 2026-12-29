@@ -89,10 +89,10 @@ q088	PostgreSQL 16で実行
 q089	PostgreSQL 16 公式文書 func
 q090	PostgreSQL 16 公式文書 ddl
 q091	PostgreSQL 16 公式文書 ddl
-q092	-
-q093	-
-q094	-
-q095	-
+q092	Wikipedia英語版「Associative entity」
+q093	Wikipedia英語版「Second normal form」
+q094	Wikipedia英語版「Third normal form」
+q095	Wikipedia英語版「Denormalization」
 q096	PostgreSQL 16 公式文書 indices
 q097	PostgreSQL公式文書 indices
 q098	Dive into Deep Learning chapter_introduction/index
@@ -171,19 +171,19 @@ q171	-
 q172	-
 q173	-
 q174	-
-q175	-
-q176	-
+q175	Wikipedia英語版「Stream processing」
+q176	Wikipedia英語版「Data orientation」
 q177	Wikipedia「冪等」（2022年4月版）
 q178	-
 q179	Wikipedia「UTF-8」（2022年4月版）
 q180	Wikipedia「Comma-Separated Values」（2022年4月版）
 q181	Wikipedia「協定世界時」（2022年4月版）
 q182	AISI・IPA「データ品質マネジメントガイドブック」1.02版
-q183	-
-q184	-
+q183	計算で確認
+q184	Wikipedia英語版「Missing data」
 q185	計算
 q186	-
-q187	-
+q187	計算で確認
 q188	Wikipedia「パレート図」（2022年4月版）
 q189	Wikipedia「レーダーチャート」（2022年4月版）
 q190	Wikipedia「ヒートマップ」（2022年4月版）
@@ -191,8 +191,8 @@ q191	Microsoft Data Science for Beginners 3-Data-Visualization/README
 q192	-
 q193	計算
 q194	計算
-q195	-
-q196	-
+q195	Wikipedia英語版「RFM (market research)」
+q196	Wikipedia英語版「Cohort analysis」
 q197	-
 q198	実行して確認
 q199	実行して確認
