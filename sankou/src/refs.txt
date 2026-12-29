@@ -344,7 +344,7 @@ kashikin
 @全日本情報学習振興協会|公式 https://www.joho-gakushu.or.jp/
 kojin|例題 https://www.joho-gakushu.or.jp/piip/sample.php|教材 https://www.joho-gakushu.or.jp/piip/book.php
 個人情報保護実務検定|例題 https://www.joho-gakushu.or.jp/pipl/sample.php
-マイナンバー実務検定|例題 https://www.joho-gakushu.or.jp/nns/sample.php
+mynumber|例題 https://www.joho-gakushu.or.jp/nns/sample.php|案内 https://www.joho-gakushu.or.jp/nns/naiyou.php
 労働法務士|例題 https://www.work.or.jp/llc/reference.php
 民法法務士
 >教養
@@ -435,7 +435,7 @@ carcon
 @日本パブリックリレーションズ協会|公式 https://pr-shikaku.prsj.or.jp/reference|例題 https://pr-shikaku.prsj.or.jp/reference/sample_1st_exam
 PRプランナー
 @マウンハーフジャパン（貿易実務検定）|例題 https://www.boujitsu.com/introduction/questionstrend/qt-c/c2|教材 https://www.boujitsu.com/item/materials2
-貿易実務検定
+boekijitsu
 >IT・データ
 @情報処理推進機構（IPA）|公式 https://www.ipa.go.jp/shiken/kubun/list.html|過去問 https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html|制度改定 https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html
 itpass

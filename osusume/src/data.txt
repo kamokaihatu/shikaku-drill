@@ -236,6 +236,7 @@ chizai2|horitsu|3|100|1|試|o:chizai3/x:chizai2/?|3級の合格（有効期限�
 chosakuken|horitsu|2|60|1|試|?|特別な受験資格は見当たりません。上級の合格は、知的財産管理技能検定2級などの受検資格になります。
 tsukan|horitsu,jimu|4|400|2|試|-|
 kojin|horitsu,it|2|50|1|試|-|
+mynumber|horitsu,jimu,roumu|2|30|2|試|-|会社や役所で、マイナンバーを正しく扱うための知識を問う検定です。だれでも受けられます。
 kashikin|horitsu,kaikei|3|150|1|試|-|
 benrishi|horitsu|5|3000|1|試|-|短答式のあとに論文式と口述試験があります。
 kaijidairi|horitsu,norimono|4|500|0|試|-|筆記のあとに口述試験があります。
@@ -255,6 +256,7 @@ gaimu1|kaikei|3|100|2|試|-|
 shindan|keiei,kaikei|5|1000|3|試|-|一次のあとに二次試験があります。
 hanbai3|keiei|1|40|1|試|-|
 hanbai2|keiei|2|80|1|試|-|
+boekijitsu|jimu,keiei|2|60|2|試|-|輸出入の契約、船積み、決済、保険などの実務を問う検定です。だれでも受けられます。
 kaikei3|kaikei,keiei|2|50|1|試|-|
 kaikei2|kaikei,keiei|3|100|1|試|-|
 qc3|keiei,ai|2|50|2|試|-|
