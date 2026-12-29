@@ -3,13 +3,13 @@ q002	Microsoftサポート Excel用語集
 q003	Microsoftサポート Excel用語集
 q004	Microsoftサポート サポートしているファイル形式
 q005	Microsoftサポート サポートしているファイル形式
-q006	-
-q007	-
+q006	Microsoftサポート ドキュメント検査で非表示データと個人情報を削除する
+q007	Microsoftサポート データをワークシートのセルに自動的に入力する
 q008	Microsoftサポート フラッシュフィル
 q009	Microsoftサポート 貼り付けのオプション
 q010	Microsoftサポート 貼り付けのオプション
 q011	Microsoftサポート Excel用語集
-q012	-
+q012	Microsoftサポート スパークラインを使用してデータの傾向を分析する
 q013	Microsoftサポート 数式のエラーを検出する
 q014	Microsoftサポート セルにデータを手動で入力する
 q015	Microsoftサポート Excelのキーボードショートカット
@@ -22,13 +22,13 @@ q021	Microsoftサポート Excel関数（アルファベット順）
 q022	計算
 q023	Microsoftサポート Excel関数（アルファベット順）
 q024	Microsoftサポート Excel関数（アルファベット順）
-q025	-
+q025	Microsoftサポート TEXTJOIN関数
 q026	Microsoftサポート Excel関数（機能別）
 q027	Microsoftサポート 構造化参照の使い方
 q028	Microsoftサポート Excel関数（機能別）
 q029	Microsoftサポート 数式のエラーを検出する
 q030	Microsoftサポート 既存のグラフのデータを更新する
-q031	-
+q031	Microsoftサポート グラフを移動またはサイズ変更する
 q032	Microsoftサポート 既存のグラフのデータを更新する
 q033	-
 q034	Microsoftサポート Excel用語集
@@ -36,21 +36,21 @@ q035	-
 q036	Microsoftサポート ウィンドウの分割
 q037	Microsoftサポート ワークシートのヘッダーとフッター
 q038	Microsoftサポート Excelのキーボードショートカット
-q039	-
-q040	-
+q039	Microsoftサポート データをクリーンアップする方法トップ10
+q040	Microsoftサポート 数式の表示と非表示を切り替える
 q041	-
 q042	Microsoftサポート 貼り付けのオプション
-q043	-
-q044	-
+q043	Microsoftサポート Excelで使用できる表示形式
+q044	Microsoftサポート Excelで使用できる表示形式
 q045	-
 q046	Microsoftサポート 条件付き書式
-q047	-
+q047	Microsoftサポート 先頭のゼロと大きな数値を維持する
 q048	Microsoftサポート Excel用語集
 q049	Microsoftサポート テーブルの書式を設定する
 q050	Microsoftサポート テーブルのサイズを変更する
 q051	Microsoftサポート テーブルの書式を設定する
-q052	-
-q053	-
+q052	Microsoftサポート 範囲またはテーブルのデータを並べ替える
+q053	Microsoftサポート 重複する値を抽出または削除する
 q054	計算
 q055	計算
 q056	計算
@@ -60,8 +60,8 @@ q059	計算
 q060	計算
 q061	計算
 q062	計算
-q063	-
-q064	-
+q063	Microsoftサポート データをクリーンアップする方法トップ10
+q064	Microsoftサポート 2つ以上のセルのテキストを1つのセルに結合する
 q065	Microsoftサポート Excel関数（機能別）
 q066	Microsoftサポート Excel関数（機能別）
 q067	-
@@ -113,39 +113,39 @@ q112	表計算ソフトで計算
 q113	表計算ソフトで計算
 q114	表計算ソフトで計算
 q115	表計算ソフトで計算
-q116	-
-q117	-
+q116	Microsoftサポート XLOOKUP関数
+q117	Microsoftサポート VLOOKUP関数
 q118	Microsoftサポート 数式のエラーを検出する
 q119	Microsoftサポート 数式のエラーを検出する
-q120	-
+q120	Microsoftサポート #SPILL!エラーを修正する方法
 q121	Microsoftサポート 壊れた数式を回避する方法
 q122	Microsoftサポート Excelの数式の概要
 q123	Microsoftサポート Excelのキーボードショートカット
 q124	Microsoftサポート Excelの数式の概要
 q125	Microsoftサポート Excel関数（機能別）
 q126	Microsoftサポート Excel関数（機能別）
-q127	-
+q127	Microsoftサポート SORT関数
 q128	Microsoftサポート Excel関数（アルファベット順）
 q129	Microsoftサポート サポートしているファイル形式
-q130	-
-q131	-
+q130	Microsoftサポート 数式で名前を定義し使用する
+q131	Microsoftサポート Excelで外部データ接続を更新する
 q132	Microsoftサポート Excel用語集
 q133	Microsoftサポート ページ設定
 q134	Microsoftサポート ページ設定
-q135	-
+q135	Microsoftサポート ワークシートを保護する
 q136	Microsoftサポート ワークシートの表示と非表示
 q137	-
 q138	Microsoftサポート Excelのキーボードショートカット
 q139	Microsoftサポート Excelのキーボードショートカット
 q140	Microsoftサポート Excelのキーボードショートカット
 q141	Microsoftサポート Excel用語集
-q142	-
-q143	-
-q144	-
+q142	Microsoftサポート Excelのキーボードショートカット
+q143	Microsoftサポート ワークシートの互換性に関する問題
+q144	Microsoftサポート アクセシビリティチェック
 q145	Microsoftサポート サポートしているファイル形式
 q146	-
-q147	-
-q148	-
+q147	Microsoftサポート データをワークシートのセルに自動的に入力する
+q148	Microsoftサポート Excelのキーボードショートカット
 q149	Microsoftサポート セルの結合と結合解除
 q150	Microsoftサポート 貼り付けのオプション
 q151	Microsoftサポート 貼り付けのオプション
@@ -155,20 +155,20 @@ q154	Microsoftサポート Excelのキーボードショートカット
 q155	Microsoftサポート 条件付き書式
 q156	Microsoftサポート 条件付き書式
 q157	Microsoftサポート 条件付き書式
-q158	-
-q159	-
-q160	-
-q161	-
+q158	Microsoftサポート セルのスタイルを適用、作成、削除する
+q159	Microsoftサポート セルのテキストを配置または回転する
+q160	Microsoftサポート Excelで使用できる表示形式
+q161	Microsoftサポート スパークラインを使用してデータの傾向を分析する
 q162	Microsoftサポート Excel用語集
 q163	Microsoftサポート 構造化参照の使い方
 q164	-
-q165	-
+q165	Microsoftサポート Excelテーブルの概要
 q166	-
 q167	Microsoftサポート データのフィルター処理
 q168	Microsoftサポート テーブルのサイズを変更する
 q169	Microsoftサポート テーブルの書式を設定する
 q170	Microsoftサポート データの並べ替え
-q171	-
+q171	Microsoftサポート Excelで外部データ接続を更新する
 q172	Microsoftサポート Officeで利用可能なグラフの種類
 q173	Microsoftサポート Officeで利用可能なグラフの種類
 q174	Microsoftサポート Officeで利用可能なグラフの種類
@@ -182,7 +182,7 @@ q181	Microsoftサポート Officeで利用可能なグラフの種類
 q182	Microsoftサポート グラフを作成する手順
 q183	-
 q184	Microsoftサポート Excelのキーボードショートカット
-q185	-
+q185	Microsoftサポート ステータスバーに集計データを表示する
 q186	Microsoftサポート Excel用語集
 q187	Microsoftサポート Excelのキーボードショートカット
 q188	表計算ソフトで計算
@@ -193,9 +193,9 @@ q192	表計算ソフトで計算
 q193	表計算ソフトで計算
 q194	Microsoftサポート ウィンドウの分割
 q195	Microsoftサポート セルにデータを手動で入力する
-q196	-
-q197	-
-q198	-
+q196	Microsoftサポート ワークシートまたはワークシートのデータを移動またはコピーする
+q197	Microsoftサポート テキストファイルのインポートまたはエクスポート
+q198	Microsoftサポート ワークシートにページ番号を挿入する
 q199	Microsoftサポート 列の幅と行の高さ
 q200	-
 q201	Microsoftサポート 既存のグラフのデータを更新する
