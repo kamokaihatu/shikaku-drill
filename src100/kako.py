@@ -1,6 +1,7 @@
 """問題集のページの上に、公式の過去問ページへのリンクを1行出す。リンクは sankou/src/refs.txt から取る（直すのは refs.txt だけ）。
 src100/build.py が呼ぶ。手で作った問題集（src100 にデータのないもの）は、ここの apply() が目印の間を書き換える"""
 import re,os,html
+import moura  # 網羅度の目安（元は moura.txt）。同じ目印の中に一緒に出す
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A,Z='<!-- kako:start -->','<!-- kako:end -->'
 def refs():
@@ -21,7 +22,8 @@ def kind(slug):
     if g('例題') or g('公式・例題'):return 'rei',g('例題') or g('公式・例題')
     return 'non',(g('公式') or g('案内') or g('教則') or g('法令') or L)[:1]
 def line(slug):
-    if slug=='kaiwa':return ''
+    m=moura.line(slug)
+    if slug=='kaiwa':return f'{A}{m}{Z}' if m else ''
     if slug=='kojutsu':k,L='non',[]
     else:k,L=kind(slug)
     a=lambda t,u:f'<a href="{html.escape(u)}" target="_blank" rel="noopener" style="color:inherit">{t}</a>'
@@ -31,7 +33,7 @@ def line(slug):
     else:s='公式の過去問のページは見つかっていません。試験や講習の案内：'+'、'.join(a(*x) for x in L)
     if k=='non' and L and not L[0][0].startswith(('公式','案内','講座')):s=s.replace('試験や講習の案内：','参考資料：')
     if os.path.exists(f'{R}/src100/keep/{slug}.txt') and k=='non':s=s.replace('公式の過去問のページは見つかっていません。','')
-    return f'{A}<p style="margin:2px 0 6px;font-size:12px;line-height:1.5">{s}</p>{Z}'
+    return f'{A}{m}<p style="margin:2px 0 6px;font-size:12px;line-height:1.5">{s}</p>{Z}'
 def put(h,slug):
     """手で作ったページに入れる。前に入れたものがあれば書き換え、なければ見出しの下に足す"""
     n=line(slug);h=re.sub(re.escape(A)+'.*?'+re.escape(Z)+'\n?','',h,flags=re.S)

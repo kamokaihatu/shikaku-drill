@@ -5,6 +5,7 @@
 import re,json,os,sys,datetime
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import kako  # 公式の過去問へのリンク（元は sankou/src/refs.txt）
+import moura  # 網羅度の目安（元は src100/moura.txt）
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));D=R+'/src100/data/'
 T=open(R+'/src100/template.html',encoding='utf-8').read()
 FOOT='問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。{extra}法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。'
@@ -94,7 +95,7 @@ if bad:print('\n'.join(bad));sys.exit(1)
 kako.apply([x for x in names if x not in count])
 p=R+'/index.html';s=open(p,encoding='utf-8').read()
 # src100 にデータのないドリルは、問題数と説明を今の一覧ページから引き継ぐ
-hand=dict((m[0],m[1:]) for m in re.findall(r'<li><a href="([a-z0-9]+)/"><b>[^<]*</b><em>([\d,]+問)</em>(<span>[^<]*</span>)?</a></li>',s) if m[0] not in count)
+hand=dict((m[0],m[1:]) for m in re.findall(r'<li><a href="([a-z0-9]+)/"><b>[^<]*</b><em>([\d,]+問)</em>(?:<i>[^<]*</i>)?(<span>[^<]*</span>)?</a></li>',s) if m[0] not in count)
 lost=[x for x in names if x not in count and x not in hand]+[x for x in hand if x not in names]
 if lost:print('list.txt と一覧ページが合いません:',*lost);sys.exit(1)
 sec='<!-- src100:start -->\n'
@@ -102,10 +103,14 @@ for f in fields:
     sec+=f'<section><h2>{f}</h2>\n<ul>\n'
     for x in names:
         if names[x][1]==f:
-            n,d=hand.get(x) or (f'{count[x]}問','')
-            sec+=f'<li><a href="{x}/"><b>{names[x][0]}</b><em>{n}</em>{d}</a></li>\n'
+            n,d=hand.get(x) or (f'{count[x]}問','');m=moura.short(x);g=(f'<i>{m}</i>' if m else '')+d
+            sec+=f'<li><a href="{x}/"><b>{names[x][0]}</b><em>{n}</em>{g}</a></li>\n'
     sec+='</ul></section>\n'
 sec+='<!-- src100:end -->'
+no=[x for x in names if x not in moura.M]
+if no:print('注意 網羅度の目安がない。src100/moura.txt に1行足す:',*no)
+no=[x for x in moura.M if x not in names]
+if no:print('注意 moura.txt にあるが list.txt にない:',*no)
 s,k=re.subn(r'<!-- src100:start -->.*<!-- src100:end -->',lambda _:sec,s,flags=re.S);assert k==1
 tot=sum(int(x.replace(',','')) for x in re.findall(r'<em>([\d,]+)問</em>',s))
 d=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
