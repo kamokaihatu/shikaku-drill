@@ -1,4 +1,4 @@
-q001	-
+q001	Wikipedia「MACアドレス」
 q002	RFC 9293
 q003	計算
 q004	計算
@@ -6,9 +6,9 @@ q005	RFC 1918
 q006	計算
 q007	RFC 4291
 q008	RFC 826
-q009	-
+q009	Wikipedia「光ファイバー」
 q010	-
-q011	-
+q011	Wikipedia「Virtual Local Area Network」
 q012	Cisco Configuring VLAN Trunks（Catalyst 9300）
 q013	Cisco Configuring VLAN Trunks（Catalyst 9300）
 q014	Cisco Configuring Rapid PVST+
@@ -16,7 +16,7 @@ q015	Cisco Optional Spanning-Tree Features設定ガイド
 q016	Cisco EtherChannel設定ガイド（IOS XE 17）
 q017	RFC 4632
 q018	Cisco OSPF設定ガイド（Catalyst 9400）
-q019	-
+q019	Wikipedia「デフォルトルート」
 q020	Cisco OSPF設定ガイド（Catalyst 9400）
 q021	RFC 2328
 q022	RFC 2281
@@ -38,17 +38,17 @@ q037	計算
 q038	RFC 9110
 q039	RFC 4861
 q040	RFC 4291
-q041	-
-q042	-
+q041	Wikipedia英語版「Duplex mismatch」
+q042	Wikipedia「Power over Ethernet」
 q043	Cisco Administering the Device（Catalyst 9300）
-q044	-
+q044	Wikipedia英語版「Router on a stick」
 q045	計算
 q046	Cisco Configuring Rapid PVST+
 q047	Cisco Optional Spanning-Tree Features設定ガイド
 q048	Cisco EtherChannel設定ガイド（IOS XE 17）
 q049	Cisco EtherChannel設定ガイド（IOS XE 17）
-q050	-
-q051	-
+q050	Wikipedia「Link Layer Discovery Protocol」
+q051	Wikipedia英語版「List of WLAN channels」
 q052	-
 q053	計算
 q054	Cisco Configure Route Selection for Routers
@@ -64,13 +64,13 @@ q063	Cisco IP Access List Overview
 q064	Cisco IP Access List Overview
 q065	計算
 q066	RFC 4251
-q067	-
+q067	Wikipedia英語版「AAA (computer security)」
 q068	Cisco Troubleshoot Dynamic ARP Inspection
-q069	-
+q069	Wikipedia「Quality of Service」
 q070	RFC 7426
 q071	RFC 7426
 q072	Ansible公式文書 intro_installation
-q073	-
+q073	Wikipedia英語版「Simple Network Management Protocol」
 q074	RFC 8259
 q075	計算
 q076	計算
@@ -110,30 +110,30 @@ q109	RFC 1350
 q110	-
 q111	-
 q112	-
-q113	-
+q113	Wikipedia英語版「Hierarchical internetworking model」
 q114	Ansible cisco.iosモジュール文書 ios_l2_interfaces
 q115	Cisco Configuring VLAN Trunks（Catalyst 9300）
 q116	Ansible cisco.iosモジュール文書 ios_l2_interfaces
-q117	-
+q117	Wikipedia英語版「IEEE 802.1Q」
 q118	-
 q119	Cisco Configuring VLAN Trunks（Catalyst 9300）
 q120	-
-q121	-
+q121	Wikipedia英語版「Router on a stick」
 q122	-
 q123	Cisco Configuring Rapid PVST+
 q124	Cisco Configuring Rapid PVST+
-q125	-
+q125	Wikipedia英語版「Spanning Tree Protocol」
 q126	Cisco Configuring Rapid PVST+
-q127	-
+q127	Wikipedia英語版「Spanning Tree Protocol」
 q128	Cisco Optional Spanning-Tree Features設定ガイド
 q129	Cisco EtherChannel設定ガイド（IOS XE 17）
 q130	-
 q131	Cisco Administering the Device（Catalyst 9300）
 q132	Cisco Administering the Device（Catalyst 9300）
-q133	-
+q133	Wikipedia英語版「Cisco Discovery Protocol」
 q134	-
 q135	RFC 5415
-q136	-
+q136	Wikipedia「無線LAN」
 q137	-
 q138	Cisco Configure Route Selection for Routers
 q139	Cisco Configure Route Selection for Routers
@@ -179,7 +179,7 @@ q179	Cisco Catalyst 9300 Port Security設定ガイド
 q180	Cisco Catalyst 9300 Port Security設定ガイド
 q181	RFC 8907
 q182	RFC 4301
-q183	-
+q183	Wikipedia英語版「Traffic policing (communications)」
 q184	RFC 3246
 q185	-
 q186	-
@@ -192,10 +192,10 @@ q192	RFC 7426
 q193	RFC 7426
 q194	RFC 8259
 q195	Ansible公式文書 playbook_guide
-q196	-
+q196	Wikipedia英語版「Terraform (software)」
 q197	-
-q198	-
-q199	-
+q198	Wikipedia「フィッシング (詐欺)」
+q199	Wikipedia英語版「MAC flooding」
 q200	計算
 q201	-
 q202	-
