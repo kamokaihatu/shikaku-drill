@@ -6,7 +6,7 @@ q005	第2種 令和7年度 物理 問9
 q006	計算
 q007	計算（定義）
 q008	Wikipedia英語版「Pair production」
-q009	-
+q009	Wikipedia英語版「Photoelectric effect」
 q010	第2種 令和7年度 実務 問2
 q011	第2種 令和7年度 実務 問2
 q012	計算（A＝λN）
@@ -21,7 +21,7 @@ q020	RI法施行規則15条
 q021	計算
 q022	計算
 q023	Wikipedia英語版「Geiger counter」
-q024	-
+q024	Wikipedia「半導体検出器」
 q025	第2種 令和7年度 実務 問7
 q026	-
 q027	RI法34条・施行令13条
@@ -64,7 +64,7 @@ q063	第2種 令和7年度 実務 問2
 q244	計算
 q245	計算
 q066	第2種 令和7年度 実務 問5
-q252	-
+q252	Wikipedia英語版「Solid-state nuclear track detector」
 q253	-
 q246	計算
 q070	第2種 令和7年度 実務 問12
@@ -124,19 +124,19 @@ q123	公表試験（エックス線）R8.10 問39
 q124	公表試験（エックス線）R8.10 問36
 q125	公表試験（エックス線）R8.4 問40
 q126	公表試験（エックス線）R8.4 問39
-q127	-
+q127	Wikipedia「放射線障害」
 q128	-
 q129	公表試験R8.4 問40
 q130	-
 q131	公表試験（ガンマ線）R8.10 問34
 q133	公表試験（ガンマ線）R8.10 問36
-q134	-
+q134	環境省 放射線の基礎資料（胎児への影響、900413289.pdf）
 q135	Wikipedia英語版「Acute radiation syndrome」
 q136	Wikipedia英語版「Acute radiation syndrome」
-q137	-
+q137	環境省 放射線の基礎資料（胎児への影響、900413289.pdf）
 q138	公表試験R8.10 問25
-q139	-
-q140	-
+q139	Wikipedia英語版「Gaseous ionization detector」
+q140	Wikipedia英語版「Thermoluminescent dosimeter」
 q141	-
 q142	公表試験R8.10 問21
 q143	公表試験R8.10 問25
@@ -170,35 +170,35 @@ q204	計算
 q205	計算
 q206	計算
 q207	-
-q208	-
-q209	-
-q210	-
-q211	-
+q208	Wikipedia「コンプトン効果」
+q209	Wikipedia英語版「Photon energy」
+q210	Wikipedia「光子」
+q211	Wikipedia英語版「Mass attenuation coefficient」
 q212	-
-q213	-
-q214	-
-q215	-
+q213	Wikipedia英語版「Gaseous ionization detector」
+q214	Wikipedia「シンチレーション検出器」
+q215	Wikipedia「半導体検出器」
 q216	-
 q217	-
 q219	-
 q220	計算
 q221	計算
-q222	-
-q223	-
+q222	Wikipedia「放射線障害」
+q223	Wikipedia「放射線障害」
 q224	-
-q225	-
+q225	Wikipedia英語版「Oxygen effect」
 q227	-
-q228	-
-q229	-
+q228	Wikipedia「白内障」
+q229	Wikipedia「実効線量」
 q230	-
-q231	-
+q231	Wikipedia英語版「Gaseous ionization detector」
 q232	計算
 q233	計算
 q234	-
-q235	-
+q235	Wikipedia「照射線量」
 q236	計算
-q237	-
-q238	-
+q237	Wikipedia英語版「Radiation-induced cancer」
+q238	Wikipedia英語版「Radiation-induced cancer」
 q239	放射性同位元素等規制法31条
 q240	放射性同位元素等規制法22条
 q241	放射性同位元素等規制法25条
