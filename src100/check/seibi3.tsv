@@ -11,15 +11,15 @@ q010	Wikipedia「ピストンリング」（2022年4月版）
 q011	Wikipedia「バルブオーバーラップ」（2022年4月版）
 q012	-
 q013	-
-q014	-
-q015	-
+q014	Wikipedia英語版「Motor oil」
+q015	Wikipedia「エンジンオイル」
 q016	Wikipedia「サーモスタット」（2022年4月版）
-q017	-
+q017	Wikipedia「ラジエーター」
 q018	Wikipedia「エチレングリコール」（2022年4月版）
 q019	Wikipedia「燃料噴射装置」（2022年4月版）
 q020	Wikipedia「空燃比」（2022年4月版）
 q021	Wikipedia「イグニッションコイル」（2022年4月版）
-q022	-
+q022	Wikipedia英語版「Spark plug」
 q023	Wikipedia「自動車排出ガス規制」（2022年4月版）
 q024	Wikipedia「ディーゼルエンジン」（2022年4月版）
 q025	Wikipedia「三元触媒」（2022年4月版）
@@ -28,8 +28,8 @@ q027	Wikipedia「鉛蓄電池」（2022年4月版）
 q028	Wikipedia「鉛蓄電池」（2022年4月版）
 q029	Wikipedia「オルタネーター」（2022年4月版）
 q030	Wikipedia「セルモーター」（2022年4月版）
-q031	-
-q032	-
+q031	パナソニック カーバッテリーの交換手順
+q032	Wikipedia英語版「Bore gauge」
 q033	道路運送車両法78条
 q034	計算
 q035	計算
@@ -42,7 +42,7 @@ q041	計算
 q042	計算
 q043	Wikipedia「フライホイール」（2022年4月版）
 q044	Wikipedia「デザクセ」（2022年4月版）
-q045	-
+q045	Wikipedia英語版「Motor oil」
 q046	Wikipedia「オイルポンプ」（2022年4月版）
 q047	Wikipedia「ディーゼルエンジン」（2022年4月版）
 q048	Wikipedia「空燃比」（2022年4月版）
@@ -82,9 +82,9 @@ q081	Wikipedia「アルミ缶」（2022年4月版）
 q082	Wikipedia「焼入れ」（2022年4月版）
 q083	Wikipedia「鋳鉄」（2022年4月版）
 q084	Wikipedia「バルブタイミング」（2022年4月版）
-q085	-
+q085	Wikipedia「直列4気筒」
 q086	Wikipedia「ピストンリング」（2022年4月版）
-q087	-
+q087	Wikipedia「コネクティングロッド」
 q088	Wikipedia「クランクシャフト」（2022年4月版）
 q089	Wikipedia「ヘッドガスケット」（2022年4月版）
 q090	-
@@ -97,26 +97,26 @@ q096	Wikipedia「ノッキング」（2022年4月版）
 q097	Wikipedia「ノッキング」（2022年4月版）
 q098	-
 q099	-
-q100	-
+q100	Wikipedia英語版「Head gasket」
 q101	Wikipedia「ストレーナー」（2022年4月版）
-q102	-
-q103	-
+q102	Wikipedia英語版「Internal combustion engine cooling」
+q103	Wikipedia英語版「Internal combustion engine cooling」
 q104	-
 q105	本田技研工業 取扱説明書「オーバーヒートしたときの対処方法」
-q106	-
+q106	Wikipedia「ラジエーター」
 q107	-
 q108	Wikipedia「エアクリーナー」（2022年4月版）
 q109	Wikipedia「エアフロメーター」（2022年4月版）
 q110	Wikipedia「スロットル」（2022年4月版）
-q111	-
+q111	Wikipedia「燃料噴射装置」
 q112	Wikipedia「燃料噴射装置」（2022年4月版）
 q113	Wikipedia「チャコールキャニスター」（2022年4月版）
 q114	Wikipedia「排気再循環」（2022年4月版）
-q115	-
+q115	Wikipedia「一酸化炭素」
 q116	Wikipedia「三元触媒」（2022年4月版）
 q117	Wikipedia「点火プラグ」（2022年4月版）
 q118	-
-q119	-
+q119	Wikipedia英語版「Ignition timing」
 q120	Wikipedia「ディーゼル微粒子捕集フィルター」（2022年4月版）
 q121	Wikipedia「グロープラグ」（2022年4月版）
 q122	Wikipedia「ディーゼルエンジン」（2022年4月版）
@@ -124,17 +124,17 @@ q123	Wikipedia「ターボチャージャー」（2022年4月版）
 q124	Wikipedia「マフラー (原動機)」（2022年4月版）
 q125	Wikipedia「オルタネーター」（2022年4月版）
 q126	Wikipedia「オルタネーター」（2022年4月版）
-q127	-
+q127	Wikipedia英語版「Automotive battery」
 q128	Wikipedia「水素イオン指数」（2022年4月版）
-q129	-
-q130	-
+q129	Wikipedia「鉛蓄電池」
+q130	Wikipedia英語版「Automotive battery」
 q131	本田技研工業 取扱説明書「ジャンプスタートの方法」
 q132	-
 q133	Wikipedia「電流計」（2022年4月版）
 q134	-
-q135	-
+q135	Wikipedia「継電器」
 q136	-
-q137	-
+q137	Wikipedia「前照灯」
 q138	-
 q139	Wikipedia「マイクロメータ」（2022年4月版）
 q140	Wikipedia「すきまゲージ」（2022年4月版）
@@ -147,22 +147,22 @@ q146	-
 q147	-
 q148	Wikipedia「トルクコンバータ」（2022年4月版）
 q149	Wikipedia「無段変速機」（2022年4月版）
-q150	-
+q150	Wikipedia「後輪駆動」
 q151	Wikipedia「差動装置」（2022年4月版）
-q152	-
+q152	Wikipedia英語版「Constant-velocity joint」
 q153	Wikipedia「ディスクブレーキ」（2022年4月版）
 q154	Wikipedia「ドラムブレーキ」（2022年4月版）
 q155	Wikipedia「フェード現象」（2022年4月版）
 q156	Wikipedia「アンチロック・ブレーキ・システム」（2022年4月版）
 q157	Wikipedia「ブレーキブースター」（2022年4月版）
 q158	-
-q159	-
+q159	Wikipedia英語版「Brake bleeding」
 q160	Wikipedia「ブレーキフルード」（2022年4月版）
 q161	Wikipedia「ショックアブソーバー」（2022年4月版）
 q162	Wikipedia「車軸懸架」（2022年4月版）
-q163	-
+q163	Wikipedia英語版「Toe (automotive)」
 q164	Wikipedia「キャンバ角」（2022年4月版）
-q165	-
+q165	Wikipedia英語版「Caster angle」
 q166	Wikipedia「パワーステアリング」（2022年4月版）
 q167	日本自動車タイヤ協会「自動車用タイヤの選定、使用、整備基準（乗用車用タイヤ編）」2023
 q168	日本自動車タイヤ協会「自動車用タイヤの選定、使用、整備基準（乗用車用タイヤ編）」2023
@@ -193,10 +193,10 @@ q193	-
 q194	-
 q195	-
 q196	-
-q197	-
-q198	-
+q197	Wikipedia「燃料ポンプ」
+q198	Wikipedia英語版「Crankshaft position sensor」
 q199	Wikipedia「アフターファイアー」（2022年4月版）
 q200	Wikipedia「ドライブシャフト」（2022年4月版）
-q201	-
+q201	Wikipedia「シンクロメッシュ」
 q202	-
-q203	-
+q203	Wikipedia英語版「Tie rod」
