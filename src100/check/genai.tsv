@@ -2,7 +2,7 @@ q001	Microsoft ML for Beginners 1-Introduction/README
 q002	Dive into Deep Learning chapter_introduction/index
 q003	Dive into Deep Learning chapter_introduction/index
 q004	Dive into Deep Learning chapter_appendix-mathematics-for-deep-learning/statistics
-q005	-
+q005	Wikipedia英語版「Generative model」
 q006	Microsoft Generative AI for Beginners 01-introduction-to-genai/README
 q007	Hugging Face Course chapter1/4
 q008	Microsoft Generative AI for Beginners 09-building-image-applications/README
@@ -27,7 +27,7 @@ q026	AI事業者ガイドライン（第1.2版）概要
 q027	著作権法2条
 q028	AIと著作権に関する考え方について（文化審議会著作権分科会法制度小委員会）
 q029	著作権法30条の4
-q030	-
+q030	Wikipedia英語版「Artificial Intelligence Act」
 q031	AI事業者ガイドライン（第1.2版）概要
 q032	Dive into Deep Learning chapter_introduction/index
 q033	Microsoft AI for Beginners lessons/README
@@ -40,7 +40,7 @@ q039	Hugging Face Transformers公式文書 quantization/overview
 q040	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
 q041	Dive into Deep Learning chapter_generative-adversarial-networks/gan
 q042	Hugging Face Transformers公式文書 chat_response_parsing/chat_response_parsing
-q043	-
+q043	Wikipedia英語版「Knowledge cutoff」
 q044	Microsoft Generative AI for Beginners 08-building-search-applications/README
 q045	-
 q046	Microsoft Generative AI for Beginners 05-advanced-prompts/README
@@ -48,8 +48,8 @@ q047	-
 q048	Microsoft Generative AI for Beginners 06-text-generation-apps/README
 q049	Microsoft Generative AI for Beginners 10-building-low-code-ai-applications/README
 q050	-
-q051	-
-q052	-
+q051	Wikipedia英語版「Prompt injection」
+q052	Wikipedia英語版「Prompt injection」
 q053	Microsoft Generative AI for Beginners 13-securing-ai-applications/README
 q054	Wikipedia「フィルターバブル」（2022年4月版）
 q055	Wikipedia「電子透かし」（2022年4月版）
@@ -67,13 +67,13 @@ q066	scikit-learn公式文書 modules/clustering
 q067	scikit-learn公式文書 modules/decomposition
 q068	Dive into Deep Learning chapter_introduction/index
 q069	Dive into Deep Learning chapter_convolutional-modern/alexnet
-q070	-
+q070	Wikipedia英語版「Symbol grounding problem」
 q071	Dive into Deep Learning chapter_introduction/index
 q072	Wikipedia「次元の呪い」（2022年4月版）
-q073	-
+q073	Wikipedia英語版「History of artificial intelligence」
 q074	Microsoft AI for Beginners lessons/README
 q075	Microsoft AI for Beginners lessons/README
-q076	-
+q076	Wikipedia英語版「Mycin」
 q077	Microsoft AI for Beginners lessons/README
 q078	Dive into Deep Learning chapter_introduction/index
 q079	Dive into Deep Learning chapter_introduction/index
@@ -110,7 +110,7 @@ q109	Dive into Deep Learning chapter_recurrent-modern/lstm
 q110	Dive into Deep Learning chapter_recurrent-modern/gru
 q111	Microsoft AI for Beginners lessons/README
 q112	Microsoft AI for Beginners lessons/README
-q113	-
+q113	Wikipedia英語版「Catastrophic interference」
 q114	Dive into Deep Learning chapter_convolutional-modern/alexnet
 q115	Dive into Deep Learning chapter_introduction/index
 q116	scikit-learn公式文書 modules/feature_extraction
@@ -121,12 +121,12 @@ q120	Hugging Face Transformers公式文書 tasks/text-to-speech
 q121	Dive into Deep Learning chapter_attention-mechanisms-and-transformers/large-pretraining-transformers
 q122	Microsoft AI for Beginners lessons/README
 q123	Microsoft ML for Beginners 1-Introduction/README
-q124	-
+q124	Wikipedia英語版「Federated learning」
 q125	-
 q126	Microsoft ML for Beginners 1-Introduction/README
-q127	-
+q127	Wikipedia英語版「Concept drift」
 q128	Microsoft AI for Beginners lessons/README
-q129	-
+q129	Wikipedia英語版「Explainable artificial intelligence」
 q130	-
 q131	個人情報保護法2条
 q132	不正競争防止法2条
@@ -135,7 +135,7 @@ q134	特許法67条
 q135	不正競争防止法2条
 q136	個人情報保護法2条
 q138	個人情報保護法43条
-q139	-
+q139	Wikipedia「EU一般データ保護規則」（2022年4月版）
 q140	AI事業者ガイドライン（第1.2版）概要
 q141	AI事業者ガイドライン（第1.2版）概要
 q142	個人情報保護法2条
@@ -178,22 +178,22 @@ q178	-
 q179	Microsoft Generative AI for Beginners 15-rag-and-vector-databases/README
 q180	-
 q181	-
-q182	-
+q182	Wikipedia英語版「Shadow IT」
 q183	-
 q184	-
 q185	-
-q186	-
+q186	Wikipedia英語版「Prompt injection」
 q187	-
 q188	Wikipedia「偽情報」（2022年4月版）
 q189	-
 q190	Wikipedia「エコーチェンバー現象」（2022年4月版）
-q191	-
+q191	Wikipedia英語版「Content Authenticity Initiative」
 q192	-
 q193	Microsoft Generative AI for Beginners 19-slm/README
 q194	Microsoft Generative AI for Beginners 16-open-source-models/README
 q195	Microsoft Generative AI for Beginners 19-slm/README
-q196	-
-q197	-
+q196	Wikipedia英語版「Stable Diffusion」
+q197	Wikipedia英語版「Stable Diffusion」
 q198	Hugging Face Transformers公式文書 chat_templating/chat_templating
 q199	Microsoft Generative AI for Beginners 20-mistral/README
 q200	Microsoft Generative AI for Beginners 02-exploring-and-comparing-different-llms/README
