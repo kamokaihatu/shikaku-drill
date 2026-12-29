@@ -3,6 +3,8 @@
 データの形:  #単元名  の行のあとに  問題|正解|誤答|誤答|誤答|解説  （先頭の id~ は自動で付く。公開後は変えない）
 """
 import re,json,os,sys,datetime
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import kako  # 公式の過去問へのリンク（元は sankou/src/refs.txt）
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));D=R+'/src100/data/'
 T=open(R+'/src100/template.html',encoding='utf-8').read()
 FOOT='問題は自作で、過去問の転載ではありません。Claude（AI）が作成し、専門家の確認は受けていません。{extra}法令・制度・数値は改正されることがあるので、試験の前に、実施団体の最新の案内と公式テキストで確認してください。'
@@ -85,9 +87,11 @@ for slug,(name,field) in names.items():
     note=checked(slug,[x[0] for x in data])+notes.get(slug,'')
     if slug in PAST:data+=past(slug)
     js='[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in data)+'\n]'
-    h=T.replace('{{FOOT}}',(PAST[slug]['foot'] if slug in PAST else FOOT).format(extra=note)).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{DATA}}',js.replace('<','\\u003c'))
+    h=T.replace('{{FOOT}}',(PAST[slug]['foot'] if slug in PAST else FOOT).format(extra=note)).replace('{{NAME}}',name).replace('{{SLUG}}',slug).replace('{{KAKO}}',kako.line(slug)).replace('{{DATA}}',js.replace('<','\\u003c'))
     os.makedirs(f'{R}/{slug}',exist_ok=True);open(f'{R}/{slug}/index.html','w',encoding='utf-8').write(h);count[slug]=len(data)
 if bad:print('\n'.join(bad));sys.exit(1)
+# 手で作ったページ（src100 にデータのないドリル）にも同じ行を入れる。仕訳ドリルの元は別のリポジトリなので、そちらにも同じ行を入れておく
+kako.apply([x for x in names if x not in count])
 p=R+'/index.html';s=open(p,encoding='utf-8').read()
 # src100 にデータのないドリルは、問題数と説明を今の一覧ページから引き継ぐ
 hand=dict((m[0],m[1:]) for m in re.findall(r'<li><a href="([a-z0-9]+)/"><b>[^<]*</b><em>([\d,]+問)</em>(<span>[^<]*</span>)?</a></li>',s) if m[0] not in count)
