@@ -29,24 +29,24 @@ q028	計算
 q029	Wikipedia「トンネルダイオード」（2022年4月版）
 q030	FCC 米国商用無線試験 Element 3 の公開問題と正答 3-24C5
 q031	Wikipedia「三端子レギュレータ」（2022年4月版）
-q032	-
-q033	-
-q034	-
-q035	-
+q032	計算で確認
+q033	計算で確認
+q034	Wikipedia「電界効果トランジスタ」
+q035	Wikipedia英語版「Negative-feedback amplifier」
 q036	Wikipedia「圧電効果」（2022年4月版）
-q037	-
-q038	-
+q037	計算で確認
+q038	Wikipedia英語版「Extrinsic semiconductor」
 q039	計算
-q040	-
-q041	-
+q040	Wikipedia「直交周波数分割多重方式」
+q041	Wikipedia英語版「ISDB-T International」
 q042	Wikipedia「直交周波数分割多重方式」（2022年4月版）
-q043	-
+q043	Wikipedia英語版「Error correction code」
 q044	計算
-q045	-
-q046	-
+q045	Wikipedia「スペクトラム拡散」
+q046	Wikipedia「MIMO」
 q047	-
 q048	Wikipedia「アップリンク」（2022年4月版）
-q049	-
+q049	Wikipedia「静止軌道」
 q050	計算
 q051	計算
 q052	計算
@@ -58,25 +58,25 @@ q057	計算
 q058	計算
 q059	計算
 q060	計算
-q061	-
+q061	Wikipedia英語版「Product detector」
 q062	Wikipedia「直交周波数分割多重方式」（2022年4月版）
 q063	Wikipedia「符号誤り率」（2022年4月版）
 q064	Wikipedia「符号間干渉」（2022年4月版）
-q065	-
-q066	-
-q067	-
-q068	-
-q069	-
+q065	Wikipedia英語版「Friis formulas for noise」
+q066	Wikipedia英語版「Superheterodyne receiver」
+q067	計算で確認
+q068	Wikipedia「スケルチ」
+q069	計算で確認
 q070	Wikipedia「脈流」（2022年4月版）
-q071	-
+q071	Wikipedia「無停電電源装置」
 q072	計算
 q073	計算
-q074	-
+q074	Wikipedia「カセグレンアンテナ」
 q075	Wikipedia「遮断周波数」（2022年4月版）
-q076	-
-q077	-
-q078	-
-q079	-
+q076	Wikipedia英語版「Line-of-sight propagation」
+q077	Wikipedia英語版「Fresnel zone」
+q078	Wikipedia英語版「Rain fade」
+q079	Wikipedia英語版「Tropospheric propagation」
 q080	計算
 q081	計算
 q082	計算
@@ -87,17 +87,17 @@ q086	計算
 q087	計算
 q088	計算
 q089	Wikipedia「遮断周波数」（2022年4月版）
-q090	-
+q090	Wikipedia英語版「Rain fade」
 q091	-
 q092	-
 q093	Wikipedia「電波吸収体」（2022年4月版）
 q094	Wikipedia「回折」（2022年4月版）
-q095	-
-q096	-
-q097	-
-q098	-
-q099	-
-q100	-
+q095	Wikipedia英語版「Horn antenna」
+q096	計算で確認
+q097	Wikipedia英語版「Dipole antenna」
+q098	Wikipedia英語版「Dipole antenna」
+q099	Wikipedia「定在波比」
+q100	Wikipedia英語版「Dipole antenna」
 q101	Wikipedia「電離層」（2022年4月版）
 q102	施行令3条
 q103	施行令3条
@@ -163,9 +163,9 @@ q162	電波法52条
 q163	電波法80条
 q164	電波法59条
 q165	電波法110条
-q166	-
+q166	Wikipedia英語版「Shannon–Hartley theorem」
 q167	計算
-q168	-
+q168	Wikipedia英語版「Line-of-sight propagation」
 q169	計算
 q170	計算
 q172	Wikipedia「遮断周波数」（2022年4月版）
@@ -178,19 +178,19 @@ q178	Wikipedia「サーミスタ」（2022年4月版）
 q179	Wikipedia「時分割多重化」（2022年4月版）
 q180	Wikipedia「アナログ-デジタル変換回路」（2022年4月版）
 q182	Wikipedia「符号分割多元接続」（2022年4月版）
-q183	-
+q183	Wikipedia英語版「Equalization (communications)」
 q184	-
-q185	-
+q185	Wikipedia「通信衛星」
 q186	計算
 q187	計算
-q188	-
-q189	-
-q190	-
+q188	Wikipedia「コンパンディング」
+q189	Wikipedia英語版「Time-division multiple access」
+q190	Wikipedia英語版「Transponder (satellite communications)」
 q191	-
-q192	-
+q192	Wikipedia英語版「Moving target indication」
 q193	Wikipedia「気象レーダー」（2022年4月版）
 q194	Wikipedia「電波伝播」（2022年4月版）
-q195	-
+q195	Wikipedia英語版「Fresnel zone」
 q196	Wikipedia「ダイバーシティ」（2022年4月版）
 q197	Wikipedia「スペクトラムアナライザ」（2022年4月版）
 q199	計算
@@ -205,10 +205,10 @@ q207	Wikipedia「表皮効果」（2022年4月版）
 q208	Wikipedia「マグネトロン」（2022年4月版）
 q209	-
 q210	計算
-q211	-
+q211	Wikipedia「位相同期回路」
 q212	計算
-q213	-
-q214	-
+q213	Wikipedia英語版「Friis formulas for noise」
+q214	Wikipedia英語版「Emphasis (telecommunications)」
 q215	計算
 q216	計算
 q217	計算
@@ -224,11 +224,11 @@ q226	計算
 q227	計算
 q228	-
 q229	-
-q230	-
+q230	Wikipedia「高調波」
 q231	ARRL 米国アマチュア無線試験の公開問題と正答（Technician級） T7A11
 q232	ARRL 米国アマチュア無線試験の公開問題と正答（Technician級） T4B05
 q233	Wikipedia「八木・宇田アンテナ」（2022年4月版）
 q234	Wikipedia「バラン (電子工学)」（2022年4月版）
 q235	FCC 米国商用無線試験 Element 3 の公開問題と正答 3-65J6
-q236	-
-q237	-
+q236	Wikipedia英語版「Skip zone」
+q237	Wikipedia「磁気嵐」
