@@ -12,7 +12,7 @@ q011	ボイラー則7条
 q012	ボイラー則107条
 q013	TWI Job Knowledge 019（炭素鋼・低合金鋼の溶接性）
 q014	-
-q015	-
+q015	Wikipedia英語版「Cylinder stress」
 q016	-
 q017	-
 q018	TWI Job Knowledge 046（鋼の水素割れの防止）
@@ -22,12 +22,12 @@ q021	-
 q022	Wikipedia「クリープ」（2022年4月版）
 q023	TWI Job Knowledge 104（オーステナイト系ステンレス鋼の溶接）
 q024	日本建設業連合会 鉄骨工事Q&A A-3-17（予熱と低温割れ）
-q025	-
+q025	Wikipedia英語版「Post weld heat treatment」
 q026	ESAB The Welder's Guide to Defects and Remedies
 q027	ESAB The Welder's Guide to Defects and Remedies
 q028	ESAB The Welder's Guide to Defects and Remedies
 q029	-
-q030	-
+q030	Wikipedia英語版「Shielded metal arc welding」
 q031	-
 q032	-
 q033	日本建設業連合会 鉄骨工事Q&A A-3-6（エンドタブ）
@@ -43,7 +43,7 @@ q042	-
 q043	沖縄県の資料「若い人のための溶接技術」（溶接欠陥と対策）
 q044	Wikipedia「被覆アーク溶接」（2022年4月版）
 q045	-
-q046	-
+q046	Wikipedia英語版「Post weld heat treatment」
 q047	アルバータ大学 Weld Discontinuities
 q048	TWI Job Knowledge 046（鋼の水素割れの防止）
 q049	ESAB The Welder's Guide to Defects and Remedies
@@ -55,7 +55,7 @@ q054	-
 q055	Wikipedia「シャルピー衝撃試験」（2022年4月版）
 q056	TWI Job Knowledge 047（ラメラテア）
 q057	ESAB The Welder's Guide to Defects and Remedies
-q058	-
+q058	Wikipedia「放射線透過試験」（2022年4月版）
 q059	-
 q060	-
 q061	アルバータ大学 Weld Discontinuities
@@ -116,8 +116,8 @@ q115	公表問題 令和8年4月掲載・一級 問10
 q116	公表問題 令和8年10月掲載・二級 問9
 q117	公表問題 令和8年10月掲載・二級 問9
 q118	-
-q119	-
-q120	-
+q119	Spirax Sarco「Boiler Fittings and Mountings」
+q120	Wikipedia英語版「Globe valve」
 q121	公表問題 令和8年4月掲載・二級 問3
 q122	公表問題 令和8年4月掲載・二級 問3
 q123	計算
@@ -137,10 +137,10 @@ q136	公表問題 令和8年10月掲載・一級 問7
 q137	公表問題 令和8年4月掲載・一級 問7
 q138	公表問題 令和8年4月掲載・二級 問9
 q139	公表問題 令和8年4月掲載・一級 問7
-q140	-
+q140	Wikipedia英語版「Pressure regulator」
 q141	Wikipedia「伸縮継手」（2022年4月版）
-q142	-
-q143	-
+q142	Wikipedia英語版「Gate valve」
+q143	Spirax Sarco「Boiler Fittings and Mountings」
 q144	Wikipedia「インジェクタ」（2022年4月版）
 q145	-
 q146	-
@@ -206,21 +206,21 @@ q206	特化則37条
 q207	特化則38条
 q208	神奈川労働局「特定化学物質障害予防規則等の改正について」
 q209	厚生労働省の研究報告書（溶接ヒュームのばく露、令和5年3月、001123524.pdf）
-q210	-
+q210	Wikipedia英語版「Metal fume fever」
 q211	Wikipedia「塵肺」（2022年4月版）
 q212	厚生労働省 基安化発第0921001号（溶接作業の一酸化炭素中毒の防止）
 q213	Wikipedia「オゾン」（2022年4月版）
-q214	-
+q214	Wikipedia英語版「Phosgene」
 q215	-
-q216	-
-q217	-
+q216	厚労省 防じんマスク等の選択、使用等の通達（001100843.pdf）
+q217	厚労省 防じんマスク等の選択、使用等の通達（001100843.pdf）
 q218	計算で確認
 q219	計算で確認
-q220	-
-q221	-
+q220	厚労省 防じんマスク等の選択、使用等の通達（001100843.pdf）
+q221	厚労省 防じんマスク等の選択、使用等の通達（001100843.pdf）
 q222	-
 q223	沖縄県の資料「若い人のための溶接技術」（溶接欠陥と対策）
-q224	-
+q224	Wikipedia英語版「Welding」
 q225	電技省令2条・安衛則36条4号
 q226	Wikipedia「感電」（2022年4月版）
 q227	職場のあんぜんサイト 感電
@@ -229,8 +229,8 @@ q229	計算
 q230	職場のあんぜんサイト 漏電
 q231	Wikipedia「短絡」（2022年4月版）
 q232	Wikipedia「漏電遮断器」（2022年4月版）
-q233	-
-q234	-
+q233	経産省 電気設備の技術基準の解説（dengikaisetsu.pdf）10条
+q234	電気設備の技術基準の解釈29条
 q235	-
 q236	安衛則338条
 q237	安衛則330条
@@ -240,7 +240,7 @@ q240	安衛則352条
 q241	安衛則351条
 q242	-
 q243	安衛則352条
-q244	-
+q244	安衛則348条・352条
 q245	安衛則339条
 q246	安衛則339条
 q247	安衛則339条
@@ -248,7 +248,7 @@ q248	-
 q249	安衛則346条
 q250	-
 q251	Wikipedia「感電」
-q252	-
+q252	Wikipedia「一次救命処置」（2022年4月版）
 q253	Wikipedia「心肺蘇生法」（2022年4月版）
 q254	計算
 q255	計算
