@@ -378,7 +378,8 @@ boki3|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
 hanbai2
 hanbai3|教材 https://www.kentei.ne.jp/retailsales/class3/books
 >会計・金融・経営
-日商簿記 初級;販売士（リテールマーケティング）1級;DCプランナー;電子会計実務検定
+bokisho|例題 https://www.kentei.ne.jp/bookkeeping/class-s/sample|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
+販売士（リテールマーケティング）1級;DCプランナー;電子会計実務検定
 原価計算初級|例題 https://www.kentei.ne.jp/bookkeeping/ca/sample
 >語学
 日商ビジネス英語検定
@@ -641,7 +642,8 @@ shikisai3|例題 https://www.aft.or.jp/pages/feature/exam3
 hisho2|例題 https://jitsumu-kentei.jp/HS/anc/example
 >会計・金融・経営
 秘書検定（3級・準1級・1級）|例題 https://jitsumu-kentei.jp/HS/anc/example
-ビジネス文書検定;サービス接遇検定;ビジネス実務マナー検定
+sekkyaku
+ビジネス文書検定;ビジネス実務マナー検定
 >運輸・乗りもの
 @運行管理者試験センター|過去問 https://www.unkan.or.jp/after/answer/
 unkoka
