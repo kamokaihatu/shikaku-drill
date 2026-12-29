@@ -1,10 +1,10 @@
-q001	-
+q001	Wikipedia英語版「Quality function deployment」
 q002	-
-q003	-
-q004	-
-q005	-
+q003	Wikipedia英語版「Failure mode and effects analysis」
+q004	Wikipedia英語版「Fault tree analysis」
+q005	Wikipedia「平均故障間隔」
 q006	計算
-q007	-
+q007	Wikipedia「品質工学」
 q008	-
 q009	計算
 q010	NIST Engineering Statistics Handbook 1.3.6.6.18
@@ -13,12 +13,12 @@ q012	計算
 q013	計算
 q014	NIST Engineering Statistics Handbook 1.3.5.8
 q015	NIST Engineering Statistics Handbook 7.1.3
-q016	-
+q016	Wikipedia英語版「Student's t-test」
 q017	NIST Engineering Statistics Handbook 1.3.5.9
 q018	計算
 q019	計算で確認
 q020	NIST Engineering Statistics Handbook 1.3.5.3
-q021	-
+q021	Wikipedia「カイ二乗検定」
 q022	NIST Engineering Statistics Handbook 6.3.2.1
 q023	NIST Engineering Statistics Handbook 6.2.2
 q024	NIST Engineering Statistics Handbook 6.2.2
@@ -27,26 +27,26 @@ q026	-
 q027	-
 q028	計算
 q029	計算
-q030	-
+q030	計算で確認
 q031	計算で確認
 q032	日本規格協会「QC検定4級の手引き」Ver.3.2 1.3(2)
 q033	日本規格協会「QC検定4級の手引き」Ver.3.2 2.1
 q034	計算
 q035	計算
 q036	計算
-q037	-
-q038	-
+q037	Wikipedia「故障率曲線」
+q038	Wikipedia「フールプルーフ」
 q039	-
 q040	-
 q041	-
-q042	-
+q042	Wikipedia「ベンチマーキング」
 q043	計算
 q044	計算
 q045	計算
 q046	計算
 q047	計算
 q048	計算
-q049	-
+q049	Wikipedia「中心極限定理」
 q050	計算
 q051	計算
 q052	計算
@@ -54,7 +54,7 @@ q053	計算
 q054	計算
 q055	計算
 q056	NIST Engineering Statistics Handbook 7.1.3
-q057	-
+q057	Wikipedia英語版「Power (statistics)」
 q058	計算
 q059	-
 q060	計算
@@ -79,7 +79,7 @@ q078	Wikipedia「問題」（2022年4月版）
 q079	-
 q080	-
 q081	日本規格協会「QC検定4級の手引き」Ver.3.2 1.9
-q082	-
+q082	Wikipedia英語版「Kano model」
 q083	日本規格協会「QC検定4級の手引き」Ver.3.2 1.2(4)
 q084	-
 q085	-
@@ -93,7 +93,7 @@ q092	日本規格協会「QC検定4級の手引き」Ver.3.2 3.6
 q093	Wikipedia「ヒヤリ・ハット」（2022年4月版）
 q094	Wikipedia「危険予知訓練」（2022年4月版）
 q095	Wikipedia「品質マネジメントシステム」（2022年4月版）
-q096	-
+q096	Wikipedia英語版「Quality management system」
 q097	-
 q098	日本規格協会「QC検定4級の手引き」Ver.3.2 1.9
 q099	日本規格協会「QC検定4級の手引き」Ver.3.2 1.9
@@ -117,7 +117,7 @@ q116	計算
 q117	計算
 q118	計算
 q119	計算
-q120	-
+q120	Wikipedia英語版「Accuracy and precision」
 q121	日本規格協会「QC検定4級の手引き」Ver.3.2 2.2(4)
 q122	Wikipedia「中央値」（2022年4月版）
 q123	Wikipedia「最頻値」（2022年4月版）
@@ -134,7 +134,7 @@ q133	計算
 q134	計算
 q135	-
 q136	NIST Engineering Statistics Handbook 1.3.6.6.4
-q137	-
+q137	Wikipedia「カイ二乗分布」
 q138	計算
 q139	計算
 q140	計算
@@ -161,10 +161,10 @@ q160	計算
 q161	計算
 q162	計算
 q163	-
-q164	-
+q164	Wikipedia英語版「Two-way analysis of variance」
 q165	NIST Engineering Statistics Handbook 5.3.3.2
 q166	総務省の統計教材（main_content/000607858.pdf） p.34
-q167	-
+q167	Wikipedia「相関関係と因果関係」
 q168	-
 q169	計算
 q170	計算
@@ -180,7 +180,7 @@ q179	計算
 q180	計算
 q181	計算
 q182	-
-q183	-
+q183	Wikipedia「仮説検定」
 q184	計算で確認
 q185	NIST Engineering Statistics Handbook 7.1.4
 q186	Wikipedia「製造物責任法」（2022年4月版）
@@ -191,7 +191,7 @@ q190	-
 q191	Wikipedia「トレーサビリティ (流通)」（2022年4月版）
 q192	Wikipedia「TQM」（2022年4月版）
 q193	-
-q194	-
+q194	Wikipedia英語版「Calibration」
 q195	-
 q196	-
 q197	計算
