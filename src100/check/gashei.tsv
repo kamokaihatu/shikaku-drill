@@ -7,7 +7,7 @@ q006	容器保安規則22条
 q007	Wikipedia英語版「Propane」
 q008	Wikipedia「ブタン」（2022年4月版）
 q009	LPガスタンクローリ事故防止委員会「LPガスタンクローリ点検要領 令和7年度版」
-q010	-
+q010	Blackmer「Liquefied Gas Handbook」（Bulletin 500-001）
 q011	Wikipedia「プロパン」（2022年4月版）
 q012	計算
 q013	計算
@@ -21,7 +21,7 @@ q020	計算
 q021	計算
 q022	計算
 q023	Wikipedia「液化石油ガス」（2022年4月版）
-q024	-
+q024	米国消費者製品安全委員会（CPSC）のLPガスの安全の報告書（LPGASP2.PDF）
 q025	-
 q026	-
 q027	Wikipedia「液化石油ガス」（2022年4月版）
@@ -42,7 +42,7 @@ q041	計算
 q042	Wikipedia「発熱量」（2022年4月版）
 q043	Wikipedia英語版「Flammability limit」
 q044	Wikipedia「都市ガス」（2022年4月版）
-q045	-
+q045	BCcampus「Plumbing 3e」（Describe Atmospheric Burners）
 q046	計算
 q047	計算
 q048	Wikipedia「ベルヌーイの定理」（2022年4月版）
@@ -84,7 +84,7 @@ q083	ガス工作物の技術上の基準を定める省令52条
 q084	ガス工作物の技術上の基準を定める省令54条
 q085	-
 q086	Wikipedia英語版「Cathodic protection」
-q087	-
+q087	水道技術研究センターのQ&A（13-25.pdf、配管の電気防食）
 q088	-
 q089	-
 q090	総務省消防庁 防災危機管理eカレッジ ガス安全（都市ガス編）
@@ -145,7 +145,7 @@ q144	計算
 q145	計算
 q146	Wikipedia英語版「Reynolds number」
 q147	Wikipedia英語版「Regasification」
-q148	-
+q148	SIGTTO「Guidance for the Prevention of Rollover in LNG Ships」
 q149	Wikipedia英語版「Liquefied natural gas」
 q150	Wikipedia英語版「Gas holder」
 q151	ガス事業法施行規則1条
@@ -179,7 +179,7 @@ q179	-
 q180	液化石油ガス保安規則6条
 q181	液化石油ガス保安規則6条
 q182	Wikipedia「キャビテーション」（2022年4月版）
-q183	-
+q183	Blackmer「Liquefied Gas Handbook」（Bulletin 500-001）
 q184	経済産業省 液化石油ガス規則の例示基準 31節
 q185	液化石油ガス保安規則6条
 q186	Wikipedia「安全弁」（2022年4月版）
@@ -188,7 +188,7 @@ q188	-
 q189	Wikipedia「ガス警報器」（2022年4月版）
 q190	-
 q191	液化石油ガス法 例示基準（経済産業省）
-q192	-
+q192	ニュージャージー州「Firefighters Handbook2e Addendum」3章（プロパン）
 q193	高圧ガス保安法1条
 q194	高圧ガス保安法5条
 q195	-
@@ -232,11 +232,11 @@ q233	液化石油ガス保安規則6条
 q234	液化石油ガス保安規則6条
 q235	液化石油ガス保安規則6条
 q236	液化石油ガス保安規則6条
-q237	-
-q238	-
-q239	-
+q237	Blackmer「Liquefied Gas Handbook」（Bulletin 500-001）
+q238	Blackmer「Liquefied Gas Handbook」（Bulletin 500-001）
+q239	Blackmer「Liquefied Gas Handbook」（Bulletin 500-001）
 q240	-
-q241	-
+q241	Calor「Liquefied Petroleum Gases Characteristics & Fire Control」
 q242	Wikipedia「液化石油ガス」（2022年4月版）
 q243	計算
 q244	Wikipedia「プロパン」（2022年4月版）
@@ -247,7 +247,7 @@ q248	総務省消防庁 防災危機管理eカレッジ ガス安全（LPガス�
 q249	Wikipedia「一酸化炭素」
 q250	計算
 q251	計算
-q252	-
+q252	BCcampus「Plumbing 3e」（Describe Atmospheric Burners）
 q253	液化石油ガス法施行規則16条・18条
 q254	液化石油ガス法施行規則18条
 q255	経済産業省 液化石油ガス規則の例示基準 9節
