@@ -256,6 +256,7 @@ gaimu1|kaikei|3|100|2|試|-|
 shindan|keiei,kaikei|5|1000|3|試|-|一次のあとに二次試験があります。
 hanbai3|keiei|1|40|1|試|-|
 hanbai2|keiei|2|80|1|試|-|
+hanbai1|keiei|3|120|1|試|-|流通の理論、品ぞろえと在庫の計算、マーケティングの戦略、経営分析などを問う検定です。だれでも受けられます。
 boekijitsu|jimu,keiei|2|60|2|試|-|輸出入の契約、船積み、決済、保険などの実務を問う検定です。だれでも受けられます。
 kaikei3|kaikei,keiei|2|50|1|試|-|
 kaikei2|kaikei,keiei|3|100|1|試|-|
