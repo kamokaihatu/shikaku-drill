@@ -19,13 +19,13 @@ q018	Wikipedia「DNS Security Extensions」（2022年4月版）
 q019	Wikipedia「DNSスプーフィング」（2022年4月版）
 q020	Wikipedia「Wi-Fi Protected Access」（2022年4月版）
 q021	Wikipedia「IPsec」（2022年4月版）
-q022	-
+q022	Wikipedia「IEEE 802.1X」（2022年4月版）
 q023	IPA「共通脆弱性評価システムCVSS v3概説」
 q024	-
 q025	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q026	CrowdStrike「サイバーセキュリティ101」の用語説明
-q027	-
-q028	-
+q027	Wikipedia英語版「Software supply chain」
+q028	Wikipedia「ボットネット」（2022年4月版）
 q029	Wikipedia「ハニーポット」（2022年4月版）
 q030	情報処理促進法21条〜23条
 q031	OWASP Cheat Sheet「Credential Stuffing Prevention」
@@ -49,7 +49,7 @@ q048	OWASP Cheat Sheet「HTTP Strict Transport Security」
 q049	MDN Web Docs glossary/cors
 q050	OWASP Cheat Sheet「XML External Entity Prevention」
 q051	OWASP Cheat Sheet「Insecure Direct Object Reference Prevention」
-q052	-
+q052	Wikipedia英語版「Dangling pointer」
 q053	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
 q054	フィッシング対策協議会「フィッシングレポート2024」（パスキー・DMARC）
 q055	IPA「情報セキュリティ10大脅威 2026 組織編」解説書
@@ -61,9 +61,9 @@ q060	Wikipedia「IPsec」（2022年4月版）
 q061	IPA「共通脆弱性識別子CVE概説」
 q062	IPA「共通脆弱性評価システムCVSS v3概説」
 q063	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
-q064	-
+q064	Wikipedia英語版「Cyber kill chain」
 q065	Wikipedia「ペネトレーションテスト」（2022年4月版）
-q066	-
+q066	Wikipedia英語版「Fileless malware」
 q067	OWASP Cheat Sheet「Logging」
 q068	CrowdStrike「サイバーセキュリティ101」の用語説明
 q069	不正アクセス禁止法4条、5条
@@ -73,9 +73,9 @@ q072	情報処理促進法15条
 q073	刑法168条の2
 q074	RFC 4949（インターネットセキュリティ用語集）
 q075	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
-q076	-
+q076	Wikipedia「多要素認証」（2022年4月版）
 q077	OWASP Cheat Sheet「Password Storage」
-q078	-
+q078	Wikipedia英語版「Attribute-based access control」
 q079	-
 q080	フィッシング対策協議会「フィッシングレポート2024」
 q081	OWASP Cheat Sheet「Input Validation」
@@ -86,7 +86,7 @@ q085	OWASP Cheat Sheet「Multifactor Authentication」（MFA Fatigue）
 q086	Wikipedia「サイドチャネル攻撃」（2022年4月版）
 q087	Wikipedia「リバースプロキシ」（2022年4月版）
 q088	Wikipedia「ファイアウォール」（2022年4月版）
-q089	-
+q089	Wikipedia英語版「Network access control」
 q090	CrowdStrike「サイバーセキュリティ101」の用語説明
 q091	CrowdStrike「サイバーセキュリティ101」の用語説明
 q092	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
@@ -112,7 +112,7 @@ q111	経済産業省「情報セキュリティ管理基準（令和7年改正�
 q112	ISMS-AC「ISMSとは」・JIPDEC「情報セキュリティマネジメントシステム」（JIS Q 27001、適用宣言書、PDCA）
 q113	経済産業省・IPA「サイバーセキュリティ経営ガイドライン」Ver3.0
 q114	経済産業省「情報セキュリティ管理基準（令和7年改正版）」（組織的・人的・物理的・技術的管理策）
-q115	-
+q115	Wikipedia英語版「IT disaster recovery」
 q116	刑法168条の2
 q117	刑法161条の2
 q118	不正競争防止法2条
@@ -125,7 +125,7 @@ q124	Wikipedia「Advanced Encryption Standard」（2022年4月版）
 q125	Wikipedia「SHA-2」（2022年4月版）
 q126	Wikipedia「RSA暗号」（2022年4月版）
 q127	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
-q128	-
+q128	Wikipedia英語版「Post-quantum cryptography」
 q129	MDN用語集 Digital signature
 q130	MDN用語集 Public-key cryptography
 q131	Wikipedia「暗号利用モード」（2022年4月版）
@@ -141,7 +141,7 @@ q140	Microsoft .NETアーキテクチャガイド maui/authentication-and-author
 q141	Wikipedia「Security Assertion Markup Language」（2022年4月版）
 q142	-
 q143	IPA・CRYPTREC「TLS暗号設定ガイドライン」3.1.1
-q144	-
+q144	Wikipedia英語版「Hardware security module」
 q145	MDN Web Docs web/security/attacks/xss
 q146	Wikipedia「クロスサイトスクリプティング」（2022年4月版）
 q147	Wikipedia「SQLインジェクション」（2022年4月版）
@@ -153,17 +153,17 @@ q152	Wikipedia「競合状態」（2022年4月版）
 q153	Wikipedia「静的コード解析」（2022年4月版）
 q154	Wikipedia「ファジング」（2022年4月版）
 q155	OWASP Cheat Sheet「Threat Modeling」
-q156	-
+q156	Wikipedia英語版「STRIDE model」
 q157	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
 q158	OWASP Cheat Sheet「Error Handling」
 q159	Wikipedia「データ実行防止」（2022年4月版）
 q160	Wikipedia「PaX」（2022年4月版）
-q161	-
+q161	Wikipedia「バッファオーバーラン」（2022年4月版）
 q162	OWASP Cheat Sheet「Vulnerable Dependency Management」
 q163	Microsoft Learn教材 manage-security-controls-identity-access/14-microsoft-entra-pass-through-authentication
 q164	-
 q165	-
-q166	-
+q166	Wikipedia英語版「Port mirroring」
 q167	Microsoft Learn教材 describe-azure-identity-access-security/7-describe-zero-trust-model
 q168	-
 q169	RFC 5358（再帰的な問合せの悪用の防止）
@@ -171,7 +171,7 @@ q170	MDN Web Docs glossary/dns_over_https
 q171	Wikipedia「IPsec」（2022年4月版）
 q172	Wikipedia「IPsec」（2022年4月版）
 q173	-
-q174	-
+q174	Wikipedia英語版「Evil twin (wireless networks)」
 q175	-
 q176	RFC 5216（EAP-TLS）
 q177	総務省「DMARCガイドライン案」（SPF・DKIM・DMARC）
@@ -187,12 +187,12 @@ q186	CrowdStrike「サイバーセキュリティ101」の用語説明
 q187	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q188	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
 q189	デジタル・フォレンジック研究会「証拠保全ガイドライン」第10版
-q190	-
+q190	Wikipedia英語版「Malware analysis」
 q191	-
 q192	CrowdStrike「サイバーセキュリティ101」の用語説明
 q193	CrowdStrike「サイバーセキュリティ101」の用語説明
-q194	-
-q195	-
+q194	Wikipedia英語版「YARA」
+q195	Wikipedia英語版「Coordinated vulnerability disclosure」
 q196	経済産業省「ASM導入ガイダンス」
 q197	Microsoft Learn教材 describe-azure-identity-access-security/8-describe-defense-depth
 q198	Kubernetes公式文書 concepts/cloud-native-security

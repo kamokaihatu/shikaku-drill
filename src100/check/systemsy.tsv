@@ -1,10 +1,10 @@
 q001	Microsoft Learn教材 spec-driven-development-github-spec-kit-enterprise-developers/5-write-effective-spec-file
 q002	Microsoft .NETアーキテクチャガイド cloud-native/definition
-q003	-
-q004	-
+q003	Wikipedia英語版「Strangler fig pattern」
+q004	Wikipedia英語版「Architectural decision」
 q005	Microsoft .NETアーキテクチャガイド microservices/data-sovereignty-per-microservice
 q006	Microsoft .NETアーキテクチャガイド cloud-native/relational-vs-nosql-data
-q007	-
+q007	Wikipedia「メッセージキュー」（2022年4月版）
 q008	Microsoft .NETアーキテクチャガイド cloud-native/application-resiliency-patterns
 q009	Wikipedia「索引 (データベース)」（2022年4月版）
 q010	Microsoft Learn教材 design-data-storage-solution-for-relational-data/5-recommend-database-scalability
@@ -12,8 +12,8 @@ q011	Microsoft Learn教材 understand-concurrency-postgresql/3-understand-isolat
 q012	PostgreSQL公式文書 backup
 q013	計算
 q014	計算
-q015	-
-q016	-
+q015	Wikipedia英語版「Cloud computing」
+q016	Wikipedia英語版「Cloud computing」
 q017	Microsoft .NETアーキテクチャガイド microservices/docker-defined
 q018	Kubernetes公式文書 concepts/_index
 q019	MDN Web Docs glossary/cdn
@@ -21,12 +21,12 @@ q020	Microsoft Learn教材 introduction-to-secure-devops/1-introduction
 q021	Microsoft .NETアーキテクチャガイド cloud-native/devops
 q022	Wikipedia「リファクタリング (プログラミング)」（2022年4月版）
 q023	Microsoft .NETアーキテクチャガイド maui/unit-testing
-q024	-
+q024	Wikipedia英語版「Boundary-value analysis」
 q025	Wikipedia「スクラム (ソフトウェア開発)」（2022年4月版）
 q026	Kubernetes公式文書 concepts/deployment
 q027	Azure公式文書 bicep/bicep
 q028	Microsoft Learn教材 operate-with-devops/6-explore-resiliency-with-site-reliability-engineering
-q029	-
+q029	Wikipedia英語版「IT disaster recovery」
 q030	Kubernetes公式文書 concepts/observability
 q031	-
 q032	Wikipedia「可用性」（2022年4月版）
@@ -41,17 +41,17 @@ q040	計算
 q041	計算
 q042	計算
 q043	Microsoft Learn教材 understand-concurrency-postgresql/3-understand-isolation-levels
-q044	-
+q044	Wikipedia英語版「Connection pool」
 q045	-
 q046	Microsoft .NETアーキテクチャガイド cloud-native/scale-containers-serverless
 q047	計算
 q048	Azure公式文書 shared/shared
-q049	-
+q049	Wikipedia英語版「Cloud computing」
 q050	Microsoft .NETアーキテクチャガイド cloud-native/infrastructure-resiliency-azure
 q051	Microsoft .NETアーキテクチャガイド maui/authentication-and-authorization
 q052	Microsoft Learn教材 describe-how-git-manages-source-control/5-explain-function-intermediate-git-commands
 q053	計算
-q054	-
+q054	Wikipedia「モックオブジェクト」（2022年4月版）
 q055	Microsoft Learn教材 introduction-to-devops/3-explore-devops-journey
 q056	Wikipedia「Lint」（2022年4月版）
 q057	Microsoft Learn教材 deliver-with-devops/4-explore-progressive-exposure-techniques
@@ -111,7 +111,7 @@ q110	デジタル・フォレンジック研究会「証拠保全ガイドライ
 q111	Microsoft Learn教材 describe-azure-identity-access-security/8-describe-defense-depth
 q112	Kubernetes公式文書 concepts/cloud-native-security
 q113	OWASP Cheat Sheet「Server Side Request Forgery Prevention」
-q114	-
+q114	Wikipedia「バッファオーバーラン」（2022年4月版）
 q115	Wikipedia「非機能要件」（2022年4月版）
 q116	-
 q117	Microsoft Learn教材 introduction-to-devops/3-explore-devops-journey
@@ -149,7 +149,7 @@ q148	PostgreSQL公式文書 high-availability
 q149	Wikipedia「結果整合性」（2022年4月版）
 q150	PostgreSQL公式文書 ref/prepare_transaction
 q151	Microsoft .NETアーキテクチャガイド maui/accessing-remote-data
-q152	-
+q152	Wikipedia英語版「Cache stampede」
 q153	Wikipedia「楽観的並行性制御」（2022年4月版）
 q154	Microsoft .NETアーキテクチャガイド cloud-native/relational-vs-nosql-data
 q155	MDN Web Docs web/api/websockets_api
@@ -161,8 +161,8 @@ q160	Kubernetes公式文書 concepts/cloud-controller
 q161	計算
 q162	計算
 q163	Microsoft Learn教材 describe-cost-management-azure/7-describe-purpose-of-tags
-q164	-
-q165	-
+q164	Wikipedia英語版「Cloud computing」
+q165	Wikipedia英語版「Cloud computing」
 q166	Kubernetes公式文書 concepts/_index
 q167	-
 q168	Microsoft Learn教材 configure-provision-environments/4-configure-automated-integration-functional-test-automation
@@ -185,18 +185,18 @@ q184	Kubernetes公式文書 concepts/deployment
 q185	Microsoft Learn教材 operate-with-devops/3-explore-shift-right-testing
 q186	Microsoft .NETアーキテクチャガイド cloud-native/definition
 q187	-
-q188	-
-q189	-
+q188	Wikipedia英語版「IT disaster recovery」
+q189	Wikipedia英語版「Backup site」
 q190	-
-q191	-
-q192	-
-q193	-
+q191	Wikipedia英語版「Site reliability engineering」
+q192	Wikipedia英語版「Split-brain (computing)」
+q193	Wikipedia英語版「MoSCoW method」
 q194	-
-q195	-
+q195	Wikipedia英語版「Event storming」
 q196	計算
 q197	計算
-q198	-
-q199	-
+q198	Wikipedia「サービス水準合意」（2022年4月版）
+q199	Wikipedia英語版「Runbook」
 q200	Wikipedia「スタブ」（2022年4月版）
 q201	Wikipedia「ユーザビリティテスト」（2022年4月版）
 q202	Wikipedia「バージョン管理システム」（2022年4月版）
