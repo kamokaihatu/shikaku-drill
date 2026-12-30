@@ -49,14 +49,14 @@ q048	Cisco EtherChannel設定ガイド（IOS XE 17）
 q049	Cisco EtherChannel設定ガイド（IOS XE 17）
 q050	Wikipedia「Link Layer Discovery Protocol」
 q051	Wikipedia英語版「List of WLAN channels」
-q052	-
+q052	Cisco「Small Enterprise Design Profile: Wireless LAN Design」
 q053	計算
 q054	Cisco Configure Route Selection for Routers
 q055	Cisco Configure Route Selection for Routers
 q056	計算
-q057	-
+q057	Cisco「Troubleshooting Duplicate Router IDs with OSPF」
 q058	RFC 2328
-q059	-
+q059	Cisco「IPv6 Routing: Static Routing」
 q060	-
 q061	-
 q062	RFC 3022
@@ -107,9 +107,9 @@ q106	RFC 791
 q107	RFC 894
 q108	RFC 1035
 q109	RFC 1350
-q110	-
-q111	-
-q112	-
+q110	Wikipedia英語版「Ethernet crossover cable」
+q111	Wikipedia英語版「Gigabit Ethernet」
+q112	Cisco「Massively Scalable Data Center Network Fabric Design」
 q113	Wikipedia英語版「Hierarchical internetworking model」
 q114	Ansible cisco.iosモジュール文書 ios_l2_interfaces
 q115	Cisco Configuring VLAN Trunks（Catalyst 9300）
@@ -119,7 +119,7 @@ q118	-
 q119	Cisco Configuring VLAN Trunks（Catalyst 9300）
 q120	-
 q121	Wikipedia英語版「Router on a stick」
-q122	-
+q122	Cisco「VLAN Configuration Guide」
 q123	Cisco Configuring Rapid PVST+
 q124	Cisco Configuring Rapid PVST+
 q125	Wikipedia英語版「Spanning Tree Protocol」
@@ -134,7 +134,7 @@ q133	Wikipedia英語版「Cisco Discovery Protocol」
 q134	-
 q135	RFC 5415
 q136	Wikipedia「無線LAN」
-q137	-
+q137	Wikipedia英語版「Service set (802.11 network)」
 q138	Cisco Configure Route Selection for Routers
 q139	Cisco Configure Route Selection for Routers
 q140	FRRouting公式文書 ldpd
@@ -142,7 +142,7 @@ q141	-
 q142	計算
 q143	Cisco Configure Route Selection for Routers
 q144	RFC 4632
-q145	-
+q145	Cisco「IPv6 Routing: Static Routing」
 q146	RFC 2328
 q147	RFC 2328
 q148	RFC 2328
@@ -162,29 +162,29 @@ q161	RFC 5798
 q162	Cisco NAT設定ガイド（Catalyst 9300）
 q163	Cisco NAT設定ガイド（Catalyst 9300）
 q164	RFC 2131
-q165	-
+q165	Cisco「Configuring the Cisco IOS DHCP Server」
 q167	RFC 5905
 q168	RFC 3414
 q169	RFC 5424
-q170	-
+q170	Cisco「Harden IOS Devices」
 q171	計算
 q172	Cisco IP Access List Overview
-q173	-
-q174	-
+q173	Cisco「Configure IP Access Lists」
+q174	Cisco「Configure IP Access Lists」
 q175	Cisco IP Access List Overview
 q176	Cisco IP Access List Overview
-q177	-
-q178	-
+q177	Cisco「Configure SSH on Routers」
+q178	Cisco「Harden IOS Devices」
 q179	Cisco Catalyst 9300 Port Security設定ガイド
 q180	Cisco Catalyst 9300 Port Security設定ガイド
 q181	RFC 8907
 q182	RFC 4301
 q183	Wikipedia英語版「Traffic policing (communications)」
 q184	RFC 3246
-q185	-
-q186	-
+q185	Cisco「Using the Cisco IOS Command-Line Interface」
+q186	Cisco「Cisco 1000 Series Troubleshooting」
 q187	-
-q188	-
+q188	Cisco「Using the Cisco IOS Command-Line Interface」
 q189	-
 q190	RFC 9110
 q191	RFC 9110
