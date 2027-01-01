@@ -251,6 +251,7 @@ keiri1|kaikei,kenchiku,doboku|4|400|1|試|-|3科目あり、科目ごとの合�
 fp3|kaikei,shumi|2|60|3|試|-|
 fp2|kaikei|3|180|3|試|o:fp3/x:kinyu2/?|3級の合格、FPの実務2年以上、またはAFP認定研修の修了が必要です。
 fp1|kaikei|4|500|1|試|o:fp2+x:kinyu1/x:kinyu5/?|学科試験は、2級の合格とFPの実務1年以上、または実務5年以上などが必要です。
+dcplan2|kaikei,roumu|2|60|4|試|-|確定拠出年金を中心に、公的年金、企業年金、老後の資産形成の知識を問う検定です。だれでも受けられます。
 gaimu2|kaikei|2|60|2|試|-|
 gaimu1|kaikei|3|100|2|試|-|
 shindan|keiei,kaikei|5|1000|3|試|-|一次のあとに二次試験があります。

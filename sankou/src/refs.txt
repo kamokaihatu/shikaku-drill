@@ -380,7 +380,8 @@ hanbai3|教材 https://www.kentei.ne.jp/retailsales/class3/books
 >会計・金融・経営
 bokisho|例題 https://www.kentei.ne.jp/bookkeeping/class-s/sample|案内 https://www.kentei.ne.jp/bookkeeping/exam-list
 hanbai1
-DCプランナー;電子会計実務検定
+dcplan2|案内 https://www.kentei.ne.jp/planner/class2
+電子会計実務検定
 原価計算初級|例題 https://www.kentei.ne.jp/bookkeeping/ca/sample
 >語学
 日商ビジネス英語検定
