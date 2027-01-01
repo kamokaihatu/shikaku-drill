@@ -646,7 +646,7 @@ hisho2|例題 https://jitsumu-kentei.jp/HS/anc/example
 秘書検定（3級・準1級・1級）|例題 https://jitsumu-kentei.jp/HS/anc/example
 sekkyaku
 bunsho
-ビジネス実務マナー検定
+bizmanner|例題 https://jitsumu-ginou-kentei.jp/BZ/example|案内 https://jitsumu-ginou-kentei.jp/BZ/guide
 >運輸・乗りもの
 @運行管理者試験センター|過去問 https://www.unkan.or.jp/after/answer/
 unkoka
